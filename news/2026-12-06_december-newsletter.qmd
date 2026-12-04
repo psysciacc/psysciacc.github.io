@@ -1,0 +1,166 @@
+---
+title: "2026-December: News from the Accelerator"
+author: "Sara Eftekhari"
+date: 2026-12-04
+format:
+  html:
+    toc: true
+    toc-depth: 4
+    toc-location: right
+categories:
+  - Newsletter
+  - PSA005 Stereotype Threat
+  - PSA008 Minimal Groups
+  - PSA010 Social Evaluation
+  - PSA011 Emotion Differentiation
+  - PSA012 Aesthetic Well-being Evaluation
+  - PSA013 Global Crises
+  - PSA-JTF1 Moral Experiences
+  - PSA-JTF2 Dignity Honor Face
+  - PSA-JTF3 Error Correction
+---
+
+## Quick read
+
+**PSA Highlights:**
+
+- Vacancies for Global Language Coordinators in PSA projects (**Deadline: As Soon As Possible!**)
+
+**Opportunities for PSA Members:**
+
+- Event by Generalization Across Domains Initiative (GADI) symposium ([**14 December 2026, 15:00–20:45 CET**](https://gadi-psych.vercel.app/events/generalization-across-disciplines/)).
+- Vacancy for Tenure-track Assistant Professor in Cognitive Science by Toulouse School of Economics ([**Deadline: 15 December 2026**](https://www.tse-fr.eu/tenure-track-positions)).
+- Call for papers by *Journal of Community & Applied Social Psychology* ([**Deadline: 30 December 2026**](https://onlinelibrary.wiley.com/page/journal/10991298/homepage/call-for-papers/si-2026-000307)).
+- Call for collaboration by [Jasmin Dönicke](https://psy-sci-accelerator.slack.com/archives/C7D9CRWCC/p1795686478126629) for *Cochrane* ([**Deadline: 31 December 2026**](https://www.cochrane.org/about-us/news/cognitive-behavioural-therapy-anxiety-disorders-children-and-adolescents-call-author-teams)), by Hamid Reza Babamoradi for a relationship outcome study, and by [Halil Emre Kocalar](https://psy-sci-accelerator.slack.com/archives/C7D9CRWCC/p1795277594576969) for an Erasmus+ Cooperation Partnership.
+
+**PSA Project Updates:**
+
+- [Express interest](https://upenn.co1.qualtrics.com/jfe/form/SV_9o7nZr8jHVeIZSe) in collaborating with PSA012 Aesthetic Well-being Evaluation by **28 February 2027**.
+
+[View translations of the newsletter](https://docs.google.com/document/d/1InZdbZY7W8c1UUWWp22xRyQfKcwfRtd5afMVqr7zqlU/edit?tab=t.0), provided by the Translation & Cultural Diversity Committee (TCDC).
+
+[Submit content](https://docs.google.com/forms/d/e/1FAIpQLScNpHiaa0uilRMDkAHuSzx_Og6XBZy623-swhNhkObJ91qX9Q/viewform) for the PSA newsletter **by the last day of each month**, to be published **by the 6th of the following month**. [See guidance and examples](https://psysciacc.org/news/2026-10-06_october-newsletter.html#got-news-to-share).
+
+## PSA Highlights
+
+### Vacancies: Global Language Coordinators \| Deadline: As Soon As Possible!
+
+Role involves leading all Local Language Coordinators in ensuring that the instructions, materials, and data collection tools of PSA projects are translated and culturally adapted for every data collection site, and that each version meets the quality standard set by the Translation & Cultural Diversity Committee (TCDC). [See full role description](https://docs.google.com/document/d/1_dDcCkA1gS_s1NOR81SJYbVDwzc9OHdYAWhu3uxReV0/edit?usp=sharing).
+
+Contact Julija Kos (julijaakos\@gmail.com), Michèle Habbaki (michele.habbaki\@gmail.com), or David Vaidis (david.vaidis\@univ-tlse2.fr).
+
+## Opportunities for PSA Members
+
+### Event: Generalisation Across Disciplines: Towards a Common Language \| 14 December 2026, 15:00–20:45 CET
+
+[Register to attend](https://gadi-psych.vercel.app/events/generalization-across-disciplines/) the Generalization Across Domains Initiative (GADI) symposium, which brings together researchers to compare definitions, theories, and methods of generalisation.
+
+### Vacancy: Tenure-track Assistant Professor in Cognitive Science \| Deadline: 15 December 2026
+
+Toulouse School of Economics welcomes postdoctoral applicants from Psychology (any subfield), Cognitive Science, or a related field. Ideal candidates will have expertise in quantitative methods, interest in interdisciplinary collaboration, and ability to teach Psychology courses. [See full details](https://www.tse-fr.eu/tenure-track-positions).
+
+- Start date: 1 September 2027;
+- Teaching is in English (French fluency is not required); and
+- Relocation and integration support, research budget, and reduced teaching load.
+
+### Call for Papers: Journal of Community & Applied Social Psychology \| Deadline: 30 December 2026
+
+[Submit your paper](https://onlinelibrary.wiley.com/page/journal/10991298/homepage/call-for-papers/si-2026-000307) to an issue on “Anti-LGBTQ+ Policies Worldwide: Psychosocial Processes and Community Impact Across Cultural Contexts”.
+
+### Call for Author Teams: Cochrane \| Deadline: 31 December 2026
+
+[Apply](https://www.cochrane.org/about-us/news/cognitive-behavioural-therapy-anxiety-disorders-children-and-adolescents-call-author-teams) to conduct systematic reviews about Cognitive Behavioural Therapy for anxiety disorders in children and adolescents. [Jasmin Dönicke](https://psy-sci-accelerator.slack.com/archives/C7D9CRWCC/p1795686478126629) invites fellow PSA members to form an author team together.
+
+### Call for Collaborators: Premarital Assessment
+
+Co-design a pilot study with Hamid Reza Babamoradi for how premarital personality characteristics and assessment domains relate to later relationship satisfaction and whether couples stay together.
+
+The proposed Iran-based team and two international partner sites would agree on core measures and adapt materials across languages. Local teams would coordinate ethics review and assess their capacity to recruit and follow couples. The initial discussion will focus on feasibility, roles, and data governance.
+
+To express interest, email moradi1673\@gmail.com with your institution, country, working languages, and potential role.
+
+### Call for Partnership: Erasmus+ KA220-HED
+
+[Halil Emre Kocalar seeks university partners](https://psy-sci-accelerator.slack.com/archives/C7D9CRWCC/p1795277594576969) for an Erasmus+ Cooperation Partnership to build a consortium on nature-based and group eco-psychotherapy in higher education. Examples include developing modular curricula, ethical supervision frameworks, and open educational resources.
+
+Contact hemrekocalar\@mu.edu.tr to express interest.
+
+## PSA Project Updates
+
+### PSA005 Stereotype Threat
+
+Following co-author feedback, PSA005 is revising the final draft for Stage 2 in preparation for resubmission to the journal.
+
+[Read more in our preprint \>\>](https://osf.io/preprints/psyarxiv/6hju9_v1)
+
+### PSA008 Minimal Groups \| New
+
+The team are reviewing the manuscript, which they anticipate to share with collaborators in early 2027.
+
+[Read more in our preprint \>\>](https://osf.io/preprints/psyarxiv/5gpr4_v1)
+
+### PSA010 Social Evaluation \| New
+
+The team are onboarding their new Project Manager. Welcome aboard!
+
+PSA010 anticipate **welcoming collaboration enquiries sometime in 2027, likely the summer**.
+
+[Read more in our proposal \>\>](https://drive.google.com/file/d/1K6NCI7h68WXbSBQESDxOBq61jnreODF4/view?usp=sharing)
+
+### PSA011 Emotion Differentiation \| New
+
+The team are drafting a Registered Report to submit by the end of January 2027, and are finalising a candidate to onboard as their Project Manager.
+
+PSA011 anticipate **welcoming collaboration enquiries in the 2027 summer**.
+
+[Read more in our proposal \>\>](https://docs.google.com/document/d/1YybzqaASMx5wQVcf9Y7Ewi7Hjw4cIJmz/edit?usp=sharing&ouid=103542693559626876995&rtpof=true&sd=true)
+
+### PSA012 Aesthetic Well-being Evaluation \| New
+
+The team have submitted their Registered Report to a special issue of *Psychological Science*.
+
+PSA012 is **now open for collaboration enquiries**! [See full details and express your interest](https://upenn.co1.qualtrics.com/jfe/form/SV_9o7nZr8jHVeIZSe) in collaborating by **28 February 2027**.
+
+[Read more in our proposal \>\>](https://docs.google.com/document/d/1KNtN1sl0FuDsdHZI8t2rRcfq2yeORSit/edit?usp=sharing&ouid=103542693559626876995&rtpof=true&sd=true)
+
+### PSA013 Global Crises
+
+The team are drafting a Registered Report to submit to *Nature Human Behaviour*.
+
+[Read more in our proposal \>\>](https://docs.google.com/document/d/1t63IiQpDhDEMnz3VOaxT6-i-rMuzSNGg/edit?usp=sharing&ouid=103542693559626876995&rtpof=true&sd=true)
+
+### PSA-JTF1 Moral Experiences
+
+The manuscript is under review at *Science*.
+
+[Read more in our preprint \>\>](https://osf.io/preprints/psyarxiv/jktnv_v2)
+
+### PSA-JTF2 Dignity Honor Face
+
+The team have finalised data analysis, and are aiming to share the manuscript with collaborators by January 2027.
+
+[Read more in our preprint \>\>](https://osf.io/preprints/psyarxiv/9hb8k_v1)
+
+### PSA-JTF3 Error Correction
+
+The team are running analyses.
+
+[Read more in our preprint \>\>](https://osf.io/wn4vx/)
+
+## Thank you for reading!
+
+Can you think of ways to improve the newsletter to be more accessible, useful, and relevant? [Fill this anonymous 2–3 minute survey](https://formr.thedoomlab.online/PSA-newsletter-feedback-survey) to share your feedback.
+
+If you notice an error, outdated content, missing alt text, formatting problem, or anything else that could be improved on the PSA website, newsletter, or other public-facing content, please let us know. Suggestions for improving the navigation, design, layout, organisation, tagging, and etc. are also very welcome.
+
+The responses to this survey will be reviewed regularly on an ongoing basis. If you have **immediate or urgent** feedback, please directly [contact me via Slack](https://psy-sci-accelerator.slack.com/team/U092DUE45GA).
+
+Until next month,
+
+Sara Eftekhari\
+PSA Newsletter Coordinator\
+Find me on: [Slack](https://psy-sci-accelerator.slack.com/team/U092DUE45GA)
+
+## Get Involved in the PSA
+
+Join us on [Slack](https://join.slack.com/t/psych-sci-accelerator/shared_invite/zt-2xanhh3n8-1IPQMNi6BEvRbOEgCTvDUw), or drop by our Directors’ Office Hours (Friday at 14:00 UTC, [Zoom link](https://ua-edu.zoom.us/my/slewis20)).
