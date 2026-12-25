@@ -11,10 +11,6 @@ categories:
   - Accelerators Update
 ---
 
-::: callout-note
-Edited: 01 June 2026 by Sara Eftekhari
-:::
-
 We will use this blog to give updates on the progress of and share news about the Accelerator.
 For now, check out these posts by our Director, Chris Chartier, to get up to speed on what we've been doing!
 

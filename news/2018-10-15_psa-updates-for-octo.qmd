@@ -14,10 +14,6 @@ categories:
   - PSA001 Face Perception
 ---
 
-::: callout-note
-Edited: 02 June 2026 by Sara Eftekhari
-:::
-
 # Accelerators,
 
 We have 4 updates to share today.

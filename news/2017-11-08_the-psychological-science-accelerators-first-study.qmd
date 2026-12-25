@@ -12,10 +12,6 @@ categories:
   - Accelerators Update
 ---
 
-::: callout-note
-Edited: 01 June 2026 by Sara Eftekhari
-:::
-
 We are excited to announce that we have selected our first study to be conducted with the Psychological Science Accelerator distributed laboratory network.
 
 Ben Jones and Lisa DeBruine of the University of Glasgow ([http://facelab.org/](http://facelab.org/){target="_blank"}) submitted an excellent proposal to test if Oosterhof and Todorov's (2008) valence-dominance model of social perception generalizes across world regions.
@@ -36,8 +32,7 @@ Our Study Selection Committee found it feasible for our initial efforts, our Adv
 In the coming days and weeks, all experimental materials, protocols, translated instructions, and analysis scripts will be finalized in a collaborative effort between the proposing authors and our committee members.
 We look forward to subsequently matching laboratories from our network with this exciting project.
 
-While we will invest considerable data collection in this study, it will not come close to exhausting the overall data collection capacity of the Psychological Science Accelerator for 2018.
-Thus, we continue to review the other excellent and exciting submissions that we received following our first call for studies.
+While we will invest considerable data collection in this study, it will not come close to exhausting the overall data collection capacity of the Psychological Science Accelerator for 2018. Thus, we continue to review the other excellent and exciting submissions that we received following our first call for studies.
 More announcements will be coming soon!
 
 If you would like to join the Psychological Science Accelerator, to assist in data collection for this specific study, or to be involved going forward, please [sign up here](https://psysciacc.org/get-involved/){target="_blank"} to receive more information!

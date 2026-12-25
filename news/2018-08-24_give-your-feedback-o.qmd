@@ -13,10 +13,6 @@ categories:
   - Call for Study Submissions
 ---
 
-::: callout-note
-Edited: 02 June 2026 by Sara Eftekhari
-:::
-
 # Accelerators,
 
 We now welcome all members of the network to provide their feedback on the 4 study submissions we currently have under review (you will notice no submission #002 as this submission was deemed infeasible for now, but will likely be resubmitted for a later call for studies).
@@ -32,7 +28,7 @@ Please use [this form](https://docs.google.com/forms/d/e/1FAIpQLSf1W6LskGTv3S_vQ
 
 Thank you
 
-## Submission #001 
+## Submission #001
 
 - [Link](https://drive.google.com/drive/u/0/folders/1rK16IcFslUHgBYuIqnDRf5I6FfS2GS1G)
 
@@ -43,7 +39,7 @@ Abstract:
 > In their seminal article, Greene et al. (2009) tried to investigate the effect of situational and psychological factors (e.g., intent of the agent, or physical contact between the agent and victim) on people’s moral decisions, but their work could not explore the effect of a potentially important component: culture.
 > Therefore, the goal of the present research proposal is to empirically test the universality of utilitarian and deontological responding by directly replicating Greene et al.’s experiments on non-WEIRD samples as well as to explore the influence of culture and economic status on moral reasoning.
 
-## Submission #003 
+## Submission #003
 
 - [Link](https://drive.google.com/drive/u/0/folders/1FtaRAYJy9Fjmt1UH1jLAPwNdVuCvgPbU)
 
@@ -55,7 +51,7 @@ Abstract:
 > For the second problem, we propose to use an adaptive design to find, among four procedures each to increase and reduce stereotype threat, the comparison that provides the best evidence for an effect.
 > By assessing the robustness of a socially and scientifically important theory with a rare population, this proposal will advance both psychological science and the Accelerator’s core mission.
 
-## Submission #004 
+## Submission #004
 
 - [Link](https://drive.google.com/drive/u/0/folders/1Z7_CIaVEfflzV13Ns6y20ky1xXpd4vPP)
 
@@ -69,7 +65,7 @@ Abstract:
 > To assess its relation to the environment, we develop an algorithm to harvest freely available online data.
 > While developing this questionnaire, we aim to contribute to structural improvements to the PSA format.
 
-## Submission #005 
+## Submission #005
 
 - [Link](https://drive.google.com/drive/u/0/folders/1G308eRDW4H2e7VVNogD9Y8akza-RVDMu)
 

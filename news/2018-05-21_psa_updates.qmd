@@ -14,12 +14,7 @@ categories:
   - PSA001 Face Perception
   - PSA002 Object Orientation
   - PSA003 Gendered Prejudice
-  - PSA004 True Belief
 ---
-
-::: callout-note
-Edited: 02 June 2026 by Sara Eftekhari
-:::
 
 # Accelerators,
 

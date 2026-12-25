@@ -13,10 +13,6 @@ categories:
   - Call for Study Submissions
 ---
 
-::: callout-note
-Edited: 02 June 2026 by Sara Eftekhari
-:::
-
 # Hello!
 
 In my previous email regarding feedback on our current batch of study submissions, I failed to set a deadline.

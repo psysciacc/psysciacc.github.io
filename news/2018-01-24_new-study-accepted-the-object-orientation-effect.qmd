@@ -13,10 +13,6 @@ categories:
   - Accelerators Update
 ---
 
-::: callout-note
-Edited: 01 June 2026 by Sara Eftekhari
-:::
-
 We are pleased to announce that our third official study, proposed by [Dr. Sau-Chin Chen](http://scchen.com/en/){target="_blank"} of Tzu-Chi University, has been selected.
 
 It will examine the extent to which the object orientation effect, in which language comprehension can guide later perception, extends across numerous world languages.

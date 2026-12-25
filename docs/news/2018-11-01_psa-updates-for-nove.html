@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.9.37">
+<meta name="generator" content="quarto-1.10.19">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -14,10 +14,13 @@
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
 */
-code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: min(4vw, 1.5em);}
-div.column{flex: auto; overflow-x: auto;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -42,14 +45,14 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-7f8f88aac4f3542376d5c11b86a4c14d.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-d0ae9245876894da5ac7e18953ecc5cc.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-7f8f88aac4f3542376d5c11b86a4c14d.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-b626d73c4c936ccc3cb08be7d45d1df6.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-0d78c18d2b0283c889940723cd1570df.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-f5f386cda2c2c86e4f14ab36e662a0f0.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-0d78c18d2b0283c889940723cd1570df.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-3a3972a4d0f2da95b1eddbf7cd9742eb.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-4e1acf42bbaa21ce6b9467348d4ed5bd.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-3a3972a4d0f2da95b1eddbf7cd9742eb.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <link href="../site_libs/quarto-contrib/academicons-1.9.2/all.css" rel="stylesheet">
 <link href="../site_libs/quarto-contrib/academicons-1.9.2/size.css" rel="stylesheet">
 <script id="quarto-search-options" type="application/json">{
@@ -84,7 +87,7 @@ ul.task-list li input[type="checkbox"] {
 
 </head>
 
-<body class="nav-fixed fullcontent quarto-light"><script id="quarto-html-before-body" type="application/javascript">
+<body class="nav-fixed quarto-light"><script id="quarto-html-before-body" type="application/javascript">
     const toggleBodyColorMode = (bsSheetEl) => {
       const mode = bsSheetEl.getAttribute("data-mode");
       const bodyEl = window.document.querySelector("body");
@@ -431,7 +434,9 @@ ul.task-list li input[type="checkbox"] {
 <div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
 <!-- sidebar -->
 <!-- margin-sidebar -->
-    
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
+        
+    </div>
 <!-- main -->
 <main class="content" id="quarto-document-content">
 
@@ -440,7 +445,13 @@ ul.task-list li input[type="checkbox"] {
 <div class="quarto-title">
 <h1 class="title">PSA Updates for November 1st 2018: New Stage 1 Preprints, Crowdfunding for Member Labs, Policies, and Committees in Need of Contributors</h1>
   <div class="quarto-categories">
-    <div class="quarto-category">mailchimp backup</div>
+    <div class="quarto-category">Accelerators Update</div>
+    <div class="quarto-category">Mailchimp Backup</div>
+    <div class="quarto-category">CREP</div>
+    <div class="quarto-category">PSA001 Face Perception</div>
+    <div class="quarto-category">PSA002 Object Orientation</div>
+    <div class="quarto-category">PSA004 True Belief</div>
+    <div class="quarto-category">PSA005 Stereotype Threat</div>
   </div>
   </div>
 
@@ -473,12 +484,12 @@ ul.task-list li input[type="checkbox"] {
 <p>Accelerators,</p>
 <p>It’s been a very busy and productive 10 days since my last update!</p>
 <ol type="1">
-<li><p>The Stage 1 RR ms for the “Social Perception of Faces Around the World (https://psyarxiv.com/n26dy)” project is back under review for what really feels like the last round of revisions. Fingers crossed for an in principle acceptance at NHB, and data collection commencement, very soon!</p></li>
-<li><p>Braeden Hall and Jordan Wagge submitted the Stage 1 RR ms for the “Accelerated CREP (https://psyarxiv.com/zeux9)” to AMPPS. We now await peer review!</p></li>
-<li><p>Sau-Chin Chen and Anna Szabelska submitted the Stage 1 RR ms for the “Object Orientation Effects Across 14 Languages (https://psyarxiv.com/t2pjv)” project to Psychonomic Bulletin and Review. We now await peer review!</p></li>
-<li><p>We now have 27 US labs signed up for the “Large-Scale, Multi-Site Examination of Stereotype Threat Across Varying Operationalizations (https://osf.io/d3wbk/)” project, but still welcome labs in the US to join if they have the capacity. Here is the sign-up form (https://docs.google.com/forms/d/e/1FAIpQLScMFuuVepTdSC5Bnwh5nYyRqbYKOF7l3u5pfhBG0IlOHhIffw/viewform) .</p></li>
-<li><p>While we are making slow and steady progress on grant funding and more institutional support, we also initiated a crowdfunding campaign to help support data collection in PSA member labs who need funding in order to contribute to these studies. You can read about it and give if you are so inclined at this blog post (https://christopherchartier.com/2018/10/26/help-accelerate-psychological-science-with-a-donation-to-the-psa/). Thanks to some generous donors we have already raised $1,000! Soon we will create a brief funding request form so that PSA labs who could use this support can apply for it. For now, if you’d like to inquire about these funds you can reply to this email to discuss a funding request.</p></li>
-<li><p>We seek feedback on our draft document outlining our policies for Elections and Appointments for PSA Leadership Team Members (Director, Associate Directors, Assistant Directors) and Committee Members. Please have a look and provide your feedback here (https://docs.google.com/document/d/1aXjXwouFc6wvcyy7IFmEKGL0j2yxzYukyI_YFf6sZtM/edit). You will also notice that several of our committees could still use additional members, particularly the newly formed Training and Funding committees. Please let me know if you are interested in contributing to those committees’ activities.</p></li>
+<li><p>The Stage 1 RR ms for the “<a href="https://psyarxiv.com/n26dy">Social Perception of Faces Around the World</a>” project is back under review for what really feels like the last round of revisions. Fingers crossed for an in principle acceptance at NHB, and data collection commencement, very soon!</p></li>
+<li><p>Braeden Hall and Jordan Wagge submitted the Stage 1 RR ms for the “<a href="https://psyarxiv.com/zeux9">Accelerated CREP</a>” to AMPPS. We now await peer review!</p></li>
+<li><p>Sau-Chin Chen and Anna Szabelska submitted the Stage 1 RR ms for the “<a href="https://psyarxiv.com/t2pjv">Object Orientation Effects Across 14 Languages</a>” project to Psychonomic Bulletin and Review. We now await peer review!</p></li>
+<li><p>We now have 27 US labs signed up for the “<a href="https://osf.io/d3wbk/">Large-Scale, Multi-Site Examination of Stereotype Threat Across Varying Operationalizations</a>” project, but still welcome labs in the US to join if they have the capacity. Here is the <a href="https://docs.google.com/forms/d/e/1FAIpQLScMFuuVepTdSC5Bnwh5nYyRqbYKOF7l3u5pfhBG0IlOHhIffw/viewform">sign-up form</a>.</p></li>
+<li><p>While we are making slow and steady progress on grant funding and more institutional support, we also initiated a crowdfunding campaign to help support data collection in PSA member labs who need funding in order to contribute to these studies. You can read about it and give if you are so inclined at this <a href="https://christopherchartier.com/2018/10/26/help-accelerate-psychological-science-with-a-donation-to-the-psa/">blog post</a>. Thanks to some generous donors we have already raised $1,000! Soon we will create a brief funding request form so that PSA labs who could use this support can apply for it. For now, if you’d like to inquire about these funds you can reply to this email to discuss a funding request.</p></li>
+<li><p>We seek feedback on our draft document outlining our policies for Elections and Appointments for PSA Leadership Team Members (Director, Associate Directors, Assistant Directors) and Committee Members. Please have a look and <a href="https://docs.google.com/document/d/1aXjXwouFc6wvcyy7IFmEKGL0j2yxzYukyI_YFf6sZtM/edit">provide your feedback here</a>. You will also notice that several of our committees could still use additional members, particularly the newly formed Training and Funding committees. Please let me know if you are interested in contributing to those committees’ activities.</p></li>
 </ol>
 <p>If you have any questions, please do not hesitate to let me know. Thank you for all of your continued enthusiasm and work for the PSA and its projects!</p>
 

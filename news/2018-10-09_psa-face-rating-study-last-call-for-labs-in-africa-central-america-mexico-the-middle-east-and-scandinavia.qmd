@@ -12,10 +12,6 @@ categories:
   - PSA001 Face Perception
 ---
 
-::: callout-note
-Edited: 02 June 2026 by Sara Eftekhari
-:::
-
 Lab recruitment for the first official PSA study has far exceeded our wildest expectations.
 The study is now back under review (following a revise and resubmit decision) at *Nature Human Behaviour* as a Stage 1 Registered Report.
 
@@ -37,8 +33,7 @@ While we no longer need labs in most world regions, we would warmly welcome addi
 - Scandinavia
 
 Luckily, we can still expand our team of data collection labs and have the efforts of new labs recognized via authorship on the final published report, thanks to some excellent flexibility in the RR submission model at NHB.
-Data collection will begin as soon as possible (this depends on editorial decisions at NHB) and run through early September 2019.
-Please pass this information along to colleagues in the above regions who you think would be interested in contributing.
+Data collection will begin as soon as possible (this depends on editorial decisions at NHB) and run through early September 2019. Please pass this information along to colleagues in the above regions who you think would be interested in contributing.
 
 Sign up for the PSA network [here](https://psysciacc.org/get-involved/){target="_blank"}.
 

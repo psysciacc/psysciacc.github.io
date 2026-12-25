@@ -13,10 +13,6 @@ categories:
   - PSA003 Gendered Prejudice
 ---
 
-::: callout-note
-Edited: 02 June 2026 by Sara Eftekhari
-:::
-
 # Hello,
 
 For the Studies 2/3 bundle, we are considering applying for funding to support **participant recruitment in labs where monetary incentives are essential for recruitment**.

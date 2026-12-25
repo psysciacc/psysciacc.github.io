@@ -12,10 +12,6 @@ categories:
   - Accelerators Update
 ---
 
-::: callout-note
-Edited: 01 June 2026 by Sara Eftekhari
-:::
-
 We have selected the Psychological Science Accelerator's second study.
 
 Congratulations to Dr. Curtis Phills, University of North Florida, who submitted a very compelling proposal to investigate the degree to which cognitive representations of a host of social categories are gendered.

@@ -11,10 +11,6 @@ categories:
   - Call for Study Submissions
 ---
 
-::: callout-note
-Edited: 02 June 2026 by Sara Eftekhari
-:::
-
 ## Call for Study Submissions
 
 The Psychological Science Accelerator (PSA), a network of 300 labs collaborating to collect large-scale international samples of psychological data, is currently accepting study proposals from all areas of psychological science.

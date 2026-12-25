@@ -16,10 +16,6 @@ categories:
   - PSA003 Gendered Prejudice
 ---
 
-::: callout-note
-Edited: 02 June 2026 by Sara Eftekhari
-:::
-
 # Hello!
 
 I have just a few PSA updates for everyone today.

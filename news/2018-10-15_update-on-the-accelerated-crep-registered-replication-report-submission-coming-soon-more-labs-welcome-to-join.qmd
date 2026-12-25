@@ -13,10 +13,6 @@ categories:
   - PSA004 True Belief
 ---
 
-::: callout-note
-Edited: 02 June 2026 by Sara Eftekhari
-:::
-
 On October 22nd, we will submit a Stage 1 Registered Replication Report (peer review prior to data collection) manuscript to *Advances in Methods and Practices in Psychological Science* for our Accelerated CREP project, an RRR of Turri, Buckwalter, and Blouw (2015).
 You can read a preprint of the manuscript [here](https://psyarxiv.com/zeux9/){target="_blank"}.
 We welcome public feedback on the manuscript as well as new contributors who would like to join the project prior to our submission.
@@ -54,8 +50,7 @@ The CREP and Accelerator have decided to coordinate a pilot test of an "Accelera
 This pilot will evaluate the feasibility of the Accelerator formally adding an undergraduate education component, via the CREP, on a more regular basis.
 It is also an opportunity for the CREP to extend their contributor pool beyond their historical audience, and complete data collection for one CREP study much more quickly than normal.
 Among the Accelerator's over ***364*** active laboratories, we imagine that a subset of PIs would like to either implement the CREP as part of their research methods courses or work with undergraduate researchers on the Accelerated CREP who would benefit from taking "ownership" of a project and contributing to a large-scale collaboration outside of the typical Accelerator workflow.
-For this partnership, Accelerator members and one or more undergraduate researchers they supervise, are invited and encouraged to work through the CREP process for a single study between January 1, 2019 and January 1, 2020.
-***While the CREP typically runs studies through the US academic year, doing so in this case would prevent many non-US labs from participating equally.*** Where possible, we recommend that contributing teams assign a student as the contact person to interact with the CREP Review team, in order for them to experience all aspects of the research experience.
+For this partnership, Accelerator members and one or more undergraduate researchers they supervise, are invited and encouraged to work through the CREP process for a single study between January 1, 2019 and January 1, 2020. ***While the CREP typically runs studies through the US academic year, doing so in this case would prevent many non-US labs from participating equally.*** Where possible, we recommend that contributing teams assign a student as the contact person to interact with the CREP Review team, in order for them to experience all aspects of the research experience.
 
 ***After submitting a Registered Replication Report (RRR) proposal to Advances in Methods and Practices in Psychological Science (AMPPS), we have been invited to submit this collaborative replication of Experiment 1 of Turri, Buckwalter, and Blouw (2015) as a Phase 1 RRR. AMPPS also suggested some methodological changes to broaden the generality of our findings - which we have since incorporated into our protocol. If the Phase 1 RRR is accepted, AMPPS will also call for additional contributors through APS.*** Here we give an overview of the full process for the first "Accelerated CREP" study, which differs in a few notable ways from the standard operating procedures of the Accelerator and CREP.
 

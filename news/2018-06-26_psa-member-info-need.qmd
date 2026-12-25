@@ -12,10 +12,6 @@ categories:
   - Accelerators Update
 ---
 
-::: callout-note
-Edited: 02 June 2026 by Sara Eftekhari
-:::
-
 # Accelerators,
 
 I write today with only one brief request.

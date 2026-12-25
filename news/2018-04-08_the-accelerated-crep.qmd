@@ -12,10 +12,6 @@ categories:
   - Accelerators Update
 ---
 
-::: callout-note
-Edited: 01 June 2026 by Sara Eftekhari
-:::
-
 ## PSA & CREP Collaboration
 
 The Collaborative Replication and Education Project (CREP) and the Psychological Science Accelerator are partnering on a project for the 2018-2019 replication season.

@@ -11,10 +11,6 @@ categories:
   - Accelerators Update
 ---
 
-::: callout-note
-Edited: 02 June 2026 by Sara Eftekhari
-:::
-
 Today marks the **1 year anniversary** of the [blog post](https://christopherchartier.com/2017/08/26/building-a-cern-for-psychological-science/) that started what would eventually evolve into the [Psychological Science Accelerator](https://psysciacc.org/).
 In the brief post, I introduced the idea of a distributed laboratory network in psychological science, which I first called a "CERN for Psychological Science":
 
@@ -24,8 +20,7 @@ In the brief post, I introduced the idea of a distributed laboratory network in 
 > These projects would not just be replications efforts, but also tests of the most exciting and promising hypotheses in the field.
 
 They say timing is everything, and based on the immediate and enthusiastic response (mostly via twitter), this was clearly an idea whose time had come.
-Today, the PSA is one-year old, and is building the necessary capacity to fulfill the potential that so many of you saw in it back on August 26th, 2017.
-Here, I highlight a select list of noteworthy events, moments, and accomplishments from our first year, and welcome all psychological scientists to join in us in pursuing a fully-fledged team science model for the field.
+Today, the PSA is one-year old, and is building the necessary capacity to fulfill the potential that so many of you saw in it back on August 26th, 2017. Here, I highlight a select list of noteworthy events, moments, and accomplishments from our first year, and welcome all psychological scientists to join in us in pursuing a fully-fledged team science model for the field.
 ![6290956707_2958917001_o](images/6290956707_2958917001_o.jpg)
 
 ## Year 1 Highlights
