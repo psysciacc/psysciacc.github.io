@@ -1,250 +1,158 @@
 ---
 title: "Update on the Accelerated CREP. A Collaborative CREP Replication Project Powered by the PSA"
-author: "Chris Chartier"
+author: "Braeden Hall"
 date: 2019-06-29
+format:
+  html:
+    toc: true
+    toc-depth: 4
+    toc-location: right
 categories:
   - CREP
+  - PSA004 True Belief
 ---
 
-## Post authored by Braeden Hall
+# Post authored by Braeden Hall
 
-Last year, the Collaborative Replications and Education Project
-([CREP](https://osf.io/wfc6u/); pronounced like grape) and the
-Psychological Science Accelerator (PSA) partnered on a project, now
-referred to as the [Accelerated CREP](https://osf.io/n5b3w/) (or PSA 004
-Justified True Belief). The mission of the Accelerator is to accelerate
-the accumulation of reliable and generalizable evidence in psychological
-science, while the mission of the CREP is to improve undergraduate
-training through crowdsourced replication. Over the course of the last
-year, the CREP and PSA networks have worked together to collaboratively
-fulfill these two parallel missions by putting together a [registered
-replication report
-(RRR)](https://www.psychologicalscience.org/publications/replication),
-now provisionally accepted at Advances in Methods and Practices in
-Psychological Science (AMPPS; preprint here:
-[psyarxiv.com/zeux9](http://psyarxiv.com/zeux9)). The purpose of the
-Accelerated CREP is to harness the power of undergraduate research
-projects across five continents to address the need for replication in
-the field of Psychological Science. Having students perform replications
-as part of their psychological science education serves both as a
-pedagogical tool for teaching junior researchers about open science and
-as a rigorous scientific method for collecting high quality, transparent
-data for a field in need of corroboration. When we first began this
-project, we didn\'t know whether we would simply preregister the study
-or attempt to publish it as a registered report. However, after writing
-a short proposal to AMPPS for the project, we were invited in June of
-2018 to submit our study plan as a full [Stage 1 registered replication
-report
-(RRR)](https://www.psychologicalscience.org/publications/replication).
-After several months of writing, planning, and R coding multilevel data
-simulations and power analyses, we submitted our collaborative study
-plan in November 2018. In January 2019, AMPPS requested that we resubmit
-our paper with revisions that considerably improved the study plan.
-After making these revisions and other improvements, our team
-resubmitted the paper back to AMPPS for review in February 2019. In
-April 2019, AMPPS requested a few additional changes, which were
-resubmitted the following month. And in June 2019, the Accelerated CREP
-Stage 1 RRR was provisionally accepted at AMPPS. A lot of changes have
-been made to the Accelerated CREP project over the last year since its
-inception, and many of those changes arose from our decision to publish
-our plan as a registered report. We originally planned a very simple
-direct replication, but the AMPPS editor and reviewers made suggestions
-for how we could improve our design, including testing similar stimuli
-as a random factor to improve our test\'s generalizability, adjusting
-our cross-cultural and covariate analysis plans, and improving our
-theoretical precision. One of the original authors also suggested that
-we transition from using a binary response to a scaled response for a
-more sensitive measure of people\'s attributions of knowledge. When
-making all of these changes, it was also important for us to always
-consider student feasibility against other goals of the study. And,
-while publishing a registered report considerably delayed our original
-study timeline, it has no doubt resulted in a much more rigorous, much
-more fine tuned study from which students can learn. Due to the delays
-in our study timeline, we decided to allow some sites who had written
-their curriculum around the replicated Turri, Buckwalter, and Blouw
-(2015) study to participate in a traditional CREP preregistered direct
-replication with their students - which can all be found forked off the
-[Accelerated CREP\'s OSF page](https://osf.io/n5b3w/). The data from
-these direct replication studies will not be used for our primary
-planned multilevel analyses, but they may serve as an interesting
-comparison to the rest of the study. The first phase of this joint study
-took a lot of collaboration and planning, so we\'re eager to begin data
-collection! See below for more information about how to participate,
-using SoSciSurvey (and alternatives), CREP procedures, translation
-procedures, and some open science teaching resources. **Survey is Now
-Live on SoSciSurvey** As of July 27th, the universal English version of
-our main online survey is now live! We will have it open for one week
-for testing/debugging across all 50+ labs before resetting the data for
-sites to begin collecting data from participants. Our survey monitor,
-[Sophia
-Weissgerber](https://www.uni-kassel.de/fb01/de/institute/psychologie/allgemeine-psychologie/sophia-christin-weissgerber-msc/publikationen.html),
-has worked hard to code a universal survey in SoSciSurvey which is now
-open for contributors to start testing so they can request site specific
-versions, if they need one. Teams not testing in English will use the
-PSA procedures to translate the study materials to their local language
-(all posted to the OSF), and then Sophia will create a language specific
-version for the study with the help of our translation coordinator, [Jan
-Philipp Röer](https://www.researchgate.net/profile/Jan_Roeer/amp). By
-using SoSciSurvey, we are able to provide a boilerplate study experience
-to all interested labs that is both free and accessible globally (via
-internet access). We will also work with labs to create specific
-versions of the survey for those who have more unique needs or who want
-to run an extension of the study. We will allow sites to use other
-survey programs/applications; however, all data must conform to our
-universal data template - which our data monitor, [Daniel
-Dunleavy](https://csw.fsu.edu/person/daniel-dunleavy), will share to the
-[OSF](http://osf.io/n5b3w/) after contributors have finish testing the
-current version. Each lab's data collection plan must be cleared by the
-CREP review team prior to collecting data. **Steps to Participate** If
-you and/or your students are interested in participating in our
-collaborative, student-led project, you will need to take the following
-steps (this is an abbreviated list, see the [CREP
-step-by-step](https://docs.google.com/document/d/1Wtv514fz-_xDgH7UdOQcxUWvB8RtdKU1SCm2G04YMEs/edit?usp=sharing)
-for more detailed information):
+Last year, the Collaborative Replications and Education Project ([CREP](https://osf.io/wfc6u/); pronounced like grape) and the Psychological Science Accelerator (PSA) partnered on a project, now referred to as the [Accelerated CREP](https://osf.io/n5b3w/) (or PSA 004 Justified True Belief).
 
--   **Step 1**: Become a member of the PSA
-    -   The PSA is comprised of 760 researchers representing 548
-        laboratories from 72 countries across 6 continents ([see map
-        here](https://nicholas-coles.shinyapps.io/PSA_Map_Prototype/)).
-    -   You can join easily by providing your contact info
-        [here](https://psysciacc.org/get-involved/).
--   **Step 2**: Sign up for the [Accelerated
-    CREP](https://osf.io/n5b3w/)
-    -   First, [provide us with your
-        information](https://docs.google.com/forms/d/e/1FAIpQLSdUif1jYxmf_Mr6svuPm3oqBC7vm3EjbiBdewiqNgzU-Iz7ng/viewform).
-        -   If your site will have more than one team of researchers
-            collecting data concurrently, you should submit just one OSF
-            page for review. We ask that you describe the multiple teams
-            in your OSF page wiki, and clearly identify the materials,
-            methods, data, and results from each team in your files.
-    -   Then, someone from the CREP will contact you with more
-        instructions and a project number within two business days.
-        -   We will be tracking some details related to each site\'s
-            project
-            [here](https://docs.google.com/spreadsheets/d/1Bmdr6U0Ut5nBpgYbKiEqTfMT_PXmVXq-em4RvZx-5ZY/edit?usp=sharing).
-    -   In the meantime, please feel free to start working on the [CREP
-        step-by-step instructions provided
-        here](https://docs.google.com/document/d/1Wtv514fz-_xDgH7UdOQcxUWvB8RtdKU1SCm2G04YMEs/edit?usp=sharing).
--   **Step 3**: Get Ethics/IRB Approval
-    -   Once you are familiar with the [CREP
-        procedures](https://docs.google.com/document/d/1Wtv514fz-_xDgH7UdOQcxUWvB8RtdKU1SCm2G04YMEs/edit?usp=sharing)
-        and you have been assigned a project number, your next step is
-        to get ethics approval from your institution.
-        -   To help contributors expedite their IRB/Ethics application
-            process, we have provided a template for you to use to fill
-            out your own institution's ethics application - which can be
-            found
-            [here](https://docs.google.com/document/d/1xNKG1a8dhzxFph7HH1JhRUCTg32aUY4RrtHLfB-MyIw/edit?usp=sharing).
--   **Step 4**: Submitting Protocol for Review
-    -   After you have received your institutional ethics approval, you
-        and/or your students will submit your lab's protocol for review
-        to the CREP review team.
-        -   To submit your protocol for review, you will fork your study
-            off the [Accelerated CREP parent OSF
-            page](https://osf.io/n5b3w/) to create your lab's
-            preregistration on the Open Science Framework (OSF).
-            -   Your lab's preregistration will include a written
-                protocol that should match all protocols and procedures
-                set forth in the Stage 1 RRR.
-            -   A video of the methods used for the study.
-            -   Your institutional ethics approval.
-        -   The CREP review team will work with your group to approve
-            your protocol. The goal is approval, no contributors will be
-            denied outright. The review process is just to ensure that
-            your lab understands the study plan entirely.
--   **Step 5**: Collect Data
-    -   After the CREP review team has approved your protocol, you will
-        be cleared to collect data.
-    -   Overall data collection will end on June 1st, 2020.
-        -   Labs who turn in their data report after this date may not
-            have their data represented in the Stage 2 paper.
--   **Step 6**: Submit Data
-    -   After data collection ends or your team reaches its target
-        sample size, your team may submit your data, analysis report,
-        and other information to the CREP for a final review.
-    -   Once approved, we will collate your data into the aggregate
-        dataset for analysis.
-        -   Teams will also post their site level analyses to their
-            preregistered OSF pages.
+The mission of the Accelerator is to accelerate the accumulation of reliable and generalizable evidence in psychological science, while the mission of the CREP is to improve undergraduate training through crowdsourced replication.
 
-**Authorship Requirements and Current Contributions** When you sign up
-to contribute to this study, you must agree to our [Collaboration
-Agreement](https://docs.google.com/document/d/1WZq-_59zNGGGVSmrtBfGQPWQuY9clsH4ImXjdspHF8k/edit?usp=sharing).
-If you have any questions/concerns about this agreement, please email me
-at <HallBF@hendrix.edu>. Contributors who collect a larger sample (N \>
-100) and/or collect non-university participants will be given more
-advanced authorship. Authors can be added to a Registered Replication
-Report at different stages. Details about stage 1 author contributions
-can be found in the manuscript in the \"Author Contributions\" section:
-Preprint: <https://psyarxiv.com/zeux9>. ***What constitutes authorship
-on the final manuscript?*** All authors must make contributions to
-writing - review and editing (which involves approval of the submission)
-and must also make contributions in at least one another category of the
-[CRediT taxonomy](https://www.casrai.org/credit.html) (see table below).
-"Writing - Review and Editing" minimally requires closely reading the
-full manuscript, providing any relevant feedback and suggested edits,
-and confirming approval of submission. Most authors will contribute to
-"Investigation" and "Writing - Review & Editing." PIs of contributing
-labs are responsible for their students and staff working on the
-project. This includes: honestly reporting the contributions of their
-lab members, evaluating whether contributions merit authorship according
-to the above paragraph and the CRediT table below, and verifying that
-contributions are correctly described in any formal publication. PIs are
-also responsible for showing this agreement to lab members who will be
-authors and making sure they agree to it. Author contributions will be
-reported on research products (e.g., the Registered Report submission,
-the final manuscript) using the [CRediT
-taxonomy.](https://www.cell.com/pb/assets/raw/shared/guidelines/CRediT-taxonomy.pdf)
+Over the course of the last year, the CREP and PSA networks have worked together to collaboratively fulfill these two parallel missions by putting together a [registered replication report (RRR)](https://www.psychologicalscience.org/publications/replication), now provisionally accepted at Advances in Methods and Practices in Psychological Science (AMPPS; preprint here: [psyarxiv.com/zeux9](http://psyarxiv.com/zeux9)).
 
-  ------------------------------ ------------------------------ -----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-  **CRediT Contributor Roles**                                  
-  **\#**                         **Role**                       **Definition**
-  1                              ​Conceptualization              ​Ideas; formulation or evolution of overarching research goals and aims.
-  2                              Data curation                  Monitoring activities to annotate (produce metadata), scrub data and maintain research data (including software code, where it is necessary for interpreting the data itself) for initial use and later re-use.
-  3                              Formal analysis                Application of statistical, mathematical, computational, or other formal techniques to analyse or synthesize study data.
-  4                              Funding acquisition ​           ​Acquisition of the financial support for the project leading to this publication.
-  5                              ​Investigation                  ​Conducting a research and investigation process, specifically performing the experiments, or data/evidence collection.
-  6                              ​Methodology                    ​Development or design of methodology; creation of models.
-  7                              Project administration ​        ​Monitoring and coordination responsibility for the research activity planning and execution.
-  8                              ​Resources                      ​Provision of study materials, reagents, materials, patients, laboratory samples, animals, instrumentation, computing resources, or other analysis tools.
-  9                              ​Software                       ​Programming, software development; designing computer programs; implementation of the computer code and supporting algorithms; testing of existing code components.
-  10                             ​Supervision                    ​Oversight and leadership responsibility for the research activity planning and execution, including mentorship external to the core team.
-  11                             ​Validation                     ​Verification, whether as a part of the activity or separate, of the overall replication/reproducibility of results/experiments and other research outputs.
-  12                             ​Visualization                  ​Preparation, creation and/or presentation of the published work, specifically visualization/data presentation.
-  13                             Writing -- original draft ​     ​Preparation, creation and/or presentation of the published work, specifically writing the initial draft (including substantive translation).
-  14                             Writing -- review & editing ​   ​Preparation, creation and/or presentation of the published work by those from the original research group, specifically critical review, commentary or revision -- including pre- or post-publication stages.
-  ------------------------------ ------------------------------ -----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+The purpose of the Accelerated CREP is to harness the power of undergraduate research projects across five continents to address the need for replication in the field of Psychological Science.
+Having students perform replications as part of their psychological science education serves both as a pedagogical tool for teaching junior researchers about open science and as a rigorous scientific method for collecting high quality, transparent data for a field in need of corroboration.
 
-***How will authorship order be determined?*** For the final manuscript,
-authorship will be assigned in tiers according to contributor roles (see
-table) using the [CRediT
-taxonomy](https://www.cell.com/pb/assets/raw/shared/guidelines/CRediT-taxonomy.pdf)
-(see . Contributions will be described in the author note.
+When we first began this project, we didn't know whether we would simply preregister the study or attempt to publish it as a registered report.
+However, after writing a short proposal to AMPPS for the project, we were invited in June of 2018 to submit our study plan as a full [Stage 1 registered replication report (RRR)](https://www.psychologicalscience.org/publications/replication).
 
-  ----------------------------- ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-  **CRediT Authorship Tiers**   
-  **Tier 1**                    **Contributions to conceptualization, methodology, formal analysis, software, or resources, and writing - original draft, review and editing. (e.g., submitting authors, project monitor).**
-  **Tier 2**                    **Major contributions to validation, project administration, and/or writing - original draft, review and editing. Ordered alphabetically unless otherwise determined by discussion with project leadership.**
-  **Tier 3**                    **Investigation and writing - review and editing (Data collection PIs, students, and staff). Ordering alphabetical.**
-  **Tier 4**                    **Supervision and writing - review and editing (e.g., Chartier, Ethics Committee Liaison). Ordered alphabetically with Chartier and Grahe last.**
-  ----------------------------- ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+After several months of writing, planning, and R coding multilevel data simulations and power analyses, we submitted our collaborative study plan in November 2018.
 
-***What if I have questions or concerns related to authorship?*** We
-encourage you to ask questions and raise concerns about authorship as
-early as possible. We suggest directing questions or concerns to Braeden
-Hall (<hallbf@hendrix.edu>), Jordan Wagge (<jordan.wagge@avila.edu>),
-the director of the CREP (Jon Grahe, <graheje@plu.edu>), or to any
-[director, associate director, or assistant director of the
-PSA](https://psysciacc.org/people/), including: associate directors
-Heather Urry and Charlie Ebersole, and director Chris Chartier.
-**Educational Tools** If you would like some awesome open resources on
-teaching with replication and other great educational open science
-tools, check out this OSF page: [Consolidating Teaching
-Resources](http://osf.io/bts5d/wiki/home/) If you would like any more
-information or have questions about how to build a solid curriculum
-around open science, please don\'t hesitate to reach out to us for more
-resources. We are a team of enthusiastic replicators and educators, and
-we welcome any and all to join the project, especially students!
+In January 2019, AMPPS requested that we resubmit our paper with revisions that considerably improved the study plan.
+After making these revisions and other improvements, our team resubmitted the paper back to AMPPS for review in February 2019.
 
-## -Braeden Hall
+In April 2019, AMPPS requested a few additional changes, which were resubmitted the following month.
+And in June 2019, the Accelerated CREP Stage 1 RRR was provisionally accepted at AMPPS.
+A lot of changes have been made to the Accelerated CREP project over the last year since its inception, and many of those changes arose from our decision to publish our plan as a registered report.
 
+We originally planned a very simple direct replication, but the AMPPS editor and reviewers made suggestions for how we could improve our design, including testing similar stimuli as a random factor to improve our test's generalizability, adjusting our cross-cultural and covariate analysis plans, and improving our theoretical precision.
+
+One of the original authors also suggested that we transition from using a binary response to a scaled response for a more sensitive measure of people's attributions of knowledge.
+When making all of these changes, it was also important for us to always consider student feasibility against other goals of the study.
+And, while publishing a registered report considerably delayed our original study timeline, it has no doubt resulted in a much more rigorous, much more fine tuned study from which students can learn.
+
+Due to the delays in our study timeline, we decided to allow some sites who had written their curriculum around the replicated Turri, Buckwalter, and Blouw (2015) study to participate in a traditional CREP preregistered direct replication with their students - which can all be found forked off the [Accelerated CREP's OSF page](https://osf.io/n5b3w/).
+The data from these direct replication studies will not be used for our primary planned multilevel analyses, but they may serve as an interesting comparison to the rest of the study.
+
+The first phase of this joint study took a lot of collaboration and planning, so we're eager to begin data collection!
+See below for more information about how to participate, using SoSciSurvey (and alternatives), CREP procedures, translation procedures, and some open science teaching resources.
+
+## Survey is Now Live on SoSciSurvey 
+
+As of July 27th, the universal English version of our main online survey is now live!
+We will have it open for one week for testing/debugging across all 50+ labs before resetting the data for sites to begin collecting data from participants.
+
+Our survey monitor, [Sophia Weissgerber](https://www.uni-kassel.de/fb01/de/institute/psychologie/allgemeine-psychologie/sophia-christin-weissgerber-msc/publikationen.html), has worked hard to code a universal survey in SoSciSurvey which is now open for contributors to start testing so they can request site specific versions, if they need one.
+
+Teams not testing in English will use the PSA procedures to translate the study materials to their local language (all posted to the OSF), and then Sophia will create a language specific version for the study with the help of our translation coordinator, [Jan Philipp Röer](https://www.researchgate.net/profile/Jan_Roeer/amp).
+
+By using SoSciSurvey, we are able to provide a boilerplate study experience to all interested labs that is both free and accessible globally (via internet access).
+We will also work with labs to create specific versions of the survey for those who have more unique needs or who want to run an extension of the study.
+
+We will allow sites to use other survey programs/applications; however, all data must conform to our universal data template - which our data monitor, [Daniel Dunleavy](https://csw.fsu.edu/person/daniel-dunleavy), will share to the [OSF](http://osf.io/n5b3w/) after contributors have finish testing the current version.
+Each lab's data collection plan must be cleared by the CREP review team prior to collecting data.
+
+## Steps to Participate 
+
+If you and/or your students are interested in participating in our collaborative, student-led project, you will need to take the following steps (this is an abbreviated list, see the [CREP step-by-step](https://docs.google.com/document/d/1Wtv514fz-_xDgH7UdOQcxUWvB8RtdKU1SCm2G04YMEs/edit?usp=sharing) for more detailed information):
+
+- **Step 1**: Become a member of the PSA
+  - The PSA is comprised of 760 researchers representing 548 laboratories from 72 countries across 6 continents ([see map here](https://nicholas-coles.shinyapps.io/PSA_Map_Prototype/)).
+  - You can join easily by providing your contact info [here](https://psysciacc.org/get-involved/).
+- **Step 2**: Sign up for the [Accelerated CREP](https://osf.io/n5b3w/)
+  - First, [provide us with your information](https://docs.google.com/forms/d/e/1FAIpQLSdUif1jYxmf_Mr6svuPm3oqBC7vm3EjbiBdewiqNgzU-Iz7ng/viewform).
+    - If your site will have more than one team of researchers collecting data concurrently, you should submit just one OSF page for review. We ask that you describe the multiple teams in your OSF page wiki, and clearly identify the materials, methods, data, and results from each team in your files.
+  - Then, someone from the CREP will contact you with more instructions and a project number within two business days.
+    - We will be tracking some details related to each site's project [here](https://docs.google.com/spreadsheets/d/1Bmdr6U0Ut5nBpgYbKiEqTfMT_PXmVXq-em4RvZx-5ZY/edit?usp=sharing).
+  - In the meantime, please feel free to start working on the [CREP step-by-step instructions provided here](https://docs.google.com/document/d/1Wtv514fz-_xDgH7UdOQcxUWvB8RtdKU1SCm2G04YMEs/edit?usp=sharing).
+- **Step 3**: Get Ethics/IRB Approval
+  - Once you are familiar with the [CREP procedures](https://docs.google.com/document/d/1Wtv514fz-_xDgH7UdOQcxUWvB8RtdKU1SCm2G04YMEs/edit?usp=sharing) and you have been assigned a project number, your next step is to get ethics approval from your institution.
+    - To help contributors expedite their IRB/Ethics application process, we have provided a template for you to use to fill out your own institution's ethics application - which can be found [here](https://docs.google.com/document/d/1xNKG1a8dhzxFph7HH1JhRUCTg32aUY4RrtHLfB-MyIw/edit?usp=sharing).
+- **Step 4**: Submitting Protocol for Review
+  - After you have received your institutional ethics approval, you and/or your students will submit your lab's protocol for review to the CREP review team.
+    - To submit your protocol for review, you will fork your study off the [Accelerated CREP parent OSF page](https://osf.io/n5b3w/) to create your lab's preregistration on the Open Science Framework (OSF).
+      - Your lab's preregistration will include a written protocol that should match all protocols and procedures set forth in the Stage 1 RRR.
+      - A video of the methods used for the study.
+      - Your institutional ethics approval.
+    - The CREP review team will work with your group to approve your protocol. The goal is approval, no contributors will be denied outright. The review process is just to ensure that your lab understands the study plan entirely.
+- **Step 5**: Collect Data
+  - After the CREP review team has approved your protocol, you will be cleared to collect data.
+  - Overall data collection will end on June 1st, 2020.
+    - Labs who turn in their data report after this date may not have their data represented in the Stage 2 paper.
+- **Step 6**: Submit Data
+  - After data collection ends or your team reaches its target sample size, your team may submit your data, analysis report, and other information to the CREP for a final review.
+  - Once approved, we will collate your data into the aggregate dataset for analysis.
+    - Teams will also post their site level analyses to their preregistered OSF pages.
+
+## Authorship Requirements and Current Contributions 
+
+When you sign up to contribute to this study, you must agree to our [Collaboration Agreement](https://docs.google.com/document/d/1WZq-_59zNGGGVSmrtBfGQPWQuY9clsH4ImXjdspHF8k/edit?usp=sharing).
+If you have any questions/concerns about this agreement, please email me at [HallBF\@hendrix.edu](mailto:HallBF@hendrix.edu){.email}.
+Contributors who collect a larger sample (N \> 100) and/or collect non-university participants will be given more advanced authorship.
+Authors can be added to a Registered Replication Report at different stages.
+Details about stage 1 author contributions can be found in the manuscript in the "Author Contributions" section: Preprint: <https://psyarxiv.com/zeux9>.
+
+### What constitutes authorship on the final manuscript? 
+
+All authors must make contributions to writing - review and editing (which involves approval of the submission) and must also make contributions in at least one another category of the [CRediT taxonomy](https://www.casrai.org/credit.html) (see table below).
+
+"Writing - Review and Editing" minimally requires closely reading the full manuscript, providing any relevant feedback and suggested edits, and confirming approval of submission.
+
+Most authors will contribute to "Investigation" and "Writing - Review & Editing." PIs of contributing labs are responsible for their students and staff working on the project.
+This includes: honestly reporting the contributions of their lab members, evaluating whether contributions merit authorship according to the above paragraph and the CRediT table below, and verifying that contributions are correctly described in any formal publication.
+
+PIs are also responsible for showing this agreement to lab members who will be authors and making sure they agree to it.
+Author contributions will be reported on research products (e.g., the Registered Report submission, the final manuscript) using the [CRediT taxonomy.](https://www.cell.com/pb/assets/raw/shared/guidelines/CRediT-taxonomy.pdf)
+
+|  |  |  |
+|:---|----|----|
+| **CRediT Contributor Roles** |  |  |
+| **\#** | **Role** | **Definition** |
+| 1 | ​Conceptualization | ​Ideas; formulation or evolution of overarching research goals and aims. |
+| 2 | Data curation | Monitoring activities to annotate (produce metadata), scrub data and maintain research data (including software code, where it is necessary for interpreting the data itself) for initial use and later re-use. |
+| 3 | Formal analysis | Application of statistical, mathematical, computational, or other formal techniques to analyse or synthesize study data. |
+| 4 | Funding acquisition ​ | ​Acquisition of the financial support for the project leading to this publication. |
+| 5 | ​Investigation | ​Conducting a research and investigation process, specifically performing the experiments, or data/evidence collection. |
+| 6 | ​Methodology | ​Development or design of methodology; creation of models. |
+| 7 | Project administration ​ | ​Monitoring and coordination responsibility for the research activity planning and execution. |
+| 8 | ​Resources | ​Provision of study materials, reagents, materials, patients, laboratory samples, animals, instrumentation, computing resources, or other analysis tools. |
+| 9 | ​Software | ​Programming, software development; designing computer programs; implementation of the computer code and supporting algorithms; testing of existing code components. |
+| 10 | ​Supervision | ​Oversight and leadership responsibility for the research activity planning and execution, including mentorship external to the core team. |
+| 11 | ​Validation | ​Verification, whether as a part of the activity or separate, of the overall replication/reproducibility of results/experiments and other research outputs. |
+| 12 | ​Visualization | ​Preparation, creation and/or presentation of the published work, specifically visualization/data presentation. |
+| 13 | Writing -- original draft ​ | ​Preparation, creation and/or presentation of the published work, specifically writing the initial draft (including substantive translation). |
+| 14 | Writing -- review & editing ​ | ​Preparation, creation and/or presentation of the published work by those from the original research group, specifically critical review, commentary or revision -- including pre- or post-publication stages. |
+
+### How will authorship order be determined? 
+
+For the final manuscript, authorship will be assigned in tiers according to contributor roles (see table) using the [CRediT taxonomy](https://www.cell.com/pb/assets/raw/shared/guidelines/CRediT-taxonomy.pdf) (see . Contributions will be described in the author note.
+
+|  |  |
+|:---|----|
+| **CRediT Authorship Tiers** |  |
+| **Tier 1** | **Contributions to conceptualization, methodology, formal analysis, software, or resources, and writing - original draft, review and editing. (e.g., submitting authors, project monitor).** |
+| **Tier 2** | **Major contributions to validation, project administration, and/or writing - original draft, review and editing. Ordered alphabetically unless otherwise determined by discussion with project leadership.** |
+| **Tier 3** | **Investigation and writing - review and editing (Data collection PIs, students, and staff). Ordering alphabetical.** |
+| **Tier 4** | **Supervision and writing - review and editing (e.g., Chartier, Ethics Committee Liaison). Ordered alphabetically with Chartier and Grahe last.** |
+
+### What if I have questions or concerns related to authorship? 
+
+We encourage you to ask questions and raise concerns about authorship as early as possible.
+We suggest directing questions or concerns to Braeden Hall ([hallbf\@hendrix.edu](mailto:hallbf@hendrix.edu){.email}), Jordan Wagge ([jordan.wagge\@avila.edu](mailto:jordan.wagge@avila.edu){.email}), the director of the CREP (Jon Grahe, [graheje\@plu.edu](mailto:graheje@plu.edu){.email}), or to any [director, associate director, or assistant director of the PSA](https://psysciacc.org/people/), including: associate directors Heather Urry and Charlie Ebersole, and director Chris Chartier.
+
+## Educational Tools 
+
+If you would like some awesome open resources on teaching with replication and other great educational open science tools, check out this OSF page: [Consolidating Teaching Resources](http://osf.io/bts5d/wiki/home/) If you would like any more information or have questions about how to build a solid curriculum around open science, please don't hesitate to reach out to us for more resources.
+We are a team of enthusiastic replicators and educators, and we welcome any and all to join the project, especially students!
+
+**-Braeden Hall**

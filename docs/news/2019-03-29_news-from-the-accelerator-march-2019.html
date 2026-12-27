@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.9.37">
+<meta name="generator" content="quarto-1.10.19">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -14,10 +14,13 @@
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
 */
-code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: min(4vw, 1.5em);}
-div.column{flex: auto; overflow-x: auto;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -42,14 +45,14 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-7f8f88aac4f3542376d5c11b86a4c14d.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-d0ae9245876894da5ac7e18953ecc5cc.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-7f8f88aac4f3542376d5c11b86a4c14d.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-b626d73c4c936ccc3cb08be7d45d1df6.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-0d78c18d2b0283c889940723cd1570df.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-f5f386cda2c2c86e4f14ab36e662a0f0.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-0d78c18d2b0283c889940723cd1570df.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-3a3972a4d0f2da95b1eddbf7cd9742eb.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-4e1acf42bbaa21ce6b9467348d4ed5bd.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-3a3972a4d0f2da95b1eddbf7cd9742eb.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <link href="../site_libs/quarto-contrib/academicons-1.9.2/all.css" rel="stylesheet">
 <link href="../site_libs/quarto-contrib/academicons-1.9.2/size.css" rel="stylesheet">
 <script id="quarto-search-options" type="application/json">{
@@ -84,7 +87,7 @@ ul.task-list li input[type="checkbox"] {
 
 </head>
 
-<body class="nav-fixed fullcontent quarto-light"><script id="quarto-html-before-body" type="application/javascript">
+<body class="nav-fixed quarto-light"><script id="quarto-html-before-body" type="application/javascript">
     const toggleBodyColorMode = (bsSheetEl) => {
       const mode = bsSheetEl.getAttribute("data-mode");
       const bodyEl = window.document.querySelector("body");
@@ -431,7 +434,19 @@ ul.task-list li input[type="checkbox"] {
 <div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
 <!-- sidebar -->
 <!-- margin-sidebar -->
-    
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#study-updates" id="toc-study-updates" class="nav-link active" data-scroll-target="#study-updates"><strong>Study Updates</strong></a></li>
+  <li><a href="#funding" id="toc-funding" class="nav-link" data-scroll-target="#funding">Funding</a></li>
+  <li><a href="#policy-documents" id="toc-policy-documents" class="nav-link" data-scroll-target="#policy-documents">Policy Documents</a></li>
+  <li><a href="#interesting-links-and-opportunities" id="toc-interesting-links-and-opportunities" class="nav-link" data-scroll-target="#interesting-links-and-opportunities">Interesting Links and Opportunities</a></li>
+  <li><a href="#psa-talks" id="toc-psa-talks" class="nav-link" data-scroll-target="#psa-talks">PSA Talks</a></li>
+  </ul>
+</nav>
+    </div>
 <!-- main -->
 <main class="content" id="quarto-document-content">
 
@@ -440,7 +455,13 @@ ul.task-list li input[type="checkbox"] {
 <div class="quarto-title">
 <h1 class="title">News from the Accelerator - March 2019</h1>
   <div class="quarto-categories">
-    <div class="quarto-category">monthly update</div>
+    <div class="quarto-category">Newsletter</div>
+    <div class="quarto-category">PSA001 Face Perception</div>
+    <div class="quarto-category">PSA002 Object Orientation</div>
+    <div class="quarto-category">PSA003 Gendered Prejudice</div>
+    <div class="quarto-category">PSA004 True Belief</div>
+    <div class="quarto-category">PSA005 Stereotype Threat</div>
+    <div class="quarto-category">PSA006 Trolley Problem</div>
   </div>
   </div>
 
@@ -470,11 +491,15 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<p>March has been a particularly active month for the PSA, and we are building serious momentum collecting data, preparing multiple studies to begin data collection, and establishing new PSA policies around data management and ethics approvals. The network also continues to grow (556 researchers, 446 laboratories, 65 countries)! Nick Coles is regularly updating <a href="https://nicholas-coles.shinyapps.io/PSA_Map_Prototype/" target="_blank">this map</a> to reflect our ever-expanding roster of member researchers. If you don't see yourself or your lab on the map, let us know! Congratulations and thank yous are in order for Chuan-Peng Hu and Ilker Dalgar who will both be taking up roles as Assistant Directors of the PSA for the Translation and Cultural Diversity Committee. We will be working with Chuan-Peng and Ilker to, among other things, identify translation coordinators for all PSA projects and to further refine and improve our translation procedures. Thank you to Oscar Oviedo Trespalacios who served this role for many months and was integral in creating our initial PSA translation policies!</p>
+<p>March has been a particularly active month for the PSA, and we are building serious momentum collecting data, preparing multiple studies to begin data collection, and establishing new PSA policies around data management and ethics approvals.</p>
+<p>The network also continues to grow (556 researchers, 446 laboratories, 65 countries)! Nick Coles is regularly updating <a href="https://nicholas-coles.shinyapps.io/PSA_Map_Prototype/" target="_blank">this map</a> to reflect our ever-expanding roster of member researchers. If you don’t see yourself or your lab on the map, let us know!</p>
+<p>Congratulations and thank yous are in order for Chuan-Peng Hu and Ilker Dalgar who will both be taking up roles as Assistant Directors of the PSA for the Translation and Cultural Diversity Committee.</p>
+<p>We will be working with Chuan-Peng and Ilker to, among other things, identify translation coordinators for all PSA projects and to further refine and improve our translation procedures.</p>
+<p>Thank you to Oscar Oviedo Trespalacios who served this role for many months and was integral in creating our initial PSA translation policies!</p>
 <section id="study-updates" class="level1">
 <h1><strong>Study Updates</strong></h1>
 <ul>
-<li>001 FACE PERCEPTION. We've collected data from over 7,000 participants! This study is right on track to wrap up by the planned end of data collection in September.</li>
+<li>001 FACE PERCEPTION. We’ve collected data from over 7,000 participants! This study is right on track to wrap up by the planned end of data collection in September.</li>
 <li>002 OBJECT ORIENTATION &amp; 003 GENDERED PREJUDICE. Labs are securing IRB approval and contributors are translating materials into their local languages.</li>
 <li>004 TRUE BELIEF. Still under review. Fingers crossed!</li>
 <li>005 STEREOTYPE THREAT. IRB materials have been drafted and put through a final review with the ethics committee. They will be shared with labs very soon.</li>
@@ -511,7 +536,9 @@ ul.task-list li input[type="checkbox"] {
 <li>Braeden Hall gave a talk on both the CREP and the PSA as part of an ECR-led Open Science in Action symposium.</li>
 <li>Ben Jones gave a talk on the PSA at Abertay University</li>
 </ul>
-<p>Thanks for spreading the word! <img src="https://pbs.twimg.com/media/D1hoOPMWsAEUpvZ.jpg" width="358" height="268"> <img src="https://pbs.twimg.com/media/D2N0kAWX4AA2krq.jpg" width="356" height="223"> <img src="https://pbs.twimg.com/media/D00dnW2X4AA0t6p.jpg" width="358" height="268"> <a href="https://www.facebook.com/psysciacc/" target="_blank" rel="noopener noreferrer">PSA Facebook</a> <a href="https://twitter.com/PsySciAcc" target="_blank" rel="noopener noreferrer">PSA Twitter</a></p>
+<p>Thanks for spreading the word!</p>
+<p><img src="https://pbs.twimg.com/media/D1hoOPMWsAEUpvZ.jpg" width="358" height="268"> <img src="https://pbs.twimg.com/media/D2N0kAWX4AA2krq.jpg" width="356" height="223"> <img src="https://pbs.twimg.com/media/D00dnW2X4AA0t6p.jpg" width="358" height="268"></p>
+<p><a href="https://www.facebook.com/psysciacc/" target="_blank" rel="noopener noreferrer">PSA Facebook</a> <a href="https://twitter.com/PsySciAcc" target="_blank" rel="noopener noreferrer">PSA Twitter</a></p>
 
 
 </section>

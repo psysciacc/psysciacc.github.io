@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.9.37">
+<meta name="generator" content="quarto-1.10.19">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -14,10 +14,13 @@
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
 */
-code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: min(4vw, 1.5em);}
-div.column{flex: auto; overflow-x: auto;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -42,14 +45,14 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-7f8f88aac4f3542376d5c11b86a4c14d.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-d0ae9245876894da5ac7e18953ecc5cc.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-7f8f88aac4f3542376d5c11b86a4c14d.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-b626d73c4c936ccc3cb08be7d45d1df6.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-0d78c18d2b0283c889940723cd1570df.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-f5f386cda2c2c86e4f14ab36e662a0f0.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-0d78c18d2b0283c889940723cd1570df.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-3a3972a4d0f2da95b1eddbf7cd9742eb.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-4e1acf42bbaa21ce6b9467348d4ed5bd.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-3a3972a4d0f2da95b1eddbf7cd9742eb.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <link href="../site_libs/quarto-contrib/academicons-1.9.2/all.css" rel="stylesheet">
 <link href="../site_libs/quarto-contrib/academicons-1.9.2/size.css" rel="stylesheet">
 <script id="quarto-search-options" type="application/json">{
@@ -84,7 +87,7 @@ ul.task-list li input[type="checkbox"] {
 
 </head>
 
-<body class="nav-fixed fullcontent quarto-light"><script id="quarto-html-before-body" type="application/javascript">
+<body class="nav-fixed quarto-light"><script id="quarto-html-before-body" type="application/javascript">
     const toggleBodyColorMode = (bsSheetEl) => {
       const mode = bsSheetEl.getAttribute("data-mode");
       const bodyEl = window.document.querySelector("body");
@@ -431,7 +434,23 @@ ul.task-list li input[type="checkbox"] {
 <div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
 <!-- sidebar -->
 <!-- margin-sidebar -->
-    
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#feasibility" id="toc-feasibility" class="nav-link active" data-scroll-target="#feasibility">Feasibility</a></li>
+  <li><a href="#characteristics-of-strong-submissions" id="toc-characteristics-of-strong-submissions" class="nav-link" data-scroll-target="#characteristics-of-strong-submissions">Characteristics of strong submissions</a></li>
+  <li><a href="#submission-format-and-guidelines" id="toc-submission-format-and-guidelines" class="nav-link" data-scroll-target="#submission-format-and-guidelines">Submission Format and Guidelines</a>
+  <ul>
+  <li><a href="#introduction" id="toc-introduction" class="nav-link" data-scroll-target="#introduction">Introduction</a></li>
+  <li><a href="#method" id="toc-method" class="nav-link" data-scroll-target="#method">Method</a></li>
+  <li><a href="#results" id="toc-results" class="nav-link" data-scroll-target="#results">Results</a></li>
+  <li><a href="#supplemental-materials" id="toc-supplemental-materials" class="nav-link" data-scroll-target="#supplemental-materials">Supplemental Materials</a></li>
+  </ul></li>
+  </ul>
+</nav>
+    </div>
 <!-- main -->
 <main class="content" id="quarto-document-content">
 
@@ -440,7 +459,7 @@ ul.task-list li input[type="checkbox"] {
 <div class="quarto-title">
 <h1 class="title">The Psychological Science Accelerator Calls for Study Submissions</h1>
   <div class="quarto-categories">
-    <div class="quarto-category">call for submissions</div>
+    <div class="quarto-category">Call for Study Submissions</div>
   </div>
   </div>
 
@@ -471,9 +490,23 @@ ul.task-list li input[type="checkbox"] {
 
 
 <p><img src="images/patrick-tomasso-406271-unsplash-e1560600901676.jpg?w=530" class="img-fluid"></p>
-<p>The Psychological Science Accelerator (PSA), a network of over 500 labs collaborating to collect psychological data from large-scale international samples of people, is currently accepting study proposals from all areas of psychological science. Anyone can submit a proposal, regardless of PSA membership status, research area, methodology, or career stage. We especially encourage submissions in research areas including but not limited to clinical psychology, community psychology, developmental psychology, and neuroscience. The deadline for submission is September 15th, 2019. The mission of the PSA is to accelerate the accumulation of reliable and generalizable evidence in psychological science, reducing the distance between the truth about human behavior and mental processes and our current understanding. For a full overview of the PSA, please see our paper introducing our policies and procedures (<a href="https://psyarxiv.com/785qu/" class="uri">https://psyarxiv.com/785qu/</a>). For information on previous successful submissions, please see each study’s status page, with descriptions and links to study materials and preprints (<a href="https://psysciacc.org/studies/" class="uri">https://psysciacc.org/studies/</a>).</p>
+<p>The Psychological Science Accelerator (PSA), a network of over 500 labs collaborating to collect psychological data from large-scale international samples of people, is currently accepting study proposals from all areas of psychological science.</p>
+<p>Anyone can submit a proposal, regardless of PSA membership status, research area, methodology, or career stage. We especially encourage submissions in research areas including but not limited to clinical psychology, community psychology, developmental psychology, and neuroscience. The deadline for submission is September 15th, 2019.</p>
+<p>The mission of the PSA is to accelerate the accumulation of reliable and generalizable evidence in psychological science, reducing the distance between the truth about human behavior and mental processes and our current understanding.</p>
+<p>For a full overview of the PSA, please see our paper introducing our policies and procedures (<a href="https://psyarxiv.com/785qu/" class="uri">https://psyarxiv.com/785qu/</a>).</p>
+<p>For information on previous successful submissions, please see each study’s status page, with descriptions and links to study materials and preprints (<a href="https://psysciacc.org/studies/" class="uri">https://psysciacc.org/studies/</a>).</p>
 <p><img src="images/capture.jpg" class="img-fluid"></p>
-<p>Proposed studies can test novel hypotheses or focus on the replication of previous findings, can be basic or applied in focus, and can be exploratory or confirmatory in nature. Because accepted studies will likely involve considerable use of resources, the study selection process begins with the evaluation of a stage 1 <a href="https://osf.io/8mpji/">Registered Report</a> style submission. Once submitted, the proposals will be masked and checked for completeness. Then, our Study Selection Committee will conduct an initial evaluation of all proposed studies (see below for more information on the feasibility check portion of this initial evaluation), and vote on their acceptability for further consideration. Studies that pass this check will be fully evaluated by 6-11 peer reviewers, shared with all members of the PSA network to be rated, and either provisionally accepted or rejected by the Study Selection Committee. Studies that are provisionally accepted enter a second stage of preparation and final evaluation before the PSA officially accepts the project, makes a public announcement, and recruits data collection labs. During this second stage of preparation and evaluation, the PSA and proposing authors collectively conduct a needs assessment. The goal is to identify all of the resources the provisionally-accepted project will need in terms of methodology, funding, translation, ethics, data monitor, project monitor, and logistics. This is an in-depth feasibility evaluation that will ensure that the project, if officially accepted, can be carried out to a high standard for rigor. Projects that pass the in-depth feasibility evaluation proceed to the preparation phase. During this phase, the PSA assigns key PSA personnel to the project, including a project monitor, methodologist, data monitor, ethics monitor, and translation monitor in accordance with the needs assessment (these roles can be filled by proposing authors if they have the skills and capacity to do so). This group will then meet with the proposing authors to 1) establish a collaboration agreement, 2) identify who will be the lead communicator with data collection labs, and 3) establish a clear deadline for the proposing authors to convert their PSA proposal into a journal-quality draft of a Stage 1 Registered Report (RR). This journal-quality draft RR represents the final record of the motivation for the study and the methods to be used, including analysis plan. PSA directors will review the RR to make the final decision about whether to officially accept the project and make a public announcement to recruit data collection labs (with a link to the RR). Projects that are officially accepted move to the next stage of preparation, in which proposing authors will revise the RR based on feedback on the draft sent out to data collection labs and obtain ethics approval at their primary institution. Even after official acceptance, PSA studies may go through revisions. For instance, reviewers at journals may suggest additional measures or procedural changes. Accepted proposals are not unchangeable. However, proposing authors and the PSA will make every effort to minimize the likelihood of post-acceptance changes. If the changes necessary after acceptance are too many in number or too significant, the PSA may ask proposing authors to withdraw their project and resubmit it during the next call for studies. Changes that are most likely to trigger a request for resubmission are those that increase the burden on data collecting sites. After official acceptance, all review materials (submissions, peer reviews, network ratings, and Study Selection Committee decision letters) will be made publicly available for accepted submissions, but not rejected submissions.</p>
+<p>Proposed studies can test novel hypotheses or focus on the replication of previous findings, can be basic or applied in focus, and can be exploratory or confirmatory in nature. Because accepted studies will likely involve considerable use of resources, the study selection process begins with the evaluation of a stage 1 <a href="https://osf.io/8mpji/">Registered Report</a> style submission.</p>
+<p>Once submitted, the proposals will be masked and checked for completeness. Then, our Study Selection Committee will conduct an initial evaluation of all proposed studies (see below for more information on the feasibility check portion of this initial evaluation), and vote on their acceptability for further consideration.</p>
+<p>Studies that pass this check will be fully evaluated by 6-11 peer reviewers, shared with all members of the PSA network to be rated, and either provisionally accepted or rejected by the Study Selection Committee.</p>
+<p>Studies that are provisionally accepted enter a second stage of preparation and final evaluation before the PSA officially accepts the project, makes a public announcement, and recruits data collection labs.</p>
+<p>During this second stage of preparation and evaluation, the PSA and proposing authors collectively conduct a needs assessment. The goal is to identify all of the resources the provisionally-accepted project will need in terms of methodology, funding, translation, ethics, data monitor, project monitor, and logistics. This is an in-depth feasibility evaluation that will ensure that the project, if officially accepted, can be carried out to a high standard for rigor.</p>
+<p>Projects that pass the in-depth feasibility evaluation proceed to the preparation phase. During this phase, the PSA assigns key PSA personnel to the project, including a project monitor, methodologist, data monitor, ethics monitor, and translation monitor in accordance with the needs assessment (these roles can be filled by proposing authors if they have the skills and capacity to do so).</p>
+<p>This group will then meet with the proposing authors to 1) establish a collaboration agreement, 2) identify who will be the lead communicator with data collection labs, and 3) establish a clear deadline for the proposing authors to convert their PSA proposal into a journal-quality draft of a Stage 1 Registered Report (RR).</p>
+<p>This journal-quality draft RR represents the final record of the motivation for the study and the methods to be used, including analysis plan. PSA directors will review the RR to make the final decision about whether to officially accept the project and make a public announcement to recruit data collection labs (with a link to the RR).</p>
+<p>Projects that are officially accepted move to the next stage of preparation, in which proposing authors will revise the RR based on feedback on the draft sent out to data collection labs and obtain ethics approval at their primary institution. Even after official acceptance, PSA studies may go through revisions. For instance, reviewers at journals may suggest additional measures or procedural changes. Accepted proposals are not unchangeable.</p>
+<p>However, proposing authors and the PSA will make every effort to minimize the likelihood of post-acceptance changes. If the changes necessary after acceptance are too many in number or too significant, the PSA may ask proposing authors to withdraw their project and resubmit it during the next call for studies.</p>
+<p>Changes that are most likely to trigger a request for resubmission are those that increase the burden on data collecting sites. After official acceptance, all review materials (submissions, peer reviews, network ratings, and Study Selection Committee decision letters) will be made publicly available for accepted submissions, but not rejected submissions.</p>
 <section id="feasibility" class="level2">
 <h2 class="anchored" data-anchor-id="feasibility">Feasibility</h2>
 <p>All feasibility decisions are made with respect to our current, and ever-changing, resources. Although the PSA is comprised of hundreds of labs from around the world who have agreed, in principle, to volunteer some of their resources to PSA projects, we may not be able to accommodate all types of designs. A few important feasibility considerations that may result in a study not moving beyond the feasibility check include:</p>
@@ -516,16 +549,21 @@ ul.task-list li input[type="checkbox"] {
 </section>
 <section id="method" class="level3">
 <h3 class="anchored" data-anchor-id="method">Method</h3>
-<p>A full description of proposed sample characteristics, including criteria for data inclusion and exclusion (e.g., outlier extraction). Procedures for objectively defining exclusion criteria caused by technical errors or for any other reasons must be specified, including details of how and under what conditions data would be replaced. A description of study procedures in sufficient detail to allow another researcher to repeat the methodology exactly, without requiring further information. Proposed analysis pipeline, including all preprocessing steps, and a precise description of all planned analyses, including appropriate correction for multiple comparisons. Specify all covariates or regressors. Specify analysis decisions that are contingent on the outcome of prior analyses.</p>
+<p>A full description of proposed sample characteristics, including criteria for data inclusion and exclusion (e.g., outlier extraction).</p>
+<p>Procedures for objectively defining exclusion criteria caused by technical errors or for any other reasons must be specified, including details of how and under what conditions data would be replaced. A description of study procedures in sufficient detail to allow another researcher to repeat the methodology exactly, without requiring further information.</p>
+<p>Proposed analysis pipeline, including all preprocessing steps, and a precise description of all planned analyses, including appropriate correction for multiple comparisons. Specify all covariates or regressors. Specify analysis decisions that are contingent on the outcome of prior analyses.</p>
 </section>
 <section id="results" class="level3">
 <h3 class="anchored" data-anchor-id="results">Results</h3>
-<p>Studies involving Neyman-Pearson inference must include a statistical power analysis. Estimated effect sizes should be justified with reference to the existing literature or theory. Because publication bias inflates published estimates of effect size, power analysis should be based on the lowest available or meaningful estimate of the effect size. In the case of highly uncertain effect sizes, a variable sample size and interim data analysis is permissible but with inspection points stated in advance, <a href="https://onlinelibrary.wiley.com/doi/abs/10.1002/ejsp.2023">appropriate Type I error correction for ‘peeking’ employed</a>, and a final stopping rule for data collection outlined. For studies involving analyses with Bayes factors, the predictions of the theory must be specified so that a Bayes factor can be calculated. Authors should indicate what distribution will be used to represent the predictions of the theory and how its parameters will be specified. Full descriptions must be provided of any outcome-neutral criteria that must be met for successful testing of the stated hypotheses. Such quality checks might include the absence of floor or ceiling effects in data distributions, positive controls, or other quality checks that are orthogonal to the experimental hypotheses.</p>
+<p>Studies involving Neyman-Pearson inference must include a statistical power analysis. Estimated effect sizes should be justified with reference to the existing literature or theory. Because publication bias inflates published estimates of effect size, power analysis should be based on the lowest available or meaningful estimate of the effect size.</p>
+<p>In the case of highly uncertain effect sizes, a variable sample size and interim data analysis is permissible but with inspection points stated in advance, <a href="https://onlinelibrary.wiley.com/doi/abs/10.1002/ejsp.2023">appropriate Type I error correction for ‘peeking’ employed</a>, and a final stopping rule for data collection outlined.</p>
+<p>For studies involving analyses with Bayes factors, the predictions of the theory must be specified so that a Bayes factor can be calculated. Authors should indicate what distribution will be used to represent the predictions of the theory and how its parameters will be specified.</p>
+<p>Full descriptions must be provided of any outcome-neutral criteria that must be met for successful testing of the stated hypotheses. Such quality checks might include the absence of floor or ceiling effects in data distributions, positive controls, or other quality checks that are orthogonal to the experimental hypotheses.</p>
 </section>
 <section id="supplemental-materials" class="level3">
 <h3 class="anchored" data-anchor-id="supplemental-materials">Supplemental Materials</h3>
 <p>Include full questionnaires, stimuli, and materials needed to conduct the study. Pilot data can be included to establish proof of concept, effect size estimations, or feasibility of proposed methods. Simulated data and analysis scripts are ideal for clarity of the exclusion criteria and analysis plan.</p>
-<p><em>These guidelines were adapted from <a href="https://osf.io/pukzy">https://osf.io/pukzy</a></em></p>
+<p><em>These guidelines were adapted from <a href="https://osf.io/pukzy" class="uri">https://osf.io/pukzy</a></em></p>
 <p>Submissions can be made via <a href="https://forms.gle/hfktw1s1S5fNCueb6">this google form</a>. Submissions will be accepted until 23:59 in the last time zone on earth on September 15th, 2019. If you have any questions, do not hesitate to email the PSA Director (Chris Chartier, cchartie@ashland.edu).</p>
 
 
