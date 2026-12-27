@@ -2,8 +2,14 @@
 title: "News from the Accelerator – August & September 2020"
 author: "Chris Chartier"
 date: 2020-10-02
+format:
+  html:
+    toc: true
+    toc-depth: 4
+    toc-location: right
 categories:
-  - mailchimp backup
+  - Accelerators Update
+  - Mailchimp Backup
 ---
 
 Accelerators,

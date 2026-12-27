@@ -2,12 +2,20 @@
 title: "PSA - June 2020"
 author: "Chris Chartier"
 date: 2020-06-29
+format:
+  html:
+    toc: true
+    toc-depth: 4
+    toc-location: right
 categories:
-  - mailchimp backup
+  - Accelerators Update
+  - Mailchimp Backup
 ---
 
-Accelerators,
+# Accelerators,
 
-First, a warm welcome to our new members! There are 29 of you this month. We cannot wait to work with you in accelerating psychological science.
+First, a warm welcome to our new members!
+There are 29 of you this month.
+We cannot wait to work with you in accelerating psychological science.
 
-We've made some really tremendous progress in June, and this newsletter (https://psysciacc.org/news/2020-06-29_news-from-the-accelerator-june-2020.html) provides updates on PSA personnel, our upcoming conference, all of our current studies, and more.
+We've made some really tremendous progress in June, and [this newsletter](https://psysciacc.org/news/2020-06-29_news-from-the-accelerator-june-2020.html) provides updates on PSA personnel, our upcoming conference, all of our current studies, and more.

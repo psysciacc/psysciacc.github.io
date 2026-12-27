@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.9.37">
+<meta name="generator" content="quarto-1.10.19">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -14,10 +14,13 @@
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
 */
-code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: min(4vw, 1.5em);}
-div.column{flex: auto; overflow-x: auto;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -42,14 +45,14 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-7f8f88aac4f3542376d5c11b86a4c14d.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-d0ae9245876894da5ac7e18953ecc5cc.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-7f8f88aac4f3542376d5c11b86a4c14d.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-b626d73c4c936ccc3cb08be7d45d1df6.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-0d78c18d2b0283c889940723cd1570df.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-f5f386cda2c2c86e4f14ab36e662a0f0.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-0d78c18d2b0283c889940723cd1570df.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-3a3972a4d0f2da95b1eddbf7cd9742eb.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-4e1acf42bbaa21ce6b9467348d4ed5bd.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-3a3972a4d0f2da95b1eddbf7cd9742eb.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <link href="../site_libs/quarto-contrib/academicons-1.9.2/all.css" rel="stylesheet">
 <link href="../site_libs/quarto-contrib/academicons-1.9.2/size.css" rel="stylesheet">
 <script id="quarto-search-options" type="application/json">{
@@ -84,7 +87,7 @@ ul.task-list li input[type="checkbox"] {
 
 </head>
 
-<body class="nav-fixed fullcontent quarto-light"><script id="quarto-html-before-body" type="application/javascript">
+<body class="nav-fixed quarto-light"><script id="quarto-html-before-body" type="application/javascript">
     const toggleBodyColorMode = (bsSheetEl) => {
       const mode = bsSheetEl.getAttribute("data-mode");
       const bodyEl = window.document.querySelector("body");
@@ -431,7 +434,9 @@ ul.task-list li input[type="checkbox"] {
 <div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
 <!-- sidebar -->
 <!-- margin-sidebar -->
-    
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
+        
+    </div>
 <!-- main -->
 <main class="content" id="quarto-document-content">
 
@@ -440,7 +445,19 @@ ul.task-list li input[type="checkbox"] {
 <div class="quarto-title">
 <h1 class="title">News from the Accelerator- July 2020</h1>
   <div class="quarto-categories">
-    <div class="quarto-category">monthly update</div>
+    <div class="quarto-category">Newsletter</div>
+    <div class="quarto-category">Elections</div>
+    <div class="quarto-category">COVID-19</div>
+    <div class="quarto-category">CREP</div>
+    <div class="quarto-category">PSA001 Face Perception</div>
+    <div class="quarto-category">PSA002 Object Orientation</div>
+    <div class="quarto-category">PSA003 Gendered Prejudice</div>
+    <div class="quarto-category">PSA004 True Belief</div>
+    <div class="quarto-category">PSA005 Stereotype Threat</div>
+    <div class="quarto-category">PSA006 Trolley Problem</div>
+    <div class="quarto-category">PSA-CR 001 Loss Gain</div>
+    <div class="quarto-category">PSA-CR 002 Cognitive Reappraisal</div>
+    <div class="quarto-category">PSA-CR 003 Self Determination</div>
   </div>
   </div>
 
@@ -474,10 +491,11 @@ ul.task-list li input[type="checkbox"] {
 <p>First, the PSA has taken a very big and important step as an organization this month by initiating our first truly democratic election for an open Associate Director position! You can read the candidates’ statements at the links below to prepare for the vote.</p>
 <p>Second, we are continuing data collection on the PSA-Covid-Rapid studies as long as we can afford to, which is likely through the end of August. The team could use some more data collection help to make sure we clear our pre-registered N targets! Email psacovid@gmail.com if you are interested in joining or have questions about joining.</p>
 <p><strong>Election</strong></p>
-<p>The two candidates in our election for an open Associate Director position, Peter Mallik and John Protzko, have provided written statements describing why they've chosen to run, and describing what they'd like to achieve in the Associate Director role if elected.&nbsp;</p>
-<p>You can read each statement by clicking the candidate's name here: <a href="https://osf.us18.list-manage.com/track/click?u=f8bacf294e5a46e350b638374&amp;id=b3ade8bed0&amp;e=2a954b69c4">Mallik</a> and <a href="https://osf.us18.list-manage.com/track/click?u=f8bacf294e5a46e350b638374&amp;id=6e158964fc&amp;e=2a954b69c4">Protzko</a>. Additionally, we have posted each statement in dedicated slack channels. I encourage all members to read them, consider them carefully, and ask any questions you have for the candidates! You can ask questions by joining the PSA slack workspace at <a href="https://osf.us18.list-manage.com/track/click?u=f8bacf294e5a46e350b638374&amp;id=43dbddd38d&amp;e=2a954b69c4">this link</a>, and then joining the #associatedirectorelection_protzko and #associatedirectorelection_mallik channels. The slack discussion closes today, but you can read the questions and answers throughout the election. Soon, we will email each PSA member with instructions about how to vote.</p>
+<p>The two candidates in our election for an open Associate Director position, Peter Mallik and John Protzko, have provided written statements describing why they’ve chosen to run, and describing what they’d like to achieve in the Associate Director role if elected.&nbsp;</p>
+<p>You can read each statement by clicking the candidate’s name here: <a href="https://osf.us18.list-manage.com/track/click?u=f8bacf294e5a46e350b638374&amp;id=b3ade8bed0&amp;e=2a954b69c4">Mallik</a> and <a href="https://osf.us18.list-manage.com/track/click?u=f8bacf294e5a46e350b638374&amp;id=6e158964fc&amp;e=2a954b69c4">Protzko</a>. Additionally, we have posted each statement in dedicated slack channels. I encourage all members to read them, consider them carefully, and ask any questions you have for the candidates! You can ask questions by joining the PSA slack workspace at <a href="https://osf.us18.list-manage.com/track/click?u=f8bacf294e5a46e350b638374&amp;id=43dbddd38d&amp;e=2a954b69c4">this link</a>, and then joining the #associatedirectorelection_protzko and #associatedirectorelection_mallik channels. The slack discussion closes today, but you can read the questions and answers throughout the election. Soon, we will email each PSA member with instructions about how to vote.</p>
 <p><strong>Conference</strong></p>
-<p>Approximately ⅔ of the available seats are full, so make sure to <a href="https://osf.us18.list-manage.com/track/click?u=f8bacf294e5a46e350b638374&amp;id=77613ed75a&amp;e=fad273e495">register now</a> to claim your spot if you’d like to attend. We have a recent surge of attendees requesting free admission, and would very much like to to be able to fill all requests, so we would be very grateful if a few additional members were able and willing to pay the $60 admission fee to open up more free spots. Also, the program is&nbsp; slowly but surely filling up. If you have work or ideas you would like to present at the conference be sure to fill out of new <a href="https://osf.us18.list-manage.com/track/click?u=f8bacf294e5a46e350b638374&amp;id=2ba832a3cc&amp;e=fad273e495">submission form</a>! We’ve started a <a href="https://osf.us18.list-manage.com/track/click?u=f8bacf294e5a46e350b638374&amp;id=0517f472ef&amp;e=fad273e495">general info page</a> that highlights a few presentations already set and links out to the current draft program. We hope to have the full program set in late August and will share an update with the full network when it is ready to go!</p>
+<p>Approximately ⅔ of the available seats are full, so make sure to <a href="https://osf.us18.list-manage.com/track/click?u=f8bacf294e5a46e350b638374&amp;id=77613ed75a&amp;e=fad273e495">register now</a> to claim your spot if you’d like to attend. We have a recent surge of attendees requesting free admission, and would very much like to to be able to fill all requests, so we would be very grateful if a few additional members were able and willing to pay the $60 admission fee to open up more free spots. Also, the program is&nbsp; slowly but surely filling up. If you have work or ideas you would like to present at the conference be sure to fill out of new <a href="https://osf.us18.list-manage.com/track/click?u=f8bacf294e5a46e350b638374&amp;id=2ba832a3cc&amp;e=fad273e495">submission form</a>!</p>
+<p>We’ve started a <a href="https://osf.us18.list-manage.com/track/click?u=f8bacf294e5a46e350b638374&amp;id=0517f472ef&amp;e=fad273e495">general info page</a> that highlights a few presentations already set and links out to the current draft program. We hope to have the full program set in late August and will share an update with the full network when it is ready to go!</p>
 <p><strong>Current Studies</strong></p>
 <ul>
 <li><strong>PSA 001-</strong> The Stage 2 Registered Report has been resubmitted to Nature Human Behaviour. Now we are waiting for the final decision from the editor.</li>
@@ -485,10 +503,10 @@ ul.task-list li input[type="checkbox"] {
 <li><strong>PSA 004-</strong> Data collection has slowed down as many members’ universities have concluded their semesters. We do however need more CREP reviewers as we wrap up this project at the end of the year. CREP reviewers look over each lab’s OSF page to ensure that each lab is performing the study as planned. If you or someone else is interested please have them fill out this <a href="https://docs.google.com/forms/d/e/1FAIpQLSdB7BDtPSI6q_7UxeUcqy4EKNxtYazZwR7P9SVbVKmd6rFBlg/viewform">form</a>.</li>
 <li><strong>PSA 005-</strong> 005 is waiting on a decision on our Stage 1 submission at Nature Human Behaviour.</li>
 <li><strong>PSA 006-</strong> 006 is continuing data collection and is slated to finish sometime between October and December. We continue to have new labs join and are extremely excited to finish up this year!</li>
-<li><strong>PSACR 001/002/003-</strong> The PSACR bundle is still collecting data. We now have over 19,000 participants (i.e., people who have completed the general questions about the pandemic and participated in one or more of the study surveys). The survey is offered in 38 (!!) languages and dialects, with a handful more to be implemented very soon. We are still planning to collect data as long as we can afford to, which we expect to be through August. We are also welcoming new labs to join data collection if they use one of the languages we've translated already (see here for a list of implemented and soon-to-be implemented languages <a href="https://slack-redir.net/link?url=http%3A%2F%2Fformr.psysciacc.org%2Fshiny%2Fshiny_app%2F">http://formr.psysciacc.org/shiny/shiny_app/</a>) . Email psacovid@gmail.com if you are interested in joining or have questions about joining.</li>
+<li><strong>PSACR 001/002/003-</strong> The PSACR bundle is still collecting data. We now have over 19,000 participants (i.e., people who have completed the general questions about the pandemic and participated in one or more of the study surveys). The survey is offered in 38 (!!) languages and dialects, with a handful more to be implemented very soon. We are still planning to collect data as long as we can afford to, which we expect to be through August. We are also welcoming new labs to join data collection if they use one of the languages we’ve translated already (see here for a list of implemented and soon-to-be implemented languages <a href="https://slack-redir.net/link?url=http%3A%2F%2Fformr.psysciacc.org%2Fshiny%2Fshiny_app%2F">http://formr.psysciacc.org/shiny/shiny_app/</a>) . Email psacovid@gmail.com if you are interested in joining or have questions about joining.</li>
 </ul>
 <p><strong>A Chapter on the PSA, QRPS, and Clinical Psych</strong></p>
-<p>A group of PSA members, led by Julie Beshears, are beginning work on an invited chapter about the PSA and how the PSA's design can affect the presence of questionable research practices (QRPs) in clinical psychology research.&nbsp; Ideally, they are seeking individuals with clinical experience, but other contributions are welcome.&nbsp; If this project interests you, you may join the slack channel (proj_clinical_chapter) or email Julie at <a href="mailto:jebeshears@eagles.usi.edu" class="email">jebeshears@eagles.usi.edu</a>.</p>
+<p>A group of PSA members, led by Julie Beshears, are beginning work on an invited chapter about the PSA and how the PSA’s design can affect the presence of questionable research practices (QRPs) in clinical psychology research.&nbsp; Ideally, they are seeking individuals with clinical experience, but other contributions are welcome.&nbsp; If this project interests you, you may join the slack channel (proj_clinical_chapter) or email Julie at <a href="mailto:jebeshears@eagles.usi.edu" class="email">jebeshears@eagles.usi.edu</a>.</p>
 <p><strong>Committee Updates</strong></p>
 <ul>
 <li><strong>Ethics committee-</strong> We would like to congratulate our newest Assistant Director of the ethics committee!! Mike Mensink was just appointed the position last week and seems very eager to start in his new position. Welcome Mike and we look forward to collaborating with you soon!</li>
@@ -501,7 +519,7 @@ ul.task-list li input[type="checkbox"] {
 <ul>
 <li><strong>Project monitoring Committee-</strong> The member website is receiving an update soon. A big shout out to the fantastic Erin Buchanan for helping the team find a way to manage projects through Canvas. Erin will be going over this update and much more at the conference in September, so make sure you check that out for more information!</li>
 </ul>
-<p><strong>Recorded for the Chinese Open Science Network Available Online&nbsp;</strong></p>
+<p><strong>Recorded for the Chinese Open Science Network Available Online</strong></p>
 <p>Chris Chartier recently gave a talk to the Chinese Open Science Network. They recorded the presentations and have <a href="https://www.bilibili.com/video/BV1nZ4y1W7Ee?p=4">posted it here</a>, so anyone can watch and reach out with any questions or feedback (<a href="mailto:cchartie@ashland.edu" class="email">cchartie@ashland.edu</a>).&nbsp;</p>
 <p><em>Thank you for all that you have, and continue to do, on behalf of the PSA. Onward!</em></p>
 <p><strong><em>Savannah and Chris</em></strong></p>
