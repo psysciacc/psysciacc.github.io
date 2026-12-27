@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.9.37">
+<meta name="generator" content="quarto-1.10.19">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -14,10 +14,13 @@
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
 */
-code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: min(4vw, 1.5em);}
-div.column{flex: auto; overflow-x: auto;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -42,14 +45,14 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-7f8f88aac4f3542376d5c11b86a4c14d.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-d0ae9245876894da5ac7e18953ecc5cc.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-7f8f88aac4f3542376d5c11b86a4c14d.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-b626d73c4c936ccc3cb08be7d45d1df6.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-0d78c18d2b0283c889940723cd1570df.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-f5f386cda2c2c86e4f14ab36e662a0f0.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-0d78c18d2b0283c889940723cd1570df.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-3a3972a4d0f2da95b1eddbf7cd9742eb.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-4e1acf42bbaa21ce6b9467348d4ed5bd.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-3a3972a4d0f2da95b1eddbf7cd9742eb.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <link href="../site_libs/quarto-contrib/academicons-1.9.2/all.css" rel="stylesheet">
 <link href="../site_libs/quarto-contrib/academicons-1.9.2/size.css" rel="stylesheet">
 <script id="quarto-search-options" type="application/json">{
@@ -84,7 +87,7 @@ ul.task-list li input[type="checkbox"] {
 
 </head>
 
-<body class="nav-fixed fullcontent quarto-light"><script id="quarto-html-before-body" type="application/javascript">
+<body class="nav-fixed quarto-light"><script id="quarto-html-before-body" type="application/javascript">
     const toggleBodyColorMode = (bsSheetEl) => {
       const mode = bsSheetEl.getAttribute("data-mode");
       const bodyEl = window.document.querySelector("body");
@@ -431,7 +434,21 @@ ul.task-list li input[type="checkbox"] {
 <div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
 <!-- sidebar -->
 <!-- margin-sidebar -->
-    
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#purpose-of-this-call" id="toc-purpose-of-this-call" class="nav-link active" data-scroll-target="#purpose-of-this-call">Purpose of this call</a></li>
+  <li><a href="#scope-of-study-proposals" id="toc-scope-of-study-proposals" class="nav-link" data-scroll-target="#scope-of-study-proposals">Scope of study proposals</a></li>
+  <li><a href="#what-were-offering" id="toc-what-were-offering" class="nav-link" data-scroll-target="#what-were-offering">What we’re offering</a></li>
+  <li><a href="#what-were-not-offering" id="toc-what-were-not-offering" class="nav-link" data-scroll-target="#what-were-not-offering">What we’re not offering</a></li>
+  <li><a href="#the-selection-process" id="toc-the-selection-process" class="nav-link" data-scroll-target="#the-selection-process">The selection process</a></li>
+  <li><a href="#outlets" id="toc-outlets" class="nav-link" data-scroll-target="#outlets">Outlets</a></li>
+  <li><a href="#how-to-submit" id="toc-how-to-submit" class="nav-link" data-scroll-target="#how-to-submit">How to submit</a></li>
+  </ul>
+</nav>
+    </div>
 <!-- main -->
 <main class="content" id="quarto-document-content">
 
@@ -440,7 +457,9 @@ ul.task-list li input[type="checkbox"] {
 <div class="quarto-title">
 <h1 class="title">The PSA Calls for Rapid and Impactful Study Proposals on COVID-19</h1>
   <div class="quarto-categories">
-    <div class="quarto-category">COVID rapid</div>
+    <div class="quarto-category">Accelerators Update</div>
+    <div class="quarto-category">Call for Study Submissions</div>
+    <div class="quarto-category">COVID-19</div>
   </div>
   </div>
 
@@ -476,22 +495,31 @@ ul.task-list li input[type="checkbox"] {
 </section>
 <section id="scope-of-study-proposals" class="level2">
 <h2 class="anchored" data-anchor-id="scope-of-study-proposals">Scope of study proposals</h2>
-<p>We are soliciting proposals for studies that can be conducted online. Studies should be relatively easy to conduct. We are only interested in applied, not basic, research. Research proposals from multi-disciplinary teams (e.g., health researchers, psychologists, and data scientists) will be prioritized. Proposals should not exceed 1 page. This one page should include the basic research question, (very briefly) the relevant literature, identify whether the research is exploratory or confirmatory, and how the research will contribute to reducing the effects of the current crisis. If confirmatory, the researchers should clearly identify the hypothesis/hypotheses and the needed sample size for answering their research question. If exploratory, the researchers should identify how data will be used to generate hypotheses. In addition, if exploratory, the researchers will have to identify how they will use methods including - but not limited to - cross-validation for greater certainty about the generated ideas. If feasible and volunteers are available, the network may be able to assist with translation into the major world languages. However, if you need your study conducted in multiple languages, we encourage you to have a translation plan in place.</p>
+<p>We are soliciting proposals for studies that can be conducted online. Studies should be relatively easy to conduct. We are only interested in applied, not basic, research. Research proposals from multi-disciplinary teams (e.g., health researchers, psychologists, and data scientists) will be prioritized. Proposals should not exceed 1 page.</p>
+<p>This one page should include the basic research question, (very briefly) the relevant literature, identify whether the research is exploratory or confirmatory, and how the research will contribute to reducing the effects of the current crisis.</p>
+<p>If confirmatory, the researchers should clearly identify the hypothesis/hypotheses and the needed sample size for answering their research question. If exploratory, the researchers should identify how data will be used to generate hypotheses.</p>
+<p>In addition, if exploratory, the researchers will have to identify how they will use methods including - but not limited to - cross-validation for greater certainty about the generated ideas. If feasible and volunteers are available, the network may be able to assist with translation into the major world languages.</p>
+<p>However, if you need your study conducted in multiple languages, we encourage you to have a translation plan in place.</p>
 </section>
 <section id="what-were-offering" class="level2">
 <h2 class="anchored" data-anchor-id="what-were-offering">What we’re offering</h2>
-<p>We are offering to share study proposals to the PSA network in order to connect interested and available collaborators to high-quality projects concerning COVID-19. The PSA currently comprises <a href="https://public.flourish.studio/visualisation/1103427/">over 700 researchers from labs in over 70 countries</a>. <a href="https://gorilla.sc/" target="_blank">Gorilla</a> has also offered free use of their online experiment builder if it could be helpful for these project. <img src="images/download.png" class="alignnone size-full wp-image-683" width="729" height="382" alt="download"></p>
-<section id="created-by-nicholas-a.-coles" class="level5 flourish-footer-text" style="text-align:right;">
-<h5 style="text-align:right;" class="anchored" data-anchor-id="created-by-nicholas-a.-coles">Created by Nicholas A. Coles</h5>
-</section>
+<p>We are offering to share study proposals to the PSA network in order to connect interested and available collaborators to high-quality projects concerning COVID-19. The PSA currently comprises <a href="https://public.flourish.studio/visualisation/1103427/">over 700 researchers from labs in over 70 countries</a>. <a href="https://gorilla.sc/" target="_blank">Gorilla</a> has also offered free use of their online experiment builder if it could be helpful for these project.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/download.png" class="alignnone size-full wp-image-683 img-fluid figure-img" style="width:100.0%"></p>
+<figcaption>Created by Nicholas A. Coles</figcaption>
+</figure>
+</div>
 </section>
 <section id="what-were-not-offering" class="level2">
 <h2 class="anchored" data-anchor-id="what-were-not-offering">What we’re not offering</h2>
-<p>Because this call for proposals is truly exceptional and is not going through the normal PSA study pipeline, we cannot guarantee the same levels of support standard PSA studies receive. In particular, we cannot guarantee a minimum number of collaborators or data collection labs, nor can we guarantee official support through our committee structure. Nevertheless, we will share the selected studies with our network, and we strongly suspect that PSA members may volunteer their time and expertise to help with aspects of your study (e.g., data management, analysis support).</p>
+<p>Because this call for proposals is truly exceptional and is not going through the normal PSA study pipeline, we cannot guarantee the same levels of support standard PSA studies receive. In particular, we cannot guarantee a minimum number of collaborators or data collection labs, nor can we guarantee official support through our committee structure.</p>
+<p>Nevertheless, we will share the selected studies with our network, and we strongly suspect that PSA members may volunteer their time and expertise to help with aspects of your study (e.g., data management, analysis support).</p>
 </section>
 <section id="the-selection-process" class="level2">
 <h2 class="anchored" data-anchor-id="the-selection-process">The selection process</h2>
-<p>Proposals will be evaluated on a rolling basis, but should be submitted before Tuesday March 17, 2020, 5pm EST. Proposals will be initially screened by the Director and Associate Directors for feasibility and fit with the scope of this call. Studies that meet that threshold will be put to a rapid up-or-down vote (within 24 hours) from the entire network. All proposals that receive more upvotes than downvotes will be released to the network to pair collaborators with selected studies. At that point, any interested and capable PSA member that would like to join a project will be encouraged to do so.</p>
+<p>Proposals will be evaluated on a rolling basis, but should be submitted before Tuesday March 17, 2020, 5pm EST. Proposals will be initially screened by the Director and Associate Directors for feasibility and fit with the scope of this call. Studies that meet that threshold will be put to a rapid up-or-down vote (within 24 hours) from the entire network.</p>
+<p>All proposals that receive more upvotes than downvotes will be released to the network to pair collaborators with selected studies. At that point, any interested and capable PSA member that would like to join a project will be encouraged to do so.</p>
 </section>
 <section id="outlets" class="level2">
 <h2 class="anchored" data-anchor-id="outlets">Outlets</h2>
