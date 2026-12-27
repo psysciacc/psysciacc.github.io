@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.9.37">
+<meta name="generator" content="quarto-1.10.19">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -14,10 +14,13 @@
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
 */
-code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: min(4vw, 1.5em);}
-div.column{flex: auto; overflow-x: auto;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -42,14 +45,14 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-7f8f88aac4f3542376d5c11b86a4c14d.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-d0ae9245876894da5ac7e18953ecc5cc.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-7f8f88aac4f3542376d5c11b86a4c14d.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-b626d73c4c936ccc3cb08be7d45d1df6.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-0d78c18d2b0283c889940723cd1570df.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-f5f386cda2c2c86e4f14ab36e662a0f0.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-0d78c18d2b0283c889940723cd1570df.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-3a3972a4d0f2da95b1eddbf7cd9742eb.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-4e1acf42bbaa21ce6b9467348d4ed5bd.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-3a3972a4d0f2da95b1eddbf7cd9742eb.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <link href="../site_libs/quarto-contrib/academicons-1.9.2/all.css" rel="stylesheet">
 <link href="../site_libs/quarto-contrib/academicons-1.9.2/size.css" rel="stylesheet">
 <script id="quarto-search-options" type="application/json">{
@@ -84,7 +87,7 @@ ul.task-list li input[type="checkbox"] {
 
 </head>
 
-<body class="nav-fixed fullcontent quarto-light"><script id="quarto-html-before-body" type="application/javascript">
+<body class="nav-fixed quarto-light"><script id="quarto-html-before-body" type="application/javascript">
     const toggleBodyColorMode = (bsSheetEl) => {
       const mode = bsSheetEl.getAttribute("data-mode");
       const bodyEl = window.document.querySelector("body");
@@ -431,7 +434,9 @@ ul.task-list li input[type="checkbox"] {
 <div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
 <!-- sidebar -->
 <!-- margin-sidebar -->
-    
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
+        
+    </div>
 <!-- main -->
 <main class="content" id="quarto-document-content">
 
@@ -440,7 +445,19 @@ ul.task-list li input[type="checkbox"] {
 <div class="quarto-title">
 <h1 class="title">News from the Accelerator: April 2021</h1>
   <div class="quarto-categories">
-    <div class="quarto-category">monthly update</div>
+    <div class="quarto-category">Newsletter</div>
+    <div class="quarto-category">Elections</div>
+    <div class="quarto-category">COVID-19</div>
+    <div class="quarto-category">CREP</div>
+    <div class="quarto-category">PSA002 Object Orientation</div>
+    <div class="quarto-category">PSA003 Gendered Prejudice</div>
+    <div class="quarto-category">PSA004 True Belief</div>
+    <div class="quarto-category">PSA005 Stereotype Threat</div>
+    <div class="quarto-category">PSA006 Trolley Problem</div>
+    <div class="quarto-category">PSA007 SPAM-L</div>
+    <div class="quarto-category">PSA-CR 001 Loss Gain</div>
+    <div class="quarto-category">PSA-CR 002 Cognitive Reappraisal</div>
+    <div class="quarto-category">PSA-CR 003 Self Determination</div>
   </div>
   </div>
 
@@ -489,18 +506,21 @@ ul.task-list li input[type="checkbox"] {
 <div class="wp-block-group">
 <p><strong>Elections for Director and Associate Director:</strong></p>
 <p>We are pleased to announce that the most recent PSA election has come to its conclusion. With 187 completed ballots cast, the PSA expressed confidence in Nicholas Coles (<a href="https://twitter.com/coles_nicholas_">@coles_nicholas_</a>) to serve as director, and selected Erin Buchanan (<a href="https://twitter.com/aggieerin">@aggieerin</a>) and Lisa DeBruine (<a href="https://twitter.com/LisaDeBruine">@LisaDeBruine</a>) to serve as Associate Directors. All three have accepted the positions and will start Friday, April 23. Congratulations and THANK YOU, Nicholas, Erin, and Lisa.</p>
-<p>It is always tough when there are many more wonderful candidates than there are positions to fill. As we collectively wish Nicholas, Erin, and Lisa well in their new roles, let's also offer our thanks and kudos to all the candidates for their willingness to throw their hats into the ring. I’m sure I’m not alone in appreciating the great ideas and thoughts that went into the statements and conversations on Slack. THANK YOU, Hans Rocha IJzerman (<a href="https://twitter.com/hansijzerman">@hansijzerman</a>), Jessica Flake(<a href="https://twitter.com/JkayFlake">@JkayFlake</a>), Sandersan (Sandy) Onie (<a href="https://twitter.com/DrSandersanOnie">@DrSandersanOnie</a>), Gerit Pfuhl (<a href="https://twitter.com/Gerit_Pfuhl">@Gerit_Pfuhl</a>), and Rima-Maria Rahal (<a href="https://twitter.com/rimamrahal">@rimamrahal</a>).</p>
-<p>Let's also please offer our thanks and kudos to our election tellers, Crystal Steltenpohl (<a href="https://twitter.com/CrystalNSYoung">@CrystalNSYoung</a>), Ilker Dalgar (<a href="https://twitter.com/IlkerDalgar">@IlkerDalgar</a>), and Max Primbs (<a href="https://twitter.com/MaxPrimbs">@MaxPrimbs</a>). They were on the receiving end of a LOT of emails and did their due diligence to ensure a fair and accurate process. THANK YOU, Crystal, Ilker, and Max.</p>
-<p>We're all very lucky that we get to work and think with bright people the world over!&nbsp;&nbsp;</p>
+<p>It is always tough when there are many more wonderful candidates than there are positions to fill. As we collectively wish Nicholas, Erin, and Lisa well in their new roles, let’s also offer our thanks and kudos to all the candidates for their willingness to throw their hats into the ring. I’m sure I’m not alone in appreciating the great ideas and thoughts that went into the statements and conversations on Slack. THANK YOU, Hans Rocha IJzerman (<a href="https://twitter.com/hansijzerman">@hansijzerman</a>), Jessica Flake(<a href="https://twitter.com/JkayFlake">@JkayFlake</a>), Sandersan (Sandy) Onie (<a href="https://twitter.com/DrSandersanOnie">@DrSandersanOnie</a>), Gerit Pfuhl (<a href="https://twitter.com/Gerit_Pfuhl">@Gerit_Pfuhl</a>), and Rima-Maria Rahal (<a href="https://twitter.com/rimamrahal">@rimamrahal</a>).</p>
+<p>Let’s also please offer our thanks and kudos to our election tellers, Crystal Steltenpohl (<a href="https://twitter.com/CrystalNSYoung">@CrystalNSYoung</a>), Ilker Dalgar (<a href="https://twitter.com/IlkerDalgar">@IlkerDalgar</a>), and Max Primbs (<a href="https://twitter.com/MaxPrimbs">@MaxPrimbs</a>). They were on the receiving end of a LOT of emails and did their due diligence to ensure a fair and accurate process. THANK YOU, Crystal, Ilker, and Max.</p>
+<p>We’re all very lucky that we get to work and think with bright people the world over!&nbsp; &nbsp;</p>
 <p>Best,&nbsp;</p>
 <p>Heather Urry</p>
 </div>
 <p><strong>A special thank you to Heather Urry</strong></p>
-<p>We also would like to thank the amazing Heather Urry (<a href="https://twitter.com/HeatherUrry">@HeatherUrry</a>) for coordinating these elections. This was the biggest election process that the PSA has seen so far, and she did a FANTASTIC job coordinating everything. To give you an idea of her contribution to this election, we have listed a few tasks that she worked on during this process (This is not a complete list of her contributions). She managed the nominations, contacted each of the nominations to see if they were still interested, collected and distributed the statements, answered questions about the process, created each candidate's Slack channels, kept the entire network up to date and in the loop, set up the election ballot, and analyzed the election outcome data. So, if you have a moment to send Heather a Slack, direct message, or email, please thank her for her amazing work to make this election happen!</p>
+<p>We also would like to thank the amazing Heather Urry (<a href="https://twitter.com/HeatherUrry">@HeatherUrry</a>) for coordinating these elections. This was the biggest election process that the PSA has seen so far, and she did a FANTASTIC job coordinating everything. To give you an idea of her contribution to this election, we have listed a few tasks that she worked on during this process (This is not a complete list of her contributions).</p>
+<p>She managed the nominations, contacted each of the nominations to see if they were still interested, collected and distributed the statements, answered questions about the process, created each candidate’s Slack channels, kept the entire network up to date and in the loop, set up the election ballot, and analyzed the election outcome data.</p>
+<p>So, if you have a moment to send Heather a Slack, direct message, or email, please thank her for her amazing work to make this election happen!</p>
 <p><strong>Community Building and Network Expansion</strong></p>
-<p>We have implemented monthly social events to allow new members to get integrated into our community. Everyone is welcome to join these meetings to get to know other members in our network. Here is the <a href="https://ashlanduniversity.zoom.us/j/93076610476">link</a> for each month's meeting! We will post the dates for each month on the PSA gcal.&nbsp;</p>
+<p>We have implemented monthly social events to allow new members to get integrated into our community. Everyone is welcome to join these meetings to get to know other members in our network. Here is the <a href="https://ashlanduniversity.zoom.us/j/93076610476">link</a> for each month’s meeting! We will post the dates for each month on the PSA gcal.&nbsp;</p>
 <p>If you want to keep up to date with the various events that are happening on the PSA Network, subscribe to our calendar via <a href="https://www.businessinsider.com/how-to-subscribe-to-a-google-calendar">Gmail</a> or <a href="https://support.microsoft.com/en-us/office/import-google-calendar-to-outlook-098ed60c-936b-41fb-83d6-7e3786437330">Outlook</a>, depending on what you use! <a href="https://calendar.google.com/calendar/embed?src=snln35l2i6o1pn3uubrgv3qd10%40group.calendar.google.com">This should be the link to the calendar.</a></p>
-<p>Another initiative the CBNE committee is implementing is Community Energizing threads- informal Slack threads to help members get to know each other better, their works, ideas, approaches, etc. [Similar to the idea of ’themed discussion days' on certain subreddits, if you're familiar with Reddit]. The community building committee thought it was a good time to bring it back! Absolutely all members are welcome to join in. Feel free to make the thread messy, especially if you want to reply to the responses you find to be interesting, or with topics you find similar interests on. We will be posting these periodically so be on the lookout for these threads.</p>
+<p>Another initiative the CBNE committee is implementing is Community Energizing threads- informal Slack threads to help members get to know each other better, their works, ideas, approaches, etc. [Similar to the idea of ‘themed discussion days’ on certain subreddits, if you’re familiar with Reddit]. The community building committee thought it was a good time to bring it back! Absolutely all members are welcome to join in.</p>
+<p>Feel free to make the thread messy, especially if you want to reply to the responses you find to be interesting, or with topics you find similar interests on. We will be posting these periodically so be on the lookout for these threads.</p>
 
 
 
