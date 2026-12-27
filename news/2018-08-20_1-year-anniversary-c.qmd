@@ -10,6 +10,7 @@ format:
 categories:
   - Accelerators Update
   - Mailchimp Backup
+  - PSA Anniversary
   - Call for Study Submissions
   - CREP
   - PSA001 Face Perception

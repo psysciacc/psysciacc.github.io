@@ -2,8 +2,21 @@
 title: "News from the Accelerator - February 2020"
 author: "Chris Chartier"
 date: 2020-02-27
+format:
+  html:
+    toc: true
+    toc-depth: 4
+    toc-location: right
 categories:
-  - monthly update
+  - Newsletter
+  - Elections
+  - CREP
+  - PSA001 Face Perception
+  - PSA002 Object Orientation
+  - PSA003 Gendered Prejudice
+  - PSA004 True Belief
+  - PSA005 Stereotype Threat
+  - PSA006 Trolley Problem
 ---
 
 ## Election for Associate Director

@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.9.37">
+<meta name="generator" content="quarto-1.10.19">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -14,10 +14,13 @@
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
 */
-code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: min(4vw, 1.5em);}
-div.column{flex: auto; overflow-x: auto;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -42,14 +45,14 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-7f8f88aac4f3542376d5c11b86a4c14d.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-d0ae9245876894da5ac7e18953ecc5cc.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-7f8f88aac4f3542376d5c11b86a4c14d.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-b626d73c4c936ccc3cb08be7d45d1df6.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-0d78c18d2b0283c889940723cd1570df.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-f5f386cda2c2c86e4f14ab36e662a0f0.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-0d78c18d2b0283c889940723cd1570df.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-3a3972a4d0f2da95b1eddbf7cd9742eb.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-4e1acf42bbaa21ce6b9467348d4ed5bd.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-3a3972a4d0f2da95b1eddbf7cd9742eb.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <link href="../site_libs/quarto-contrib/academicons-1.9.2/all.css" rel="stylesheet">
 <link href="../site_libs/quarto-contrib/academicons-1.9.2/size.css" rel="stylesheet">
 <script id="quarto-search-options" type="application/json">{
@@ -84,7 +87,7 @@ ul.task-list li input[type="checkbox"] {
 
 </head>
 
-<body class="nav-fixed fullcontent quarto-light"><script id="quarto-html-before-body" type="application/javascript">
+<body class="nav-fixed quarto-light"><script id="quarto-html-before-body" type="application/javascript">
     const toggleBodyColorMode = (bsSheetEl) => {
       const mode = bsSheetEl.getAttribute("data-mode");
       const bodyEl = window.document.querySelector("body");
@@ -431,7 +434,9 @@ ul.task-list li input[type="checkbox"] {
 <div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
 <!-- sidebar -->
 <!-- margin-sidebar -->
-    
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
+        
+    </div>
 <!-- main -->
 <main class="content" id="quarto-document-content">
 
@@ -439,7 +444,10 @@ ul.task-list li input[type="checkbox"] {
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
 <h1 class="title">The PSA’s Draft Vision Document is Open for Feedback</h1>
-</div>
+  <div class="quarto-categories">
+    <div class="quarto-category">Accelerators Update</div>
+  </div>
+  </div>
 
 
 
@@ -467,7 +475,15 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<p>We are releasing our <a href="https://docs.google.com/document/d/1FiPxP9d2It6ULd87JiYd90UlzHCTeqLAH4GPZdA6Rk0/edit#" target="_blank">draft vision document</a> for feedback from anyone. You do not need to be a PSA member to comment, and we welcome your input via comments in the google doc or sent via email (psysciaccelerator@gmail.com). Soon after founding the PSA, we collectively established our mission statement, core values, selected our first studies, and drafted initial policies for how we conduct our projects. Then we got to work! We focused on the most pressing needs of planning and conducting our studies and setting up our organizational and governance structures. We now need to also focus on long-term planning to ensure the PSA is a sustainable project that works best for psychological science and its members. The current document represents an early step in our formal planning process in two ways: 1) it will undergo several rounds of feedback from PSA members prior to being voted on as possible PSA policy, and 2) if it is ratified it will form just one portion of a more detailed strategic plan to be drafted in 2020 and then reassessed annually thereafter. Before we can draft a full strategic plan that includes more specific activities, goals, funding strategy, and a projected budget, we need broad community buy-in on the ideas and basic plans outlined in the vision document. To that end, the draft now open for feedback from anyone (PSA member or not) during the entire month of September 2019. The PSA Directors will edit the document in response to this feedback during October, and we will put the revised document up for a vote by the PSA network during November. If the vision statement is not ratified during that vote, we will continue to iteratively solicit feedback, edit, and vote until a version has been ratified. If it is ratified during the November vote, it will be published on the PSA website in December. We will then begin the more detailed strategic planning process. The 5-year strategic plan will follow the same timeline in 2020 as this vision document is following in 2019. The Directors will draft the plan January through August, we will solicit feedback in September, we will edit in October, and all PSA members will vote in November. The process of assessing, revising, seeking feedback, and ultimately voting on the strategic plan will occur annually thereafter following the same month-by-month schedule. Thank you in advance for any feedback you provide!</p>
+<p>We are releasing our <a href="https://docs.google.com/document/d/1FiPxP9d2It6ULd87JiYd90UlzHCTeqLAH4GPZdA6Rk0/edit#" target="_blank">draft vision document</a> for feedback from anyone. You do not need to be a PSA member to comment, and we welcome your input via comments in the google doc or sent via email (psysciaccelerator@gmail.com).</p>
+<p>Soon after founding the PSA, we collectively established our mission statement, core values, selected our first studies, and drafted initial policies for how we conduct our projects. Then we got to work!</p>
+<p>We focused on the most pressing needs of planning and conducting our studies and setting up our organizational and governance structures. We now need to also focus on long-term planning to ensure the PSA is a sustainable project that works best for psychological science and its members.</p>
+<p>The current document represents an early step in our formal planning process in two ways: 1) it will undergo several rounds of feedback from PSA members prior to being voted on as possible PSA policy, and 2) if it is ratified it will form just one portion of a more detailed strategic plan to be drafted in 2020 and then reassessed annually thereafter.</p>
+<p>Before we can draft a full strategic plan that includes more specific activities, goals, funding strategy, and a projected budget, we need broad community buy-in on the ideas and basic plans outlined in the vision document.</p>
+<p>To that end, the draft now open for feedback from anyone (PSA member or not) during the entire month of September 2019. The PSA Directors will edit the document in response to this feedback during October, and we will put the revised document up for a vote by the PSA network during November.</p>
+<p>If the vision statement is not ratified during that vote, we will continue to iteratively solicit feedback, edit, and vote until a version has been ratified. If it is ratified during the November vote, it will be published on the PSA website in December.</p>
+<p>We will then begin the more detailed strategic planning process. The 5-year strategic plan will follow the same timeline in 2020 as this vision document is following in 2019. The Directors will draft the plan January through August, we will solicit feedback in September, we will edit in October, and all PSA members will vote in November.</p>
+<p>The process of assessing, revising, seeking feedback, and ultimately voting on the strategic plan will occur annually thereafter following the same month-by-month schedule. Thank you in advance for any feedback you provide!</p>
 
 
 

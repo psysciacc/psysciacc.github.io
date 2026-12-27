@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.9.37">
+<meta name="generator" content="quarto-1.10.19">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -14,10 +14,13 @@
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
 */
-code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: min(4vw, 1.5em);}
-div.column{flex: auto; overflow-x: auto;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -42,14 +45,14 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-7f8f88aac4f3542376d5c11b86a4c14d.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-d0ae9245876894da5ac7e18953ecc5cc.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-7f8f88aac4f3542376d5c11b86a4c14d.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-b626d73c4c936ccc3cb08be7d45d1df6.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-0d78c18d2b0283c889940723cd1570df.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-f5f386cda2c2c86e4f14ab36e662a0f0.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-0d78c18d2b0283c889940723cd1570df.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-3a3972a4d0f2da95b1eddbf7cd9742eb.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-4e1acf42bbaa21ce6b9467348d4ed5bd.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-3a3972a4d0f2da95b1eddbf7cd9742eb.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <link href="../site_libs/quarto-contrib/academicons-1.9.2/all.css" rel="stylesheet">
 <link href="../site_libs/quarto-contrib/academicons-1.9.2/size.css" rel="stylesheet">
 <script id="quarto-search-options" type="application/json">{
@@ -84,7 +87,7 @@ ul.task-list li input[type="checkbox"] {
 
 </head>
 
-<body class="nav-fixed fullcontent quarto-light"><script id="quarto-html-before-body" type="application/javascript">
+<body class="nav-fixed quarto-light"><script id="quarto-html-before-body" type="application/javascript">
     const toggleBodyColorMode = (bsSheetEl) => {
       const mode = bsSheetEl.getAttribute("data-mode");
       const bodyEl = window.document.querySelector("body");
@@ -431,7 +434,21 @@ ul.task-list li input[type="checkbox"] {
 <div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
 <!-- sidebar -->
 <!-- margin-sidebar -->
-    
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#current-studies" id="toc-current-studies" class="nav-link active" data-scroll-target="#current-studies"><strong>Current Studies</strong></a></li>
+  <li><a href="#funding" id="toc-funding" class="nav-link" data-scroll-target="#funding"><strong>Funding</strong></a></li>
+  <li><a href="#patreon" id="toc-patreon" class="nav-link" data-scroll-target="#patreon"><strong>Patreon</strong></a></li>
+  <li><a href="#hackathons" id="toc-hackathons" class="nav-link" data-scroll-target="#hackathons"><strong>Hackathons</strong></a></li>
+  <li><a href="#meta-policy" id="toc-meta-policy" class="nav-link" data-scroll-target="#meta-policy"><strong>Meta-Policy</strong></a></li>
+  <li><a href="#elections" id="toc-elections" class="nav-link" data-scroll-target="#elections"><strong>Elections</strong></a></li>
+  <li><a href="#chris" id="toc-chris" class="nav-link" data-scroll-target="#chris"><strong>Chris</strong></a></li>
+  </ul>
+</nav>
+    </div>
 <!-- main -->
 <main class="content" id="quarto-document-content">
 
@@ -440,7 +457,15 @@ ul.task-list li input[type="checkbox"] {
 <div class="quarto-title">
 <h1 class="title">News from the Accelerator - July 2019</h1>
   <div class="quarto-categories">
-    <div class="quarto-category">monthly update</div>
+    <div class="quarto-category">Newsletter</div>
+    <div class="quarto-category">Elections</div>
+    <div class="quarto-category">Call for Study Submissions</div>
+    <div class="quarto-category">PSA001 Face Perception</div>
+    <div class="quarto-category">PSA002 Object Orientation</div>
+    <div class="quarto-category">PSA003 Gendered Prejudice</div>
+    <div class="quarto-category">PSA004 True Belief</div>
+    <div class="quarto-category">PSA005 Stereotype Threat</div>
+    <div class="quarto-category">PSA006 Trolley Problem</div>
   </div>
   </div>
 
@@ -478,13 +503,13 @@ ul.task-list li input[type="checkbox"] {
 <li><a href="https://psysciacc.org/002-object-orientation/" target="_blank">002 Object Orientation</a> &amp; <a href="https://psysciacc.org/003-gendered-prejudice/" target="_blank">003 Gendered Prejudice</a>. Data collection is now rolling out in English speaking labs and will expand to the other study languages soon if all goes smoothly with the early collection sessions.</li>
 <li><a href="https://psysciacc.org/004-true-belief/" target="_blank">004 True Belief</a>. Data collection is also currently rolling out for this project as labs test their lab-specific links and get a final check on all materials.</li>
 <li><a href="https://psysciacc.org/005-stereotype-threat/" target="_blank">005 Stereotype Threat</a>. The Stage 1 Registered Report <a href="https://psyarxiv.com/6hju9" target="_blank">manuscript</a> is now under review at <em>Nature Human Behaviour</em>. We still <a href="https://docs.google.com/forms/d/e/1FAIpQLScMFuuVepTdSC5Bnwh5nYyRqbYKOF7l3u5pfhBG0IlOHhIffw/viewform" target="_blank">welcome new labs to join</a> the project if they are based in the USA and can recruit black college students.</li>
-<li><a href="https://psysciacc.org/006-trolley-problem/" target="_blank">006 Trolley Problem</a>. The Stage 1 Registered Report <a href="https://psyarxiv.com/9uaqm/" target="_blank">manuscript</a> received a favorable "revise and resubmit" from <em>Nature Human Behaviour</em>. The lead team is currently working on the revisions and will reach out to all co-authors for feedback and suggested edits soon.</li>
+<li><a href="https://psysciacc.org/006-trolley-problem/" target="_blank">006 Trolley Problem</a>. The Stage 1 Registered Report <a href="https://psyarxiv.com/9uaqm/" target="_blank">manuscript</a> received a favorable “revise and resubmit” from <em>Nature Human Behaviour</em>. The lead team is currently working on the revisions and will reach out to all co-authors for feedback and suggested edits soon.</li>
 <li>007 and beyond? Remember that the deadline for submissions to <a href="https://psysciacc.org/news/2019-06-15_the-psychological-science-accelerator-calls-for-study-submissions.html" target="_blank">this year’s round of study selection</a> is September 15th!</li>
 </ul>
 </section>
 <section id="funding" class="level2">
 <h2 class="anchored" data-anchor-id="funding"><strong>Funding</strong></h2>
-<p>PSA members are actively working on a range of grant submissions to the US National Science Foundation, the John Templeton Foundation, the European Research Council Synergy program, and Canada's National Research Council, but there are probably other opportunities for us to pursue. If you know of a funding mechanism that would be a good fit for the PSA, please pass along any information you have, and let us know if you’d like to lead the grant writing effort or collaborate on a submission!</p>
+<p>PSA members are actively working on a range of grant submissions to the US National Science Foundation, the John Templeton Foundation, the European Research Council Synergy program, and Canada’s National Research Council, but there are probably other opportunities for us to pursue. If you know of a funding mechanism that would be a good fit for the PSA, please pass along any information you have, and let us know if you’d like to lead the grant writing effort or collaborate on a submission!</p>
 </section>
 <section id="patreon" class="level2">
 <h2 class="anchored" data-anchor-id="patreon"><strong>Patreon</strong></h2>
@@ -492,7 +517,7 @@ ul.task-list li input[type="checkbox"] {
 </section>
 <section id="hackathons" class="level2">
 <h2 class="anchored" data-anchor-id="hackathons"><strong>Hackathons</strong></h2>
-<p>We have been holding weekly PSA hackathons for the last three weeks and plan to continue these for the foreseeable future. They've been extremely fun, productive, and energizing! The three previous hack topics were "brainstorming funding sources," "editing our needs assessment process for new studies," and "updating and organizing our file management system." This Friday, August 2nd, at 14:00 UTC we will host a hackathon on improving our <a href="https://psysciacc.org/get-involved/" target="_blank">get involved</a> page on <a href="https://psysciacc.org/" target="_blank">psysciacc.org</a>. We will announce all future hackathons on twitter and on the new #hackathons slack channel. Let us know if you have any ideas or requests for future sessions.</p>
+<p>We have been holding weekly PSA hackathons for the last three weeks and plan to continue these for the foreseeable future. They’ve been extremely fun, productive, and energizing! The three previous hack topics were “brainstorming funding sources,” “editing our needs assessment process for new studies,” and “updating and organizing our file management system.” This Friday, August 2nd, at 14:00 UTC we will host a hackathon on improving our <a href="https://psysciacc.org/get-involved/" target="_blank">get involved</a> page on <a href="https://psysciacc.org/" target="_blank">psysciacc.org</a>. We will announce all future hackathons on twitter and on the new #hackathons slack channel. Let us know if you have any ideas or requests for future sessions.</p>
 </section>
 <section id="meta-policy" class="level2">
 <h2 class="anchored" data-anchor-id="meta-policy"><strong>Meta-Policy</strong></h2>
@@ -500,7 +525,8 @@ ul.task-list li input[type="checkbox"] {
 </section>
 <section id="elections" class="level2">
 <h2 class="anchored" data-anchor-id="elections"><strong>Elections</strong></h2>
-<p>PSA elections for Assistant Directors, Associate Directors, and the Director will begin in January 2020 and then be held each subsequent July and January. During each election, we will select 3 Assistant Directors (who serve 3 year terms). Most elections will also select an Associate Director (who serve 4 year terms). We will elect a new Director every 5 years. You can see more details about the upcoming elections, including the initial schedule (which was selected randomly), towards the bottom of <a href="https://docs.google.com/document/d/1aXjXwouFc6wvcyy7IFmEKGL0j2yxzYukyI_YFf6sZtM/edit" target="_blank">this policy document</a>. More details on election specifics are coming soon! &nbsp; -That’s all for this month. Be on the lookout for some exciting posts and updates during August as we celebrate 2 years of accelerating psychological science (our anniversary is August 26th). I’ll leave you with two pictures of PSA members meeting up (one online and one in person) and making each other smile about the future of psychological science!</p>
+<p>PSA elections for Assistant Directors, Associate Directors, and the Director will begin in January 2020 and then be held each subsequent July and January. During each election, we will select 3 Assistant Directors (who serve 3 year terms). Most elections will also select an Associate Director (who serve 4 year terms). We will elect a new Director every 5 years. You can see more details about the upcoming elections, including the initial schedule (which was selected randomly), towards the bottom of <a href="https://docs.google.com/document/d/1aXjXwouFc6wvcyy7IFmEKGL0j2yxzYukyI_YFf6sZtM/edit" target="_blank">this policy document</a>. More details on election specifics are coming soon!</p>
+<p>That’s all for this month. Be on the lookout for some exciting posts and updates during August as we celebrate 2 years of accelerating psychological science (our anniversary is August 26th). I’ll leave you with two pictures of PSA members meeting up (one online and one in person) and making each other smile about the future of psychological science!</p>
 </section>
 <section id="chris" class="level2">
 <h2 class="anchored" data-anchor-id="chris"><strong>Chris</strong></h2>

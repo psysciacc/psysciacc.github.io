@@ -9,6 +9,7 @@ format:
     toc-location: right
 categories:
   - Accelerators Update
+  - PSA Anniversary
 ---
 
 Today marks the **1 year anniversary** of the [blog post](https://christopherchartier.com/2017/08/26/building-a-cern-for-psychological-science/) that started what would eventually evolve into the [Psychological Science Accelerator](https://psysciacc.org/).

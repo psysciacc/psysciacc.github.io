@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.9.37">
+<meta name="generator" content="quarto-1.10.19">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -14,10 +14,13 @@
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
 */
-code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: min(4vw, 1.5em);}
-div.column{flex: auto; overflow-x: auto;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -42,14 +45,14 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-7f8f88aac4f3542376d5c11b86a4c14d.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-d0ae9245876894da5ac7e18953ecc5cc.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-7f8f88aac4f3542376d5c11b86a4c14d.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-b626d73c4c936ccc3cb08be7d45d1df6.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-0d78c18d2b0283c889940723cd1570df.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-f5f386cda2c2c86e4f14ab36e662a0f0.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-0d78c18d2b0283c889940723cd1570df.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-3a3972a4d0f2da95b1eddbf7cd9742eb.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-4e1acf42bbaa21ce6b9467348d4ed5bd.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-3a3972a4d0f2da95b1eddbf7cd9742eb.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <link href="../site_libs/quarto-contrib/academicons-1.9.2/all.css" rel="stylesheet">
 <link href="../site_libs/quarto-contrib/academicons-1.9.2/size.css" rel="stylesheet">
 <script id="quarto-search-options" type="application/json">{
@@ -84,7 +87,7 @@ ul.task-list li input[type="checkbox"] {
 
 </head>
 
-<body class="nav-fixed fullcontent quarto-light"><script id="quarto-html-before-body" type="application/javascript">
+<body class="nav-fixed quarto-light"><script id="quarto-html-before-body" type="application/javascript">
     const toggleBodyColorMode = (bsSheetEl) => {
       const mode = bsSheetEl.getAttribute("data-mode");
       const bodyEl = window.document.querySelector("body");
@@ -431,7 +434,28 @@ ul.task-list li input[type="checkbox"] {
 <div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
 <!-- sidebar -->
 <!-- margin-sidebar -->
-    
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#by-the-numbers" id="toc-by-the-numbers" class="nav-link active" data-scroll-target="#by-the-numbers">2019 By the Numbers</a></li>
+  <li><a href="#recent-coverage" id="toc-recent-coverage" class="nav-link" data-scroll-target="#recent-coverage">Recent Coverage</a></li>
+  <li><a href="#project-summaries-and-status-updates" id="toc-project-summaries-and-status-updates" class="nav-link" data-scroll-target="#project-summaries-and-status-updates">2019 Project Summaries and Status Updates</a></li>
+  <li><a href="#ratified-policy" id="toc-ratified-policy" class="nav-link" data-scroll-target="#ratified-policy">Ratified Policy</a></li>
+  <li><a href="#funding-search-update" id="toc-funding-search-update" class="nav-link" data-scroll-target="#funding-search-update">Funding Search Update</a></li>
+  <li><a href="#a-discussion-on-the-psa-and-meta-research" id="toc-a-discussion-on-the-psa-and-meta-research" class="nav-link" data-scroll-target="#a-discussion-on-the-psa-and-meta-research">A Discussion on the PSA and Meta-Research</a></li>
+  <li><a href="#actionable-items-to-kick-off-2020" id="toc-actionable-items-to-kick-off-2020" class="nav-link" data-scroll-target="#actionable-items-to-kick-off-2020">Actionable Items to Kick Off 2020</a>
+  <ul>
+  <li><a href="#study-selection" id="toc-study-selection" class="nav-link" data-scroll-target="#study-selection">Study Selection</a></li>
+  <li><a href="#resource-capacity-draft-policy-ready-for-feedback" id="toc-resource-capacity-draft-policy-ready-for-feedback" class="nav-link" data-scroll-target="#resource-capacity-draft-policy-ready-for-feedback">Resource Capacity Draft Policy Ready for Feedback</a></li>
+  <li><a href="#elections-and-appointments" id="toc-elections-and-appointments" class="nav-link" data-scroll-target="#elections-and-appointments">Elections and Appointments</a></li>
+  <li><a href="#onward-in-2020" id="toc-onward-in-2020" class="nav-link" data-scroll-target="#onward-in-2020">Onward in 2020!</a></li>
+  <li><a href="#the-transparent-psi-project-is-looking-for-collaborators-for-data-collection" id="toc-the-transparent-psi-project-is-looking-for-collaborators-for-data-collection" class="nav-link" data-scroll-target="#the-transparent-psi-project-is-looking-for-collaborators-for-data-collection">The Transparent Psi Project is looking for collaborators for data collection</a></li>
+  </ul></li>
+  </ul>
+</nav>
+    </div>
 <!-- main -->
 <main class="content" id="quarto-document-content">
 
@@ -440,7 +464,15 @@ ul.task-list li input[type="checkbox"] {
 <div class="quarto-title">
 <h1 class="title">News from the Accelerator - January 2020</h1>
   <div class="quarto-categories">
-    <div class="quarto-category">monthly update</div>
+    <div class="quarto-category">Newsletter</div>
+    <div class="quarto-category">Elections</div>
+    <div class="quarto-category">CREP</div>
+    <div class="quarto-category">PSA001 Face Perception</div>
+    <div class="quarto-category">PSA002 Object Orientation</div>
+    <div class="quarto-category">PSA003 Gendered Prejudice</div>
+    <div class="quarto-category">PSA004 True Belief</div>
+    <div class="quarto-category">PSA005 Stereotype Threat</div>
+    <div class="quarto-category">PSA006 Trolley Problem</div>
   </div>
   </div>
 
@@ -473,11 +505,17 @@ ul.task-list li input[type="checkbox"] {
 <p>Happy New Year from the PSA! The end of 2019 was full of progress on many exciting fronts, and we have big plans for the first quarter of 2020. Here we summarize the most important and potentially actionable items for PSA members or other observers.</p>
 <section id="by-the-numbers" class="level2">
 <h2 class="anchored" data-anchor-id="by-the-numbers">2019 By the Numbers</h2>
-<p>Our network now includes 760 researchers, representing 548 labs, in 72 countries. Our website received 37,242 visits in 2019 for 66,334 total since October 2017, and our preprints have now been downloaded 4,954, collectively. Check out this <a href="https://public.flourish.studio/visualisation/1103427/" target="_blank">great new map</a> from Nicholas Coles: <img src="images/capture.png" class="alignnone size-full wp-image-632" width="1018" height="530" alt="Capture"></p>
+<p>Our network now includes 760 researchers, representing 548 labs, in 72 countries. Our website received 37,242 visits in 2019 for 66,334 total since October 2017, and our preprints have now been downloaded 4,954, collectively. Check out this <a href="https://public.flourish.studio/visualisation/1103427/" target="_blank">great new map</a> from Nicholas Coles:</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/capture.png" class="alignnone size-full wp-image-632 img-fluid figure-img" style="width:100.0%"></p>
+<figcaption>Capture</figcaption>
+</figure>
+</div>
 </section>
 <section id="recent-coverage" class="level2">
 <h2 class="anchored" data-anchor-id="recent-coverage">Recent Coverage</h2>
-<p>The PSA has been covered in a few media outlets in the past several months. Check out this <a href="https://undark.org/2019/11/20/psychologists-replication-crisis/" target="_blank">excellent article</a>, first appearing in UnDark and later being picked up by <a href="https://www.npr.org/sections/health-shots/2019/12/13/787567309/can-a-research-accelerator-solve-the-psychology-replication-crisis" target="_blank">NPR news</a>. Additionally, this <a href="https://www.wksu.org/post/exploradio-putting-new-face-psychological-research" target="_blank">short radio blurb</a> has quotes from Chris Chartier, Jessica Flake, and Eric Hehman, and McGill University <a href="https://reporter.mcgill.ca/taking-a-global-approach-to-psychology-research/" target="_blank">recently featured</a> Jessica Flake's new grant award and planned measurement invariance project through the PSA.</p>
+<p>The PSA has been covered in a few media outlets in the past several months. Check out this <a href="https://undark.org/2019/11/20/psychologists-replication-crisis/" target="_blank">excellent article</a>, first appearing in UnDark and later being picked up by <a href="https://www.npr.org/sections/health-shots/2019/12/13/787567309/can-a-research-accelerator-solve-the-psychology-replication-crisis" target="_blank">NPR news</a>. Additionally, this <a href="https://www.wksu.org/post/exploradio-putting-new-face-psychological-research" target="_blank">short radio blurb</a> has quotes from Chris Chartier, Jessica Flake, and Eric Hehman, and McGill University <a href="https://reporter.mcgill.ca/taking-a-global-approach-to-psychology-research/" target="_blank">recently featured</a> Jessica Flake’s new grant award and planned measurement invariance project through the PSA.</p>
 </section>
 <section id="project-summaries-and-status-updates" class="level2">
 <h2 class="anchored" data-anchor-id="project-summaries-and-status-updates">2019 Project Summaries and Status Updates</h2>
@@ -485,9 +523,9 @@ ul.task-list li input[type="checkbox"] {
 <ul>
 <li>001 Face Perception: In 2019, we completed the first PSA project (PSA001), which involved 214 authors and 11,481 participants from 11 world regions, and 41 countries. Currently, the Stage 2 Registered Report is under review at <em>Nature Human Behaviour</em>. For this project, we also launched the <a href="https://psysciacc.org/news/2019-09-01_introducing-the-psa001-secondary-analysis-challenge.html" target="_blank">Secondary Analysis Challenge</a>, which grants 10 awards of $200 to research teams that create and execute a pre-registered re-analysis of the project data. Currently, this secondary challenge has 8 submissions and all have been checked for computational reproducibility.</li>
 <li>002 Object Orientation and 003 Gendered Prejudice: 2019 was a busy year for the 002 &amp; 003 team. We translated our materials into 16 different languages and implemented our procedure across 19 countries. We have completed data collection at 23 different sites, with more sites continuing their data collection into the spring. We hope to have the Stage 2 Registered Report manuscript under review at <em>Psychonomic Bulletin &amp; Review</em> in 2020.</li>
-<li>004 True Belief: The Accelerated CREP collaboration is really picking up steam - 39 teams are collecting data (and more are welcome to join in <a href="https://docs.google.com/forms/d/e/1FAIpQLSdUif1jYxmf_Mr6svuPm3oqBC7vm3EjbiBdewiqNgzU-Iz7ng/viewform">here</a> -- there is information at the top of the form with helpful links). We plan to wrap up data collection around June and work on the final manuscript shortly thereafter, to be reviewed as a Stage 2 Registered Report at <em>Advances in Methods and Practices in Psychological Science</em>. There are still plenty of opportunities to get involved. Contact <a href="mailto:jordan.wagge@avila.edu" class="email">jordan.wagge@avila.edu</a> or <a href="mailto:crep.psych@gmail.com" class="email">crep.psych@gmail.com</a> for more information.</li>
+<li>004 True Belief: The Accelerated CREP collaboration is really picking up steam - 39 teams are collecting data (and more are welcome to join in <a href="https://docs.google.com/forms/d/e/1FAIpQLSdUif1jYxmf_Mr6svuPm3oqBC7vm3EjbiBdewiqNgzU-Iz7ng/viewform">here</a> – there is information at the top of the form with helpful links). We plan to wrap up data collection around June and work on the final manuscript shortly thereafter, to be reviewed as a Stage 2 Registered Report at <em>Advances in Methods and Practices in Psychological Science</em>. There are still plenty of opportunities to get involved. Contact <a href="mailto:jordan.wagge@avila.edu" class="email">jordan.wagge@avila.edu</a> or <a href="mailto:crep.psych@gmail.com" class="email">crep.psych@gmail.com</a> for more information.</li>
 <li>005 Stereotype Threat: In 2019, we drafted the initial submission of our Stage 1 Registered Report for <em>Nature Human Behaviour</em> and received a strong revise and resubmit. We also submitted a <a href="https://psyarxiv.com/6hju9/">revised version</a> of the manuscript and are still waiting to hear back about the revision’s status. Finally, we recruited 27 collaborating labs to join the project, all of whom have secured IRB approval. If you wish to join too, you can read more about the project, and sign up as a collaborator, <a href="https://psysciacc.org/news/2018-10-19_a-large-scale-multi-site-examination-of-stereotype-threat-across-varying-operationalizations-a-newly-selected-accelerator-study.html">here</a>.</li>
-<li>006 Moral Thinking: In 2019, <a href="https://psysciacc.org/006-trolley-problem/" target="_blank">this project's</a> team also drafted their initial submission of a Stage 1 Registered Report and submitted it <em>Nature Human Behaviour,</em> received a positive revise and resubmit, <a href="https://psyarxiv.com/9uaqm/" target="_blank">submitted a revision</a>, received another small R&amp;R :), and are completing the new round of revisions now. We have 147 labs signed up to collect 18,637 potential participants. Most labs are ready to test the link and collect data! If you are interested in joining, you can sign up by <a href="https://docs.google.com/forms/d/1kWdtip7nm7OqgeNieUbqahKxj69bNcFFCYQCd4yym5o/edit" target="_blank">filling out this form</a>. Every lab is welcome, but we are specifically searching for collaborators who could collect data from at least 100 participants in India, South-Korea, Japan, or Thailand. The experiment will be run online, so collaborators can simply have to send out a link, and participants are not <em>required</em> to come to the lab.</li>
+<li>006 Moral Thinking: In 2019, <a href="https://psysciacc.org/006-trolley-problem/" target="_blank">this project’s</a> team also drafted their initial submission of a Stage 1 Registered Report and submitted it <em>Nature Human Behaviour,</em> received a positive revise and resubmit, <a href="https://psyarxiv.com/9uaqm/" target="_blank">submitted a revision</a>, received another small R&amp;R :), and are completing the new round of revisions now. We have 147 labs signed up to collect 18,637 potential participants. Most labs are ready to test the link and collect data! If you are interested in joining, you can sign up by <a href="https://docs.google.com/forms/d/1kWdtip7nm7OqgeNieUbqahKxj69bNcFFCYQCd4yym5o/edit" target="_blank">filling out this form</a>. Every lab is welcome, but we are specifically searching for collaborators who could collect data from at least 100 participants in India, South-Korea, Japan, or Thailand. The experiment will be run online, so collaborators can simply have to send out a link, and participants are not <em>required</em> to come to the lab.</li>
 </ul>
 </section>
 <section id="ratified-policy" class="level2">
@@ -510,7 +548,10 @@ ul.task-list li input[type="checkbox"] {
 <h1>Actionable Items to Kick Off 2020</h1>
 <section id="study-selection" class="level2">
 <h2 class="anchored" data-anchor-id="study-selection">Study Selection</h2>
-<p>We are on the verge of making selection decisions for 8 submissions to the PSA. All members who have created login credentials at <a href="https://member.psysciacc.org/index.php" target="_blank">our membership site</a> can now access the pdf copies of these submissions and provide their ratings and feedback. These forms will only be open for a week (until midnight on the 20th in the last time zone on earth) to allow quick conclusion of this round of study selection. We think you’ll have fun looking at and evaluating these excellent submissions! We also received a very interesting, but quite atypical submission, that we are collating feedback on. In response to our last call for studies, a research team submitted a proposal that is not so much a specific study, but rather an intriguing way in which we may select and develop a future study. The SSC found that it had promise, but that it didn't fit our typical model for submission review and selection. So, the SSC Assistant Directors decided to pull the submission from the standard review track, and instead begin a PSA-wide conversation to consider and eventually decide by consensus (or perhaps vote) if we should implement the proposal. Members, please provide your initial feedback by joining the conversation currently ongoing in our general Slack channel (scroll up to the thread beginning on November 27th).</p>
+<p>We are on the verge of making selection decisions for 8 submissions to the PSA. All members who have created login credentials at <a href="https://member.psysciacc.org/index.php" target="_blank">our membership site</a> can now access the pdf copies of these submissions and provide their ratings and feedback.</p>
+<p>These forms will only be open for a week (until midnight on the 20th in the last time zone on earth) to allow quick conclusion of this round of study selection. We think you’ll have fun looking at and evaluating these excellent submissions!</p>
+<p>We also received a very interesting, but quite atypical submission, that we are collating feedback on. In response to our last call for studies, a research team submitted a proposal that is not so much a specific study, but rather an intriguing way in which we may select and develop a future study.</p>
+<p>The SSC found that it had promise, but that it didn’t fit our typical model for submission review and selection. So, the SSC Assistant Directors decided to pull the submission from the standard review track, and instead begin a PSA-wide conversation to consider and eventually decide by consensus (or perhaps vote) if we should implement the proposal. Members, please provide your initial feedback by joining the conversation currently ongoing in our general Slack channel (scroll up to the thread beginning on November 27th).</p>
 </section>
 <section id="resource-capacity-draft-policy-ready-for-feedback" class="level2">
 <h2 class="anchored" data-anchor-id="resource-capacity-draft-policy-ready-for-feedback">Resource Capacity Draft Policy Ready for Feedback</h2>
@@ -528,10 +569,15 @@ ul.task-list li input[type="checkbox"] {
 <section id="onward-in-2020" class="level2">
 <h2 class="anchored" data-anchor-id="onward-in-2020">Onward in 2020!</h2>
 <p>Thank you for all that you do. You can stay informed and in the convo on <a href="https://join.slack.com/t/psych-sci-accelerator/shared_invite/enQtNTQyODIyMjgwMTk0LTI0YTlmOTZjNDNjZDMwZGYyZjk2MjI2NTAwOTA1NGU3ODRhMDA5ZjIyMTFiYmRlZWRhNmEyMWJlYmNlZGI0ZDA">Slack</a> and by checking out events on the PSA <a href="https://calendar.google.com/calendar?cid=c25sbjM1bDJpNm8xcG4zdXVicmd2M3FkMTBAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ">Google Calendar</a>. As always, we are overflowing with gratitude for all that you’ve collectively given to the PSA and excitement for what we can achieve together in 2020 and beyond.</p>
+<p><strong>Chris</strong></p>
+<p>(We also wanted to pass along this cool collaboration opportunity below, being organized and led by PSA members)</p>
 </section>
-<section id="chris" class="level2">
-<h2 class="anchored" data-anchor-id="chris">Chris</h2>
-<p>(We also wanted to pass along this cool collaboration opportunity below, being organized and led by PSA members) <strong>The Transparent Psi Project is looking for collaborators for data collection</strong> Zoltan Kekecs and Balazs Aczel (members of the PSA Methods Committee) are leading this project which is an expert consensus-based <strong>replication of one of Bem’s 2011 precognition studies</strong>. The project features state of the art methods to maximize transparency and study integrity. The study involves a computerized experiment taking about 20-30 minutes per session. Group testing is possible in a computer lab, no specialized equipment needed. Labs are expected to recruit at least 100 participants. Participants will be exposed to images with explicit erotic/sexual content in the experiment. No financial compensation is required for the participants. Data collection is expected to take place in the 2020 spring, and if needed, 2020 fall semester. Every material is provided for ethics/IRB submissions and data collection in English (translation of materials might be necessary by the collaborators). The study is pre-registered and the manuscript is accepted in principle for publication (IPA) in the journal <a href="https://royalsocietypublishing.org/journal/rsos">Royal Society Open Science</a>. Collaborators in data collection get authorship on the paper. <a href="https://forms.gle/JZ5EnWibDHxGMqBY8">Sign up here</a> <a href="https://psyarxiv.com/uwk7y/">Preprint of the Stage 1 Registered Report here</a> With questions contact the lead PI: <a href="mailto:kekecs.zoltan@gmail.com" class="email">kekecs.zoltan@gmail.com</a> &nbsp;</p>
+<section id="the-transparent-psi-project-is-looking-for-collaborators-for-data-collection" class="level2">
+<h2 class="anchored" data-anchor-id="the-transparent-psi-project-is-looking-for-collaborators-for-data-collection">The Transparent Psi Project is looking for collaborators for data collection</h2>
+<p>Zoltan Kekecs and Balazs Aczel (members of the PSA Methods Committee) are leading this project which is an expert consensus-based <strong>replication of one of Bem’s 2011 precognition studies</strong>. The project features state of the art methods to maximize transparency and study integrity.</p>
+<p>The study involves a computerized experiment taking about 20-30 minutes per session. Group testing is possible in a computer lab, no specialized equipment needed. Labs are expected to recruit at least 100 participants. Participants will be exposed to images with explicit erotic/sexual content in the experiment. No financial compensation is required for the participants.</p>
+<p>Data collection is expected to take place in the 2020 spring, and if needed, 2020 fall semester. Every material is provided for ethics/IRB submissions and data collection in English (translation of materials might be necessary by the collaborators). The study is pre-registered and the manuscript is accepted in principle for publication (IPA) in the journal <a href="https://royalsocietypublishing.org/journal/rsos">Royal Society Open Science</a>.</p>
+<p>Collaborators in data collection get authorship on the paper. <a href="https://forms.gle/JZ5EnWibDHxGMqBY8">Sign up here</a> <a href="https://psyarxiv.com/uwk7y/">Preprint of the Stage 1 Registered Report here</a> With questions contact the lead PI: <a href="mailto:kekecs.zoltan@gmail.com" class="email">kekecs.zoltan@gmail.com</a></p>
 
 
 </section>
