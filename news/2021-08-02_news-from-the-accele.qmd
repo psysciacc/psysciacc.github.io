@@ -2,12 +2,18 @@
 title: "News from the Accelerator- July 2021"
 author: "Savannah Lewis"
 date: 2021-08-02
+format:
+  html:
+    toc: true
+    toc-depth: 4
+    toc-location: right
 categories:
-  - mailchimp backup
+  - Accelerators Update
+  - Mailchimp Backup
 ---
 
-Accelerators,
+# Accelerators,
 
-
-The July Newsletter (https://psysciacc.org/?p=2579) is out! Check out the most up-to-date status reports on every PSA project, PSACON, and a note of our upcoming move over to a PSA canvas system. As always, thank you for your hard work and collaboration with the PSA!
-
+The [July Newsletter](https://psysciacc.org/?p=2579) is out!
+Check out the most up-to-date status reports on every PSA project, PSACON, and a note of our upcoming move over to a PSA canvas system.
+As always, thank you for your hard work and collaboration with the PSA!

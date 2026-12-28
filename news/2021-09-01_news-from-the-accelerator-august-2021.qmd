@@ -3,7 +3,18 @@ title: "News from the Accelerator- August 2021"
 author: "Savannah Lewis"
 date: 2021-09-01
 categories:
-  - monthly update
+  - Newsletter
+  - COVID-19
+  - CREP
+  - PSA002 Object Orientation
+  - PSA003 Gendered Prejudice
+  - PSA004 True Belief
+  - PSA005 Stereotype Threat
+  - PSA006 Trolley Problem
+  - PSA007 SPAM-L
+  - PSA-CR 001 Loss Gain
+  - PSA-CR 002 Cognitive Reappraisal
+  - PSA-CR 003 Self Determination
 ---
 
 ### **Quick read: ** {#quick-read .has-text-align-left}
