@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.9.37">
+<meta name="generator" content="quarto-1.10.19">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -14,10 +14,13 @@
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
 */
-code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: min(4vw, 1.5em);}
-div.column{flex: auto; overflow-x: auto;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -42,14 +45,14 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-7f8f88aac4f3542376d5c11b86a4c14d.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-d0ae9245876894da5ac7e18953ecc5cc.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-7f8f88aac4f3542376d5c11b86a4c14d.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-b626d73c4c936ccc3cb08be7d45d1df6.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-0d78c18d2b0283c889940723cd1570df.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-f5f386cda2c2c86e4f14ab36e662a0f0.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-0d78c18d2b0283c889940723cd1570df.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-3a3972a4d0f2da95b1eddbf7cd9742eb.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-4e1acf42bbaa21ce6b9467348d4ed5bd.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-3a3972a4d0f2da95b1eddbf7cd9742eb.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <link href="../site_libs/quarto-contrib/academicons-1.9.2/all.css" rel="stylesheet">
 <link href="../site_libs/quarto-contrib/academicons-1.9.2/size.css" rel="stylesheet">
 <script id="quarto-search-options" type="application/json">{
@@ -84,7 +87,7 @@ ul.task-list li input[type="checkbox"] {
 
 </head>
 
-<body class="nav-fixed fullcontent quarto-light"><script id="quarto-html-before-body" type="application/javascript">
+<body class="nav-fixed quarto-light"><script id="quarto-html-before-body" type="application/javascript">
     const toggleBodyColorMode = (bsSheetEl) => {
       const mode = bsSheetEl.getAttribute("data-mode");
       const bodyEl = window.document.querySelector("body");
@@ -431,7 +434,9 @@ ul.task-list li input[type="checkbox"] {
 <div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
 <!-- sidebar -->
 <!-- margin-sidebar -->
-    
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
+        
+    </div>
 <!-- main -->
 <main class="content" id="quarto-document-content">
 
@@ -440,7 +445,8 @@ ul.task-list li input[type="checkbox"] {
 <div class="quarto-title">
 <h1 class="title">Nominations for PSA leadership positions</h1>
   <div class="quarto-categories">
-    <div class="quarto-category">elections</div>
+    <div class="quarto-category">Mailchimp Backup</div>
+    <div class="quarto-category">Elections</div>
   </div>
   </div>
 
@@ -480,9 +486,9 @@ See below for more information about the open positions.</p>
 <p>Associate Directors serve on the Board of Directors, which serves as the steering body of the PSA. Typically, they meet 1-2 times a month with an assigned committee, help the committee perform essential tasks, and serve as a liaison between the committee and the Board of Directors. They also attend a Board of Directors meeting every three weeks.The estimated time commitment is 4-5 hours per month. For more information, please contact the current Director (ncoles@stanford.edu).</p>
 <p><strong>Assistant Director of Project Monitoring</strong></p>
 <p>The Project Monitoring Committee consists of two assistant directors and a larger team who actively serve as project monitors of PSA studies and provide general feedback about PSA project procedures. The committee meets twice a month, wherein committee members share project updates, troubleshoot problems, and discuss project management strategies. Assistant Directors are responsible for coordinating these twice-a-month meetings and for regularly communicating updates to the PSA Board of Directors. For more information, contact the current Assistant Director (<a href="mailto:david.vaidis@u-paris.fr" class="email">david.vaidis@u-paris.fr</a>).</p>
-<p><strong>Assistant Director of the Study Selection Committee&nbsp;</strong></p>
+<p><strong>Assistant Director of the Study Selection Committee</strong></p>
 <p>The Study Selection Committee consists of two assistant directors and a small team that is tasked with reviewing and selecting projects for the PSA. Study proposals that pass an initial quality and feasibility check by the committee are then reviewed by members of the advisory committees and internal and external content experts. For more information, contact the current Assistant Director (<a href="mailto:kathleenschmidt1@gmail.com" class="email">kathleenschmidt1@gmail.com</a>).</p>
-<p><strong>Assistant Director of the Funding Committee&nbsp;</strong></p>
+<p><strong>Assistant Director of the Funding Committee</strong></p>
 <p>The Funding Committee works with the PSA Board of Directors on grant applications, money management, and the developing of the PSA funding strategy. The Funding Committee also offers occasional support to PSA study investigators in funding applications. For more information, contact the current Assistant Director (nlewisjr@cornell.edu).</p>
 <p><strong>Assistant Director of the Ethics Committee</strong></p>
 <p>The PSA Ethics Committee helps ensure high quality assessment and identification of ethical risks or challenges, as well as protection and safeguarding of ethical practices of PSA research projects. In the broadest sense, the committee is responsible to: 1) provide reviews of proposed PSA projects with an eye toward ethics, 2) provide ethics-oriented consultation to selected PSA projects (e.g., co-develop the material to ensure hassle-free approval in the majority of PSA labs), 3) curates ethics procedures towards successful implementation of ongoing PSA projects (especially related to the IRB and ethics review board materials prior to distribution to the larger PSA group), 4) work with other PSA committees to ensure ethical practices. For more information, contact dana.basnightbrown@gmail.com.</p>

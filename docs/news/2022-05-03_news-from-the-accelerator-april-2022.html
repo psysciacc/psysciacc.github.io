@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.9.37">
+<meta name="generator" content="quarto-1.10.19">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -14,10 +14,13 @@
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
 */
-code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: min(4vw, 1.5em);}
-div.column{flex: auto; overflow-x: auto;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -42,14 +45,14 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-7f8f88aac4f3542376d5c11b86a4c14d.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-d0ae9245876894da5ac7e18953ecc5cc.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-7f8f88aac4f3542376d5c11b86a4c14d.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-b626d73c4c936ccc3cb08be7d45d1df6.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-0d78c18d2b0283c889940723cd1570df.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-f5f386cda2c2c86e4f14ab36e662a0f0.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-0d78c18d2b0283c889940723cd1570df.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-3a3972a4d0f2da95b1eddbf7cd9742eb.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-4e1acf42bbaa21ce6b9467348d4ed5bd.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-3a3972a4d0f2da95b1eddbf7cd9742eb.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <link href="../site_libs/quarto-contrib/academicons-1.9.2/all.css" rel="stylesheet">
 <link href="../site_libs/quarto-contrib/academicons-1.9.2/size.css" rel="stylesheet">
 <script id="quarto-search-options" type="application/json">{
@@ -84,7 +87,7 @@ ul.task-list li input[type="checkbox"] {
 
 </head>
 
-<body class="nav-fixed fullcontent quarto-light"><script id="quarto-html-before-body" type="application/javascript">
+<body class="nav-fixed quarto-light"><script id="quarto-html-before-body" type="application/javascript">
     const toggleBodyColorMode = (bsSheetEl) => {
       const mode = bsSheetEl.getAttribute("data-mode");
       const bodyEl = window.document.querySelector("body");
@@ -431,7 +434,18 @@ ul.task-list li input[type="checkbox"] {
 <div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
 <!-- sidebar -->
 <!-- margin-sidebar -->
-    
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#quick-read" id="toc-quick-read" class="nav-link active" data-scroll-target="#quick-read"><strong>Quick Read</strong></a></li>
+  <li><a href="#study-updates" id="toc-study-updates" class="nav-link" data-scroll-target="#study-updates"><strong>Study updates</strong></a></li>
+  <li><a href="#special-call-for-studies-studying-generalizability-with-global-samples" id="toc-special-call-for-studies-studying-generalizability-with-global-samples" class="nav-link" data-scroll-target="#special-call-for-studies-studying-generalizability-with-global-samples"><strong>Special Call for Studies – Studying Generalizability with Global Samples</strong></a></li>
+  <li><a href="#selection-process-and-timeline" id="toc-selection-process-and-timeline" class="nav-link" data-scroll-target="#selection-process-and-timeline"><strong>Selection Process and Timeline</strong></a></li>
+  </ul>
+</nav>
+    </div>
 <!-- main -->
 <main class="content" id="quarto-document-content">
 
@@ -440,7 +454,19 @@ ul.task-list li input[type="checkbox"] {
 <div class="quarto-title">
 <h1 class="title">News from the Accelerator- April 2022</h1>
   <div class="quarto-categories">
-    <div class="quarto-category">monthly update</div>
+    <div class="quarto-category">Newsletter</div>
+    <div class="quarto-category">Call for Study Submissions</div>
+    <div class="quarto-category">COVID-19</div>
+    <div class="quarto-category">CREP</div>
+    <div class="quarto-category">PSA002 Object Orientation</div>
+    <div class="quarto-category">PSA003 Gendered Prejudice</div>
+    <div class="quarto-category">PSA004 True Belief</div>
+    <div class="quarto-category">PSA005 Stereotype Threat</div>
+    <div class="quarto-category">PSA006 Trolley Problem</div>
+    <div class="quarto-category">PSA007 SPAM-L</div>
+    <div class="quarto-category">PSA008 Minimal Groups</div>
+    <div class="quarto-category">PSA-CR 001 Loss Gain</div>
+    <div class="quarto-category">PSA-CR 003 Self Determination</div>
   </div>
   </div>
 
@@ -470,51 +496,53 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<section id="quick-read" class="level4 has-text-align-left">
-<h4 class="has-text-align-left anchored" data-anchor-id="quick-read"><strong>Quick Read&nbsp;</strong></h4>
-<ul>
-<li><strong>Quick Read&nbsp;</strong>
+<section id="quick-read" class="level4">
+<h4 class="anchored" data-anchor-id="quick-read"><strong>Quick Read</strong></h4>
 <ul>
 <li>PSA 006- You can now <a href="https://www.nature.com/articles/s41562-022-01319-5">access the full published manuscript</a> with Nature Human Behaviour. Congratulations to all collaborators</li>
 <li>We have a <a href="https://osf.us18.list-manage.com/track/click?u=f8bacf294e5a46e350b638374&amp;id=cfa6f8e159&amp;e=2a82fb47c9">Special Call for Studies – Studying Generalizability with Global Samples</a>!&nbsp;</li>
-</ul></li>
 </ul>
 </section>
 <section id="study-updates" class="level4">
 <h4 class="anchored" data-anchor-id="study-updates"><strong>Study updates</strong></h4>
 <ul>
-<li><ul>
-<li><strong>PSA-002 (Object Orientation):</strong> The lead team is working on implementing the extensive feedback from Psychonomic Bulletin and Review into the Stage 2 Registered Report.</li>
-</ul>
-<!-- -->
+<li><p><strong>PSA-002 (Object Orientation):</strong> The lead team is working on implementing the extensive feedback from Psychonomic Bulletin and Review into the Stage 2 Registered Report.</p></li>
+<li><p><strong>PSA-003 (Gendered Prejudice):</strong> The lead team has written a response letter to the PBR feedback and is in the process of finalizing a new draft of the manuscript.&nbsp;</p></li>
+<li><p><strong>PSA-004 (Accelerated CREP):</strong> The lead team is working on the authorship order and authorship credit tracking. All collaborators were sent the revised manuscript to review by May 8th and an invitation to canvas to fill out the authorship form. If you have not received this invitation, please email <a href="mailto:slewis16@ashland.edu">Savannah Lewis</a>.</p></li>
+<li><p><strong>PSA-005 (Stereotype Threat):</strong> Data collection continues through the summer and fall. As of May 02, the team has collected 797 participants across 32 sites!</p></li>
+<li><p><strong>PSA-006 (Trolley Problem):</strong> The manuscript has final acceptance at Nature Human Behaviour. You can now access the <a href="https://www.nature.com/articles/s41562-022-01319-5">full printed manuscript!</a>&nbsp;</p></li>
+<li><p><strong>PSA-007 (SPAM-L):</strong> The admin team is continually working on coding the experiment in lab.js, piloting the experiment, and setting up the system for material translations. The admin team is also pursuing funding opportunities that will allow for the recruitment of additional languages. The project team will be sending out updates in the near future regarding ways to collect data for this project. If you are interested in becoming a collaborator or want to learn more about 007, please <a href="mailto:007spaml@gmail.com">email the lead team</a>.</p></li>
+<li><p><strong>PSA-008 (Minimal Groups):</strong> The lead team is continuing to finalize their registered report manuscript for submission to Nature Human Behaviour. Onboarding information for those who have filled out the interest survey will be sent out soon; potential collaborators can still express interest in the project (<a href="https://docs.google.com/forms/d/e/1FAIpQLSdF2vlRHo_Z6mfNG3eAzstQhgB_hwSvkuRYa0hc39fXVwDNvQ/viewform">here</a>)</p></li>
+<li><p><strong>PSA-COVID Rapid Bundle (001/003)-</strong></p>
 <ul>
-<li><strong>PSA-003 (Gendered Prejudice):</strong> The lead team has written a response letter to the PBR feedback and is in the process of finalizing a new draft of the manuscript.&nbsp;</li>
-<li><strong>PSA-004 (Accelerated CREP):</strong> The lead team is working on the authorship order and authorship credit tracking. All collaborators were sent the revised manuscript to review by May 8th and an invitation to canvas to fill out the authorship form. If you have not received this invitation, please email <a href="mailto:slewis16@ashland.edu">Savannah Lewis</a>.</li>
-<li><strong>PSA-005 (Stereotype Threat):</strong> Data collection continues through the summer and fall. As of May 02, the team has collected 797 participants across 32 sites!</li>
-<li><strong>PSA-006 (Trolley Problem):</strong> The manuscript has final acceptance at Nature Human Behaviour. You can now access the <a href="https://www.nature.com/articles/s41562-022-01319-5">full printed manuscript!</a>&nbsp;</li>
-<li><strong>PSA-007 (SPAM-L):</strong> The admin team is continually working on coding the experiment in lab.js, piloting the experiment, and setting up the system for material translations. The admin team is also pursuing funding opportunities that will allow for the recruitment of additional languages. The project team will be sending out updates in the near future regarding ways to collect data for this project. If you are interested in becoming a collaborator or want to learn more about 007, please <a href="mailto:007spaml@gmail.com">email the lead team</a>.</li>
-<li><strong>PSA-008 (Minimal Groups):</strong> The lead team is continuing to finalize their registered report manuscript for submission to Nature Human Behaviour. Onboarding information for those who have filled out the interest survey will be sent out soon; potential collaborators can still express interest in the project (<a href="https://docs.google.com/forms/d/e/1FAIpQLSdF2vlRHo_Z6mfNG3eAzstQhgB_hwSvkuRYa0hc39fXVwDNvQ/viewform">here</a>)</li>
-<li><strong>PSA-COVID Rapid Bundle (001/003)-</strong>&nbsp;
-<ul>
-<li>The PSACR-001 lead team has now resubmitted the manuscript to Affective Science.</li>
-<li>PSACR-003 has been accepted at <em>PNAS</em>. The lead team is currently waiting on paper proofs. <em>PNAS</em> confirmed they will write a letter confirming everyone in the group's name is a full author. To receive this letter, please email <a href="mailto:eshumeyko@nas.edu">Emma Shumeyko</a>.</li>
-</ul></li>
+<li><p>The PSACR-001 lead team has now resubmitted the manuscript to Affective Science.</p></li>
+<li><p>PSACR-003 has been accepted at <em>PNAS</em>. The lead team is currently waiting on paper proofs. <em>PNAS</em> confirmed they will write a letter confirming everyone in the group’s name is a full author. To receive this letter, please email <a href="mailto:eshumeyko@nas.edu">Emma Shumeyko</a>.</p></li>
 </ul></li>
 </ul>
-<p>Special Call for Studies – Studying Generalizability with Global Samples</p>
+</section>
+<section id="special-call-for-studies-studying-generalizability-with-global-samples" class="level4">
+<h4 class="anchored" data-anchor-id="special-call-for-studies-studying-generalizability-with-global-samples"><strong>Special Call for Studies – Studying Generalizability with Global Samples</strong></h4>
 <p>The Psychological Science Accelerator (PSA), supported by the John Templeton Foundation (JTF), welcomes study proposals to test the generalizability of phenomena related to JTF strategic priorities with large, global samples.</p>
 <p>To be eligible for this call, projects must investigate questions related to one or more of the strategic priorities of JTF: the dynamics of religious change, intellectual humility, religious cognition, the science of character virtue, and health, religion, and spirituality.&nbsp;</p>
 <p>Projects selected through this special call will be advertised to members of the PSA network in collaboration with the proposing authors. Each study will be supported by $40,000 of direct funding for data collection. The proposing author teams will also be collectively supported by 3 full-time scientific staff members (a Research Coordinator, a Postdoctoral Researcher, and a Research Scientist), an additional ⅓ time senior staff member (Dr.&nbsp;Christopher R. Chartier), a ½ time staff member equivalent team of undergraduate research assistants, several members of PSA committees (at their discretion), and members of the network at large (at their discretion).</p>
 </section>
 <section id="selection-process-and-timeline" class="level4">
 <h4 class="anchored" data-anchor-id="selection-process-and-timeline"><strong>Selection Process and Timeline</strong></h4>
-<p><strong>Submission deadline:&nbsp;</strong> July 20, 2022.<br>
-<strong>Initial feasibility and quality review:</strong> July 20- July 27, 2022.<br>
-<strong>Reviewer selection:</strong> July 27- August 3, 2022.<br>
-<strong>Network rating solicitation:</strong> August 3, 2022.<br>
-<strong>Review submission deadline:</strong> August 17, 2022.<br>
-<strong>Network rating deadline:</strong> August 17, 2022<br>
-<strong>Study selection decision deadline:</strong> August 31, 2022.&nbsp;</p>
+<ul>
+<li><strong>Submission deadline:</strong> July 20, 2022.<br>
+</li>
+<li><strong>Initial feasibility and quality review:</strong> July 20- July 27, 2022.<br>
+</li>
+<li><strong>Reviewer selection:</strong> July 27- August 3, 2022.<br>
+</li>
+<li><strong>Network rating solicitation:</strong> August 3, 2022.<br>
+</li>
+<li><strong>Review submission deadline:</strong> August 17, 2022.<br>
+</li>
+<li><strong>Network rating deadline:</strong> August 17, 2022<br>
+</li>
+<li><strong>Study selection decision deadline:</strong> August 31, 2022.&nbsp;</li>
+</ul>
 <p><a href="https://osf.us18.list-manage.com/track/click?u=f8bacf294e5a46e350b638374&amp;id=0c6d14ea73&amp;e=2a82fb47c9"><strong>Please use this form to submit your proposal.</strong></a></p>
 <p>For pre-submission inquiries, please email Chris Chartier at cchartie@ashland.edu. He is happy to meet with proposing authors and/or answer questions about what is likely to make for a strong submission. To learn more information about submission details and formatting, please visit the <a href="https://psysciacc.org/news/2022-04-20_special-call-for-studies-studying-generalizability-with-global-samples.html">official call.</a></p>
 

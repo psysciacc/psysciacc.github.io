@@ -2,19 +2,20 @@
 title: "Help us select our next project(s)!"
 author: "Erin Sievers"
 date: 2022-09-16
+format:
+  html:
+    toc: true
+    toc-depth: 4
+    toc-location: right
 categories:
-  - JTF grant
+  - Accelerators Update
+  - Mailchimp Backup
+  - Call for Study Submissions
 ---
 
-Project proposal submissions to the PSA's [special call for
-studies](https://psysciacc.org/news/2022-07-28_special-call-for-studies-studying-generalizability-with-global-samples-deadline-extended.html)
-that have passed the initial phase of study selection are now available
-for network evaluations. PSA members can read and provide feedback on
-the proposals in a [survey on the Canvas membership
-site](https://canvas.psysciacc.org/courses/1/quizzes/89). Specifically,
-you will be asked to rate the submission as a potential PSA project and
-indicate your interest in contribution to the project if selected.
-Providing feedback is completely optional, but much appreciated, and
-will not take much of your time. The deadline to submit evaluations is
-September 30th.
+Project proposal submissions to the PSA's [special call for studies](https://psysciacc.org/news/2022-07-28_special-call-for-studies-studying-generalizability-with-global-samples-deadline-extended.html) that have passed the initial phase of study selection are now available for network evaluations.
+PSA members can read and provide feedback on the proposals in a [survey on the Canvas membership site](https://canvas.psysciacc.org/courses/1/quizzes/89).
 
+Specifically, you will be asked to rate the submission as a potential PSA project and indicate your interest in contribution to the project if selected.
+Providing feedback is completely optional, but much appreciated, and will not take much of your time.
+The deadline to submit evaluations is September 30th.

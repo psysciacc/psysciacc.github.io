@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.9.37">
+<meta name="generator" content="quarto-1.10.19">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -14,10 +14,13 @@
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
 */
-code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: min(4vw, 1.5em);}
-div.column{flex: auto; overflow-x: auto;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -42,14 +45,14 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-7f8f88aac4f3542376d5c11b86a4c14d.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-d0ae9245876894da5ac7e18953ecc5cc.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-7f8f88aac4f3542376d5c11b86a4c14d.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-b626d73c4c936ccc3cb08be7d45d1df6.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-0d78c18d2b0283c889940723cd1570df.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-f5f386cda2c2c86e4f14ab36e662a0f0.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-0d78c18d2b0283c889940723cd1570df.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-3a3972a4d0f2da95b1eddbf7cd9742eb.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-4e1acf42bbaa21ce6b9467348d4ed5bd.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-3a3972a4d0f2da95b1eddbf7cd9742eb.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <link href="../site_libs/quarto-contrib/academicons-1.9.2/all.css" rel="stylesheet">
 <link href="../site_libs/quarto-contrib/academicons-1.9.2/size.css" rel="stylesheet">
 <script id="quarto-search-options" type="application/json">{
@@ -84,7 +87,7 @@ ul.task-list li input[type="checkbox"] {
 
 </head>
 
-<body class="nav-fixed fullcontent quarto-light"><script id="quarto-html-before-body" type="application/javascript">
+<body class="nav-fixed quarto-light"><script id="quarto-html-before-body" type="application/javascript">
     const toggleBodyColorMode = (bsSheetEl) => {
       const mode = bsSheetEl.getAttribute("data-mode");
       const bodyEl = window.document.querySelector("body");
@@ -431,7 +434,28 @@ ul.task-list li input[type="checkbox"] {
 <div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
 <!-- sidebar -->
 <!-- margin-sidebar -->
-    
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#quick-read" id="toc-quick-read" class="nav-link active" data-scroll-target="#quick-read">quick read</a></li>
+  <li><a href="#project-updates" id="toc-project-updates" class="nav-link" data-scroll-target="#project-updates">project updates</a>
+  <ul>
+  <li><a href="#object-orientation-study-psa-002" id="toc-object-orientation-study-psa-002" class="nav-link" data-scroll-target="#object-orientation-study-psa-002">Object Orientation Study (PSA-002)</a></li>
+  <li><a href="#gendered-prejudice-study-psa-003" id="toc-gendered-prejudice-study-psa-003" class="nav-link" data-scroll-target="#gendered-prejudice-study-psa-003">Gendered Prejudice Study (PSA-003)</a></li>
+  <li><a href="#justified-true-belief-study-psa-004" id="toc-justified-true-belief-study-psa-004" class="nav-link" data-scroll-target="#justified-true-belief-study-psa-004">Justified True Belief Study (PSA-004)</a></li>
+  <li><a href="#stereotype-threat-psa-005" id="toc-stereotype-threat-psa-005" class="nav-link" data-scroll-target="#stereotype-threat-psa-005">Stereotype Threat (PSA-005)</a></li>
+  <li><a href="#semantic-priming-study-psa-007" id="toc-semantic-priming-study-psa-007" class="nav-link" data-scroll-target="#semantic-priming-study-psa-007">Semantic Priming Study (PSA-007)</a></li>
+  <li><a href="#minimal-groups-study-psa-008" id="toc-minimal-groups-study-psa-008" class="nav-link" data-scroll-target="#minimal-groups-study-psa-008">Minimal Groups Study (PSA-008)</a></li>
+  </ul></li>
+  <li><a href="#covid-studies-psa-cr" id="toc-covid-studies-psa-cr" class="nav-link" data-scroll-target="#covid-studies-psa-cr">COVID Studies (PSA-CR)</a></li>
+  <li><a href="#reminder-special-call-for-studies-on-john-templeton-foundation-strategic-priorities" id="toc-reminder-special-call-for-studies-on-john-templeton-foundation-strategic-priorities" class="nav-link" data-scroll-target="#reminder-special-call-for-studies-on-john-templeton-foundation-strategic-priorities">Reminder: Special call for studies on John Templeton Foundation strategic priorities</a></li>
+  <li><a href="#big-team-science" id="toc-big-team-science" class="nav-link" data-scroll-target="#big-team-science">big team science</a></li>
+  <li><a href="#completed-studies" id="toc-completed-studies" class="nav-link" data-scroll-target="#completed-studies">completed studies</a></li>
+  </ul>
+</nav>
+    </div>
 <!-- main -->
 <main class="content" id="quarto-document-content">
 
@@ -440,7 +464,18 @@ ul.task-list li input[type="checkbox"] {
 <div class="quarto-title">
 <h1 class="title">February News from the Accelerator</h1>
   <div class="quarto-categories">
-    <div class="quarto-category">newsletter</div>
+    <div class="quarto-category">Newsletter</div>
+    <div class="quarto-category">Call for Study Submissions</div>
+    <div class="quarto-category">COVID-19</div>
+    <div class="quarto-category">PSA002 Object Orientation</div>
+    <div class="quarto-category">PSA003 Gendered Prejudice</div>
+    <div class="quarto-category">PSA004 True Belief</div>
+    <div class="quarto-category">PSA005 Stereotype Threat</div>
+    <div class="quarto-category">PSA007 SPAM-L</div>
+    <div class="quarto-category">PSA008 Minimal Groups</div>
+    <div class="quarto-category">PSA-CR 001 Loss Gain</div>
+    <div class="quarto-category">PSA-CR 002 Cognitive Reappraisal</div>
+    <div class="quarto-category">PSA-CR 003 Self Determination</div>
   </div>
   </div>
 
@@ -470,29 +505,65 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<p>quick read</p>
+<section id="quick-read" class="level2">
+<h2 class="anchored" data-anchor-id="quick-read">quick read</h2>
 <ul>
-<li>Reminder: the PSA has released a second special call for studies related to John Templeton Foundation strategic priorities. project updates Object Orientation Study (PSA-002)</li>
+<li>Reminder: the PSA has released a second special call for studies related to John Templeton Foundation strategic priorities.</li>
 </ul>
-<p>The 002 team continues to revise the manuscript. The lead team should have full drafts ready to share with the network soon. Gendered Prejudice Study (PSA-003)</p>
-<p>The 003 team has nearly completed a draft of the manuscript that incorporates the network’s feedback. The lead team should have full drafts ready to share with the network soon. Justified True Belief Study (PSA-004)</p>
-<p>The manuscript has received an R&amp;R, and the lead team is working on revisions. Stereotype Threat (PSA-005)</p>
-<p>PSA-005 has collected data from over 1,300 participants. Data collection has begun for Spring 2023. Semantic Priming Study (PSA-007)</p>
-<p>37 teams have met the minimum data collection requirements. Additional progress has been made in terms of translation and most languages should be available soon (Hindi, Thai, Slovakian, and Slovenian). We anticipate to have additional labs joining us next semester. If you are interested in becoming a collaborator, or want to learn more about 007, please e-mail the project leads. Minimal Groups Study (PSA-008)</p>
-<p>The revision of the Stage 1 Registered Report is under review at Nature Human Behaviour. COVID Studies (PSA-CR)</p>
-<p>The PSA-CR data paper proofs have been received and were sent out to all collaborators. Reminder: Special call for studies on John Templeton Foundation strategic priorities</p>
+</section>
+<section id="project-updates" class="level2">
+<h2 class="anchored" data-anchor-id="project-updates">project updates</h2>
+<section id="object-orientation-study-psa-002" class="level3">
+<h3 class="anchored" data-anchor-id="object-orientation-study-psa-002">Object Orientation Study (PSA-002)</h3>
+<p>The 002 team continues to revise the manuscript. The lead team should have full drafts ready to share with the network soon.</p>
+</section>
+<section id="gendered-prejudice-study-psa-003" class="level3">
+<h3 class="anchored" data-anchor-id="gendered-prejudice-study-psa-003">Gendered Prejudice Study (PSA-003)</h3>
+<p>The 003 team has nearly completed a draft of the manuscript that incorporates the network’s feedback. The lead team should have full drafts ready to share with the network soon.</p>
+</section>
+<section id="justified-true-belief-study-psa-004" class="level3">
+<h3 class="anchored" data-anchor-id="justified-true-belief-study-psa-004">Justified True Belief Study (PSA-004)</h3>
+<p>The manuscript has received an R&amp;R, and the lead team is working on revisions.</p>
+</section>
+<section id="stereotype-threat-psa-005" class="level3">
+<h3 class="anchored" data-anchor-id="stereotype-threat-psa-005">Stereotype Threat (PSA-005)</h3>
+<p>PSA-005 has collected data from over 1,300 participants. Data collection has begun for Spring 2023.</p>
+</section>
+<section id="semantic-priming-study-psa-007" class="level3">
+<h3 class="anchored" data-anchor-id="semantic-priming-study-psa-007">Semantic Priming Study (PSA-007)</h3>
+<p>37 teams have met the minimum data collection requirements. Additional progress has been made in terms of translation and most languages should be available soon (Hindi, Thai, Slovakian, and Slovenian). We anticipate to have additional labs joining us next semester. If you are interested in becoming a collaborator, or want to learn more about 007, please e-mail the project leads.</p>
+</section>
+<section id="minimal-groups-study-psa-008" class="level3">
+<h3 class="anchored" data-anchor-id="minimal-groups-study-psa-008">Minimal Groups Study (PSA-008)</h3>
+<p>The revision of the Stage 1 Registered Report is under review at Nature Human Behaviour.</p>
+</section>
+</section>
+<section id="covid-studies-psa-cr" class="level2">
+<h2 class="anchored" data-anchor-id="covid-studies-psa-cr">COVID Studies (PSA-CR)</h2>
+<p>The PSA-CR data paper proofs have been received and were sent out to all collaborators.</p>
+</section>
+<section id="reminder-special-call-for-studies-on-john-templeton-foundation-strategic-priorities" class="level2">
+<h2 class="anchored" data-anchor-id="reminder-special-call-for-studies-on-john-templeton-foundation-strategic-priorities">Reminder: Special call for studies on John Templeton Foundation strategic priorities</h2>
 <p>The PSA, supported by the John Templeton Foundation (JTF), welcomes study proposals to test the generalizability of phenomena related to JTF strategic priorities with large, global samples. Optional initial proposals are due by February 15 and required full proposals are due by May 15.</p>
-<p>Please see the official call announcement for details about proposal requirements, grant support, and the project selection process and timeline. big team science The benefits, barriers, and risk of big team science. Perspective on Psychological Science</p>
+<p>Please see the official call announcement for details about proposal requirements, grant support, and the project selection process and timeline.</p>
+</section>
+<section id="big-team-science" class="level2">
+<h2 class="anchored" data-anchor-id="big-team-science">big team science</h2>
+<p>The benefits, barriers, and risk of big team science. Perspective on Psychological Science</p>
 <p>Build up team science. Nature</p>
 <p>The Psychological Science Accelerator: Advancing psychology through a distributed collaborative network. AMPPS</p>
 <p>Psychological Science Accelerator: A promising resource for clinical psychological science. Avoiding Questionable Research Practices in Applied Psychology</p>
-<p>completed studies To which world regions does the valence–dominance model of social perception apply? Nature Human Behaviour</p>
+</section>
+<section id="completed-studies" class="level2">
+<h2 class="anchored" data-anchor-id="completed-studies">completed studies</h2>
+<p>To which world regions does the valence–dominance model of social perception apply? Nature Human Behaviour</p>
 <p>Situational factors shape moral judgements in the trolley dilemma in Eastern, Southern and Western countries in a culturally diverse sample. Nature Human Behaviour</p>
 <p>A multi-country test of brief reappraisal interventions on emotions during the COVID-19 pandemic. Nature Human Behaviour</p>
 <p>A global experiment on motivating social distancing during the COVID-19 pandemic. PNAS</p>
 <p>In COVID-19 health messaging, loss framing increases anxiety with little-to-no concomitant benefits: Experimental evidence from 84 countries. Affective Science</p>
 
 
+</section>
 
 </main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
