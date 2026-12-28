@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.9.37">
+<meta name="generator" content="quarto-1.10.19">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -14,10 +14,13 @@
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
 */
-code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: min(4vw, 1.5em);}
-div.column{flex: auto; overflow-x: auto;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -42,14 +45,14 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-7f8f88aac4f3542376d5c11b86a4c14d.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-d0ae9245876894da5ac7e18953ecc5cc.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-7f8f88aac4f3542376d5c11b86a4c14d.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-b626d73c4c936ccc3cb08be7d45d1df6.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-0d78c18d2b0283c889940723cd1570df.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-f5f386cda2c2c86e4f14ab36e662a0f0.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-0d78c18d2b0283c889940723cd1570df.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-3a3972a4d0f2da95b1eddbf7cd9742eb.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-4e1acf42bbaa21ce6b9467348d4ed5bd.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-3a3972a4d0f2da95b1eddbf7cd9742eb.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <link href="../site_libs/quarto-contrib/academicons-1.9.2/all.css" rel="stylesheet">
 <link href="../site_libs/quarto-contrib/academicons-1.9.2/size.css" rel="stylesheet">
 <script id="quarto-search-options" type="application/json">{
@@ -84,7 +87,7 @@ ul.task-list li input[type="checkbox"] {
 
 </head>
 
-<body class="nav-fixed fullcontent quarto-light"><script id="quarto-html-before-body" type="application/javascript">
+<body class="nav-fixed quarto-light"><script id="quarto-html-before-body" type="application/javascript">
     const toggleBodyColorMode = (bsSheetEl) => {
       const mode = bsSheetEl.getAttribute("data-mode");
       const bodyEl = window.document.querySelector("body");
@@ -431,7 +434,19 @@ ul.task-list li input[type="checkbox"] {
 <div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
 <!-- sidebar -->
 <!-- margin-sidebar -->
-    
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#quick-read" id="toc-quick-read" class="nav-link active" data-scroll-target="#quick-read"><strong>Quick read:</strong></a></li>
+  <li><a href="#study-updates" id="toc-study-updates" class="nav-link" data-scroll-target="#study-updates"><strong>Study updates:</strong></a></li>
+  <li><a href="#canvas" id="toc-canvas" class="nav-link" data-scroll-target="#canvas"><strong>Canvas</strong></a></li>
+  <li><a href="#psa-virtual-conference-psacon" id="toc-psa-virtual-conference-psacon" class="nav-link" data-scroll-target="#psa-virtual-conference-psacon"><strong>PSA Virtual Conference (PSACON)</strong></a></li>
+  <li><a href="#open-science-sea" id="toc-open-science-sea" class="nav-link" data-scroll-target="#open-science-sea"><strong>Open Science SEA</strong></a></li>
+  </ul>
+</nav>
+    </div>
 <!-- main -->
 <main class="content" id="quarto-document-content">
 
@@ -440,7 +455,18 @@ ul.task-list li input[type="checkbox"] {
 <div class="quarto-title">
 <h1 class="title">News from the Accelerator- August 2021</h1>
   <div class="quarto-categories">
-    <div class="quarto-category">monthly update</div>
+    <div class="quarto-category">Newsletter</div>
+    <div class="quarto-category">COVID-19</div>
+    <div class="quarto-category">CREP</div>
+    <div class="quarto-category">PSA002 Object Orientation</div>
+    <div class="quarto-category">PSA003 Gendered Prejudice</div>
+    <div class="quarto-category">PSA004 True Belief</div>
+    <div class="quarto-category">PSA005 Stereotype Threat</div>
+    <div class="quarto-category">PSA006 Trolley Problem</div>
+    <div class="quarto-category">PSA007 SPAM-L</div>
+    <div class="quarto-category">PSA-CR 001 Loss Gain</div>
+    <div class="quarto-category">PSA-CR 002 Cognitive Reappraisal</div>
+    <div class="quarto-category">PSA-CR 003 Self Determination</div>
   </div>
   </div>
 
@@ -471,7 +497,7 @@ ul.task-list li input[type="checkbox"] {
 
 
 <section id="quick-read" class="level3 has-text-align-left">
-<h3 class="has-text-align-left anchored" data-anchor-id="quick-read"><strong>Quick read:&nbsp;</strong></h3>
+<h3 class="has-text-align-left anchored" data-anchor-id="quick-read"><strong>Quick read:</strong></h3>
 <ul>
 <li>The PSACR-002 Cognitive Reappraisal project is now <a href="https://www.nature.com/articles/s41562-021-01173-x"><strong>published</strong></a> in <em>Nature Human Behaviour</em>.&nbsp;</li>
 <li>The <a href="https://psysciacc.org/psacon2021/"><strong>PSA virtual</strong></a> conference is still accepting presentation submissions and registration is still open!&nbsp;</li>
@@ -484,13 +510,13 @@ ul.task-list li input[type="checkbox"] {
 <li><a href="https://psysciacc.org/002-object-orientation/"><strong>PSA-002 (Object Orientation)</strong></a><strong>:</strong> PSA-002 got a lot of great feedback on the Stage 2 manuscript from collaborators. The lead team is working through the feedback and plans to send collaborators an updated manuscript for additional feedback very soon.</li>
 <li><a href="https://psysciacc.org/003-gendered-prejudice/"><strong>PSA-003 (Gendered Prejudice)</strong></a><strong>:</strong> The lead team is currently in the process of translating the open-ended participant responses. Several languages have completed the translation process, and the lead team is soliciting volunteers for the remaining languages (Portuguese, Polish and Chinese).</li>
 <li><a href="https://psysciacc.org/004-true-belief/"><strong>PSA-004 (Accelerated CREP)</strong></a><strong>:</strong> The lead team is currently working on data processing, data analysis, and authorship credit tracking.</li>
-<li><a href="https://psysciacc.org/005-stereotype-threat/"><strong>PSA-005 (Stereotype Threat)</strong></a><strong>:</strong> The lead team anticipates starting in-person data collection on Monday, October 11, 2021. The team will also be recruiting new collaborators until Friday, September 3, 2021. If you are interested in becoming a collaborator or want to learn more about 005 please email <strong><a href="mailto:psa005stero@gmail.com" class="email">psa005stero@gmail.com</a>.</strong></li>
+<li><a href="https://psysciacc.org/005-stereotype-threat/"><strong>PSA-005 (Stereotype Threat)</strong></a><strong>:</strong> The lead team anticipates starting in-person data collection on Monday, October 11, 2021. The team will also be recruiting new collaborators until Friday, September 3, 2021. If you are interested in becoming a collaborator or want to learn more about 005 please email <a href="mailto:psa005stero@gmail.com" class="email"><strong>psa005stero@gmail.com</strong></a><strong>.</strong></li>
 <li><a href="https://psysciacc.org/006-trolley-problem/"><strong>PSA-006 (Trolley Problem)</strong></a><strong>:</strong> The lead team has submitted the Stage II submission to <em>Nature Human Behaviour</em> and is waiting for feedback.</li>
 <li><a href="https://psysciacc.org/psa-007-spam-l/"><strong>PSA-007 (SPAM-L)</strong></a><strong>:</strong> SPAM-L is still recruiting collaborators for the <a href="https://docs.google.com/document/d/1VKR-7csBlL-lGOTbRTnlmaYkqi8bj2FhYtvbzEN25Wk/edit?usp=sharing"><strong>Words2Many</strong></a> and <a href="https://docs.google.com/document/d/1xslViVFZrapUG75mwsF2eijFoQqm5GABoOf9ekIweH4/edit?usp=sharing"><strong>Subs2Strude</strong>l</a> pre-projects. SPAM-L admin team is also working on putting together IRB documents (if necessary), and the lead team is working on drafting a Registered Report. If you are interested in becoming a collaborator or want to learn more about PSA-007, please email <a href="mailto:007spaml@gmail.com" class="email">007spaml@gmail.com</a></li>
 <li><a href="https://psysciacc.org/studies/psacr-1-2-3/"><strong>PSA-COVID Rapid Bundle-</strong></a>
 <ul>
 <li>PSACR-001 (Loss Gain) has been submitted to Affective Science.</li>
-<li>PSACR-002 (Cognitive Reappraisal) is <strong><a href="https://doi.org/10.1038/s41562-021-01173-x">published in Nature Human Behavior</a></strong>.</li>
+<li>PSACR-002 (Cognitive Reappraisal) is <a href="https://doi.org/10.1038/s41562-021-01173-x"><strong>published in Nature Human Behavior</strong></a>.</li>
 <li>PSACR-003 (Self-Determination) is incorporating coauthor feedback in preparation for a resubmission to PNAS.</li>
 </ul></li>
 </ul>
@@ -507,7 +533,7 @@ ul.task-list li input[type="checkbox"] {
 <div class="wp-block-image">
 <p><img src="images/opt3-150x150.png?crop=1" class="wp-image-2583 img-fluid"></p>
 </div>
-<p>This year’s conference will take place on Oct 28th, 29th and 30th from 7:00 to 19:00 UTC. You can now see our drafted <strong><a href="https://docs.google.com/spreadsheets/d/1keUaa8u4cpTuYi9ue7BmndgzC0CFWOxIXGTFSLhjV0c/edit?usp=sharing">schedule</a></strong> and <a href="https://docs.google.com/document/d/1_xpV3uwqSP5zf3HMI_rowJ0V5TXeuWBmGMz9DBgIXMc/edit?usp=sharing"><strong>booklet</strong></a> to see some of our exciting presentations. If you have not already, you can <strong><a href="https://psysciacc.org/the-2021-meeting-of-the-psychological-science-accelerator/">register</a></strong> and submit&nbsp;a <strong><a href="https://psysciacc.org/psa-conference-2021-call-for-presenters/">presentation</a></strong> for the second annual virtual <strong><a href="https://psysciacc.org/psacon2021/">PSA CON</a>!</strong> This year's conference looks like it will be very exciting, and we have thus far been able to accommodate all members who have requested free access to the conference. We look forward to seeing you there!&nbsp;</p>
+<p>This year’s conference will take place on Oct 28th, 29th and 30th from 7:00 to 19:00 UTC. You can now see our drafted <a href="https://docs.google.com/spreadsheets/d/1keUaa8u4cpTuYi9ue7BmndgzC0CFWOxIXGTFSLhjV0c/edit?usp=sharing"><strong>schedule</strong></a> and <a href="https://docs.google.com/document/d/1_xpV3uwqSP5zf3HMI_rowJ0V5TXeuWBmGMz9DBgIXMc/edit?usp=sharing"><strong>booklet</strong></a> to see some of our exciting presentations. If you have not already, you can <a href="https://psysciacc.org/the-2021-meeting-of-the-psychological-science-accelerator/"><strong>register</strong></a> and submit&nbsp;a <a href="https://psysciacc.org/psa-conference-2021-call-for-presenters/"><strong>presentation</strong></a> for the second annual virtual <a href="https://psysciacc.org/psacon2021/"><strong>PSA CON</strong></a><strong>!</strong> This year’s conference looks like it will be very exciting, and we have thus far been able to accommodate all members who have requested free access to the conference. We look forward to seeing you there!&nbsp;</p>
 </section>
 <section id="open-science-sea" class="level3">
 <h3 class="anchored" data-anchor-id="open-science-sea"><strong>Open Science SEA</strong></h3>

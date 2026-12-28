@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.9.37">
+<meta name="generator" content="quarto-1.10.19">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -14,10 +14,13 @@
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
 */
-code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: min(4vw, 1.5em);}
-div.column{flex: auto; overflow-x: auto;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -42,14 +45,14 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-7f8f88aac4f3542376d5c11b86a4c14d.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-d0ae9245876894da5ac7e18953ecc5cc.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-7f8f88aac4f3542376d5c11b86a4c14d.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-b626d73c4c936ccc3cb08be7d45d1df6.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-0d78c18d2b0283c889940723cd1570df.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-f5f386cda2c2c86e4f14ab36e662a0f0.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-0d78c18d2b0283c889940723cd1570df.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-3a3972a4d0f2da95b1eddbf7cd9742eb.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-4e1acf42bbaa21ce6b9467348d4ed5bd.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-3a3972a4d0f2da95b1eddbf7cd9742eb.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <link href="../site_libs/quarto-contrib/academicons-1.9.2/all.css" rel="stylesheet">
 <link href="../site_libs/quarto-contrib/academicons-1.9.2/size.css" rel="stylesheet">
 <script id="quarto-search-options" type="application/json">{
@@ -84,7 +87,7 @@ ul.task-list li input[type="checkbox"] {
 
 </head>
 
-<body class="nav-fixed fullcontent quarto-light"><script id="quarto-html-before-body" type="application/javascript">
+<body class="nav-fixed quarto-light"><script id="quarto-html-before-body" type="application/javascript">
     const toggleBodyColorMode = (bsSheetEl) => {
       const mode = bsSheetEl.getAttribute("data-mode");
       const bodyEl = window.document.querySelector("body");
@@ -431,7 +434,18 @@ ul.task-list li input[type="checkbox"] {
 <div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
 <!-- sidebar -->
 <!-- margin-sidebar -->
-    
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#quick-read" id="toc-quick-read" class="nav-link active" data-scroll-target="#quick-read"><strong>Quick Read</strong></a></li>
+  <li><a href="#study-updates" id="toc-study-updates" class="nav-link" data-scroll-target="#study-updates"><strong>Study updates</strong></a></li>
+  <li><a href="#upcoming-big-team-science-panel" id="toc-upcoming-big-team-science-panel" class="nav-link" data-scroll-target="#upcoming-big-team-science-panel"><strong>Upcoming Big Team Science Panel</strong></a></li>
+  <li><a href="#psa-ethics-committee-launches-a-call-for-new-members" id="toc-psa-ethics-committee-launches-a-call-for-new-members" class="nav-link" data-scroll-target="#psa-ethics-committee-launches-a-call-for-new-members"><strong>PSA Ethics Committee launches a call for new members!</strong></a></li>
+  </ul>
+</nav>
+    </div>
 <!-- main -->
 <main class="content" id="quarto-document-content">
 
@@ -440,7 +454,18 @@ ul.task-list li input[type="checkbox"] {
 <div class="quarto-title">
 <h1 class="title">News from the Accelerator- March 2022</h1>
   <div class="quarto-categories">
-    <div class="quarto-category">monthly update</div>
+    <div class="quarto-category">Newsletter</div>
+    <div class="quarto-category">COVID-19</div>
+    <div class="quarto-category">CREP</div>
+    <div class="quarto-category">PSA002 Object Orientation</div>
+    <div class="quarto-category">PSA003 Gendered Prejudice</div>
+    <div class="quarto-category">PSA004 True Belief</div>
+    <div class="quarto-category">PSA005 Stereotype Threat</div>
+    <div class="quarto-category">PSA006 Trolley Problem</div>
+    <div class="quarto-category">PSA007 SPAM-L</div>
+    <div class="quarto-category">PSA008 Minimal Groups</div>
+    <div class="quarto-category">PSA-CR 001 Loss Gain</div>
+    <div class="quarto-category">PSA-CR 003 Self Determination</div>
   </div>
   </div>
 
@@ -473,7 +498,7 @@ ul.task-list li input[type="checkbox"] {
 <section id="quick-read" class="level4">
 <h4 class="anchored" data-anchor-id="quick-read"><strong>Quick Read</strong></h4>
 <ul>
-<li>On April 29th, Nicholas Coles and Heidi Baumgartner (from ManyBabies) will be hosting a free online panel on <strong><a href="https://bigteamsciencelab.github.io/events/">authorship challenges in big team science</a>.</strong></li>
+<li>On April 29th, Nicholas Coles and Heidi Baumgartner (from ManyBabies) will be hosting a free online panel on <a href="https://bigteamsciencelab.github.io/events/"><strong>authorship challenges in big team science</strong></a><strong>.</strong></li>
 <li>PSA-005 has officially collected more participants than any other study focused on stereotype threat with African American students.</li>
 </ul>
 </section>
@@ -482,11 +507,11 @@ ul.task-list li input[type="checkbox"] {
 <ul>
 <li><strong>PSA-002 (Object Orientation):</strong> The lead team is working on implementing the extensive feedback from Psychonomic Bulletin and Review into the Stage 2 Registered Report.</li>
 <li><strong>PSA-003 (Gendered Prejudice):</strong> The lead team has written a response letter to the PBR feedback and is in the process of finalizing a new draft of the manuscript.</li>
-<li><strong>PSA-004 (Accelerated CREP):</strong> The lead team is working on data processing, data analysis, and authorship credit tracking. Collaborators were added to canvas to fill out the authorship form. If you have not received this invitation, please <strong><a href="mailto:slewis16@ashland.edu">email Savannah Lewis</a>.</strong></li>
+<li><strong>PSA-004 (Accelerated CREP):</strong> The lead team is working on data processing, data analysis, and authorship credit tracking. Collaborators were added to canvas to fill out the authorship form. If you have not received this invitation, please <a href="mailto:slewis16@ashland.edu"><strong>email Savannah Lewis</strong></a><strong>.</strong></li>
 <li><strong>PSA-005 (Stereotype Threat):</strong> PSA-005 has collected more participants than any other study focused on stereotype threat with African American students, with a total of 681 participants! Congrats to all collaborators on this huge success. Data collection will continue into (Northern Hemisphere) Fall of 2022.</li>
 <li><strong>PSA-006 (Trolley Problem):</strong> The manuscript has final acceptance at Nature Human Behaviour. The lead team is waiting to receive the final paper proofs.</li>
 <li><strong>PSA-007 (SPAM-L):</strong> The team is working on revise-and-resubmit from Nature Human Behavior. The admin team is additionally working on coding the experiment in lab.js, piloting the experiment, and setting up the system for material translations. The project team will be sending out updates in the near future regarding ways to contribute to the current project. If you are interested in becoming a collaborator, or want to learn more about 007 please <a href="mailto:007spaml@gmail.com"><strong>e-mail the lead team.</strong></a></li>
-<li><strong>PSA- 008 (Minimal Groups):</strong> The lead team is finalizing their registered report manuscript for submission to Nature Human Behaviour. They have reopened the <strong><a href="https://forms.gle/AwaCTwSvRcqY1ecf9">interest survey</a></strong> to more effectively collect information about potential collaborators and will send out onboarding instructions in the next couple of weeks.</li>
+<li><strong>PSA- 008 (Minimal Groups):</strong> The lead team is finalizing their registered report manuscript for submission to Nature Human Behaviour. They have reopened the <a href="https://forms.gle/AwaCTwSvRcqY1ecf9"><strong>interest survey</strong></a> to more effectively collect information about potential collaborators and will send out onboarding instructions in the next couple of weeks.</li>
 <li><strong>PSA-COVID Rapid Bundle (001/003)-</strong>
 <ul>
 <li>The PSACR-001 lead team is working on revising the manuscript at Affective Science.</li>
@@ -495,8 +520,8 @@ ul.task-list li input[type="checkbox"] {
 </ul>
 </section>
 <section id="upcoming-big-team-science-panel" class="level4">
-<h4 class="anchored" data-anchor-id="upcoming-big-team-science-panel"><strong>Upcoming Big Team Science Panel&nbsp;</strong></h4>
-<p>On April 29th, the director of ManyBabies and the Director of the PSA will be hosting a panel on authorship challenges in big team science. Panelists will include the co-developer of the <a href="https://casrai.org/credit/"><strong>CRediT taxonomy</strong></a> (Liz Allen), co-developer of the <strong><a href="https://forrt.org/publications/">Framework for Open and Reproducible Research Training</a> (</strong>Flavio Azevedo), former chair of <strong><a href="https://casrai.org/about/">CASRAI</a></strong> (Simon Kerridge), and metascience researcher at the <strong><a href="https://metrics.stanford.edu/">Meta-Research Innovation Center at Stanford (METRICS)</a></strong> (Robert Thibault). All attendees are welcome and encouraged to bring their own questions and contribute to the conversation.</p>
+<h4 class="anchored" data-anchor-id="upcoming-big-team-science-panel"><strong>Upcoming Big Team Science Panel</strong></h4>
+<p>On April 29th, the director of ManyBabies and the Director of the PSA will be hosting a panel on authorship challenges in big team science. Panelists will include the co-developer of the <a href="https://casrai.org/credit/"><strong>CRediT taxonomy</strong></a> (Liz Allen), co-developer of the <a href="https://forrt.org/publications/"><strong>Framework for Open and Reproducible Research Training</strong></a> <strong>(</strong>Flavio Azevedo), former chair of <a href="https://casrai.org/about/"><strong>CASRAI</strong></a> (Simon Kerridge), and metascience researcher at the <a href="https://metrics.stanford.edu/"><strong>Meta-Research Innovation Center at Stanford (METRICS)</strong></a> (Robert Thibault). All attendees are welcome and encouraged to bring their own questions and contribute to the conversation.</p>
 <p>To register for this (FREE) event, check out his link:<br>
 <a href="https://bigteamsciencelab.github.io/events/"><strong>https://bigteamsciencelab.github.io/events/</strong></a></p>
 </section>

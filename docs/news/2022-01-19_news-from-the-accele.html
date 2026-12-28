@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.9.37">
+<meta name="generator" content="quarto-1.10.19">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -14,10 +14,13 @@
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
 */
-code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: min(4vw, 1.5em);}
-div.column{flex: auto; overflow-x: auto;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -42,14 +45,14 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-7f8f88aac4f3542376d5c11b86a4c14d.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-d0ae9245876894da5ac7e18953ecc5cc.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-7f8f88aac4f3542376d5c11b86a4c14d.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-b626d73c4c936ccc3cb08be7d45d1df6.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-0d78c18d2b0283c889940723cd1570df.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-f5f386cda2c2c86e4f14ab36e662a0f0.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-0d78c18d2b0283c889940723cd1570df.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-3a3972a4d0f2da95b1eddbf7cd9742eb.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-4e1acf42bbaa21ce6b9467348d4ed5bd.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-3a3972a4d0f2da95b1eddbf7cd9742eb.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <link href="../site_libs/quarto-contrib/academicons-1.9.2/all.css" rel="stylesheet">
 <link href="../site_libs/quarto-contrib/academicons-1.9.2/size.css" rel="stylesheet">
 <script id="quarto-search-options" type="application/json">{
@@ -84,7 +87,7 @@ ul.task-list li input[type="checkbox"] {
 
 </head>
 
-<body class="nav-fixed fullcontent quarto-light"><script id="quarto-html-before-body" type="application/javascript">
+<body class="nav-fixed quarto-light"><script id="quarto-html-before-body" type="application/javascript">
     const toggleBodyColorMode = (bsSheetEl) => {
       const mode = bsSheetEl.getAttribute("data-mode");
       const bodyEl = window.document.querySelector("body");
@@ -431,7 +434,31 @@ ul.task-list li input[type="checkbox"] {
 <div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
 <!-- sidebar -->
 <!-- margin-sidebar -->
-    
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#accelerators" id="toc-accelerators" class="nav-link active" data-scroll-target="#accelerators">Accelerators,</a>
+  <ul>
+  <li><a href="#quick-read" id="toc-quick-read" class="nav-link" data-scroll-target="#quick-read">QUICK READ:</a>
+  <ul class="collapse">
+  <li><a href="#study-updates" id="toc-study-updates" class="nav-link" data-scroll-target="#study-updates">Study updates:</a></li>
+  <li><a href="#officially-announcing-psa-008-minimal-and-real-group-biases" id="toc-officially-announcing-psa-008-minimal-and-real-group-biases" class="nav-link" data-scroll-target="#officially-announcing-psa-008-minimal-and-real-group-biases">(Officially) Announcing PSA 008: Minimal and Real Group Biases!</a>
+  <ul class="collapse">
+  <li><a href="#project-overview" id="toc-project-overview" class="nav-link" data-scroll-target="#project-overview">Project Overview</a></li>
+  </ul></li>
+  <li><a href="#john-templeton-foundation-hiring-update" id="toc-john-templeton-foundation-hiring-update" class="nav-link" data-scroll-target="#john-templeton-foundation-hiring-update">John Templeton Foundation Hiring Update</a>
+  <ul class="collapse">
+  <li><a href="#research-scientist" id="toc-research-scientist" class="nav-link" data-scroll-target="#research-scientist">Research Scientist</a></li>
+  <li><a href="#post-doctoral-researcher" id="toc-post-doctoral-researcher" class="nav-link" data-scroll-target="#post-doctoral-researcher">Post-doctoral Researcher</a></li>
+  <li><a href="#research-coordinator" id="toc-research-coordinator" class="nav-link" data-scroll-target="#research-coordinator">Research Coordinator</a></li>
+  </ul></li>
+  </ul></li>
+  </ul></li>
+  </ul>
+</nav>
+    </div>
 <!-- main -->
 <main class="content" id="quarto-document-content">
 
@@ -440,7 +467,19 @@ ul.task-list li input[type="checkbox"] {
 <div class="quarto-title">
 <h1 class="title">News from the Accelerator- January 2022</h1>
   <div class="quarto-categories">
-    <div class="quarto-category">mailchimp backup</div>
+    <div class="quarto-category">Newsletter</div>
+    <div class="quarto-category">Mailchimp Backup</div>
+    <div class="quarto-category">COVID-19</div>
+    <div class="quarto-category">CREP</div>
+    <div class="quarto-category">PSA002 Object Orientation</div>
+    <div class="quarto-category">PSA003 Gendered Prejudice</div>
+    <div class="quarto-category">PSA004 True Belief</div>
+    <div class="quarto-category">PSA005 Stereotype Threat</div>
+    <div class="quarto-category">PSA006 Trolley Problem</div>
+    <div class="quarto-category">PSA007 SPAM-L</div>
+    <div class="quarto-category">PSA008 Minimal Groups</div>
+    <div class="quarto-category">PSA-CR 001 Loss Gain</div>
+    <div class="quarto-category">PSA-CR 003 Self Determination</div>
   </div>
   </div>
 
@@ -470,29 +509,64 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<p>Accelerators,</p>
-<p>QUICK READ: * Job recruitment has begun for three positions! (Research Scientist, a Post-doctoral Researcher, and a Research Coordinator) * PSA-008 Minimal and Real Group Biases are now official! For those interested in learning more or joining the project, please fill out this survey (https://forms.gle/SrZ2Aor2aHnpUZ7h8) before February 15th!</p>
-<p>Study updates: * PSA-002 (Object Orientation): The lead team has received extensive feedback on our Stage 2 Registered Report submission from Psychonomic Bulletin and Review. The lead team is currently working on a strategy to address this feedback. * PSA-003 (Gendered Prejudice): The lead team has completed initial data analyses and is working on drafting a manuscript describing the results. * PSA-004 (Accelerated CREP): The lead team is currently working on data processing, data analysis, and authorship credit tracking. Collaborators can expect the authorship survey in their inbox soon. * PSA-005 (Stereotype Threat): PSA-005 data collection will continue to collect data as we enter into another academic semester. * PSA-006 (Trolley Problem): The manuscript has received an acceptance with minor revisions from Nature Human Behavior. * PSA-007 (SPAM-L): The team recently submitted the registered report to Nature Human Behavior, and is waiting to hear back about the manuscript’s status. The admin team is additionally working on getting the experiment finalized in lab.js while awaiting updates on the registered report submission. The project team will be sending out updates in the near future regarding ways to contribute to the current project. If you are interested in becoming a collaborator, or want to learn more about 007 please e-mail 007spaml@gmail.com. * PSA-COVID Rapid Bundle (001/003)- + PSACR-001 is working on revising the manuscript at Affective Science. + PSACR-003- The lead author team is working on resolving a difficult conflict between PSA policy and PNAS policy regarding authorship. Authors of this paper were asked about their preference between a few options, and the lead author team is working to find a consensus decision or other way forward.</p>
-<p>(Officially) Announcing PSA 008: Minimal and Real Group Biases!</p>
-<p>Project Overview</p>
-<p>The minimal group effect occurs when random assignment to experimentally created and otherwise meaningless social groups are sufficient to create ingroup preference. PSA 008 will examine the cultural prevalence of the minimal group effect and compare bias in favor of minimal group members to ingroup biases based on real groups (i.e., those favoring family and national group members).</p>
-<p>Interested in learning more and (maybe) joining the project? Fill out this survey (https://forms.gle/SrZ2Aor2aHnpUZ7h8) !</p>
+<section id="accelerators" class="level1">
+<h1>Accelerators,</h1>
+<section id="quick-read" class="level2">
+<h2 class="anchored" data-anchor-id="quick-read">QUICK READ:</h2>
+<ul>
+<li>Job recruitment has begun for three positions!(Research Scientist, a Post-doctoral Researcher, and a Research Coordinator)</li>
+<li>PSA-008 <em>Minimal and Real Group Biases</em> is now official! For those interested in learning more or joining the project, please fill out <a href="https://forms.gle/SrZ2Aor2aHnpUZ7h8">this survey</a> before February 15th!</li>
+</ul>
+<section id="study-updates" class="level3">
+<h3 class="anchored" data-anchor-id="study-updates">Study updates:</h3>
+<ul>
+<li><strong>PSA-002 (Object Orientation):</strong> The lead team has received extensive feedback on our Stage 2 Registered Report submission from Psychonomic Bulletin and Review. The lead team is currently working on a strategy to address this feedback.</li>
+<li><strong>PSA-003 (Gendered Prejudice):</strong> The lead team has completed initial data analyses and is working on drafting a manuscript describing the results.</li>
+<li><strong>PSA-004 (Accelerated CREP):</strong> The lead team is currently working on data processing, data analysis, and authorship credit tracking. Collaborators can expect the authorship survey in their inbox soon.</li>
+<li><strong>PSA-005 (Stereotype Threat):</strong> PSA-005 data collection will continue to collect data as we enter into another academic semester.</li>
+<li><strong>PSA-006 (Trolley Problem):</strong> The manuscript has received an acceptance with minor revisions from Nature Human Behavior.</li>
+<li><strong>PSA-007 (SPAM-L):</strong> The team recently submitted the registered report to Nature Human Behavior, and is waiting to hear back about the manuscript’s status. The admin team is additionally working on getting the experiment finalized in lab.js while awaiting updates on the registered report submission. The project team will be sending out updates in the near future regarding ways to contribute to the current project. If you are interested in becoming a collaborator, or want to learn more about 007 please e-mail 007spaml@gmail.com.</li>
+<li><strong>PSA-COVID Rapid Bundle (001/003)-</strong>
+<ul>
+<li>PSACR-001 is working on revising the manuscript at Affective Science.</li>
+<li>PSACR-003- The lead author team is working on resolving a difficult conflict between PSA policy and PNAS policy regarding authorship. Authors of this paper were asked about their preference between a few options, and the lead author team is working to find a consensus decision or other way forward.</li>
+</ul></li>
+</ul>
+</section>
+<section id="officially-announcing-psa-008-minimal-and-real-group-biases" class="level3 has-text-align-center">
+<h3 class="has-text-align-center anchored" data-anchor-id="officially-announcing-psa-008-minimal-and-real-group-biases">(Officially) Announcing PSA 008: Minimal and Real Group Biases!</h3>
+<section id="project-overview" class="level4">
+<h4 class="anchored" data-anchor-id="project-overview">Project Overview</h4>
+<p>The minimal group effect occurs when random assignment to experimentally created and otherwise meaningless social groups is sufficient to create ingroup preference. PSA 008 will examine the cultural prevalence of the minimal group effect and compare bias in favor of minimal group members to ingroup biases based on real groups (i.e., those favoring family and national group members).</p>
+<p>Interested in learning more and (maybe) joining the project? Fill out <a href="https://forms.gle/SrZ2Aor2aHnpUZ7h8">this survey</a>!</p>
 <p>The lead team has created an interest survey to gather information about potential data collection sites and create a contact email list. Please complete the survey by February 15 so we can include an estimated number of sites by location in our Stage 1 Registered Report (to be submitted in March).</p>
-<p>John Templeton Foundation Hiring Update</p>
-<p>Christopher Chartier has begun the search to hire three full-time positions funded by the John Templeton Foundation. The three positions include a Research Scientist, a Post-doctoral Researcher, and a Research Coordinator that will work with the PSA and Chris on a three-year project.</p>
-<p>All positions will begin on July 1, 2022, on a 1-year contract with the potential to renew for up to two additional years through the end of the project on June 30, 2025, and will report directly to me! You can read more about the project here (credit to <span class="citation" data-cites="CharlieEbersole">@CharlieEbersole</span> for leading the grant writing!): https://docs.google.com/document/d/1S2h0CuBlN9V9TFus3qfmRAwKXkiMoyAf/edit</p>
-<p>The job postings and descriptions can be found below for all those interested. If you have questions feel free to slack, dm or email Chris (cchartie@ashland.edu).</p>
-<p>Research Scientist</p>
+</section>
+</section>
+<section id="john-templeton-foundation-hiring-update" class="level3">
+<h3 class="anchored" data-anchor-id="john-templeton-foundation-hiring-update">John Templeton Foundation Hiring Update</h3>
+<p>Christopher Chartier has begun the search to hire three full time positions funded by the John Templeton Foundation. The three positions include a Research Scientist, a Post-doctoral Researcher, and a Research Coordinator that will work with the PSA and Chris on a three year project.</p>
+<p>All positions will begin on July 1, 2022 on a 1-year contract with the potential to renew for up to two additional years through the end of the project on June 30, 2025 and will report directly to me! You can read more about the project here (credit to @CharlieEbersole for leading the grant writing!): <a href="https://docs.google.com/document/d/1S2h0CuBlN9V9TFus3qfmRAwKXkiMoyAf/edit" class="uri">https://docs.google.com/document/d/1S2h0CuBlN9V9TFus3qfmRAwKXkiMoyAf/edit</a></p>
+<p>The job postings and description can be found below for all those interested. If you have questions feel free to slack, dm or email Chris (cchartie@ashland.edu).</p>
+<section id="research-scientist" class="level4">
+<h4 class="anchored" data-anchor-id="research-scientist">Research Scientist</h4>
 <p>The Research Scientist will work closely with Chris and PSA leadership to supervise the four studies and conduct meta-scientific investigations of effect-generalizability and contributor predictions. A PhD in Psychology or a related field is required. The ideal candidate will have extensive experience with large-scale multi-site collaborations.</p>
-<p>https://www.indeed.com/viewjob?cmp=Ashland-University—Ashland,-OH&amp;t=Research+Scientist&amp;jk=c143333997a2447b&amp;q=Ashland+University&amp;vjs=3 (https://www.indeed.com/viewjob?cmp=Ashland-University—Ashland%2C-OH&amp;t=Research%20Scientist&amp;jk=c143333997a2447b&amp;q=Ashland%20University&amp;vjs=3&amp;fbclid=IwAR0lCLNxQ5Ku2kYHO38ZF4x0T7Q6O2txoSpMUaCh2LpUx1nCvKeJqeZD_10) s=3 (https://www.indeed.com/viewjob?cmp=Ashland-University—Ashland%2C-OH&amp;t=Research%20Coordinator&amp;jk=2b8aa4a2d28de65e&amp;q=Ashland%20University&amp;vjs=3&amp;fbclid=IwAR0lCLNxQ5Ku2kYHO38ZF4x0T7Q6O2txoSpMUaCh2LpUx1nCvKeJqeZD_10)</p>
-<p>Post-doctoral Researcher</p>
+<p><a href="https://www.indeed.com/viewjob?cmp=Ashland-University---Ashland,-OH&amp;t=Research+Scientist&amp;jk=c143333997a2447b&amp;q=Ashland+University&amp;vjs=3s=3" class="uri">https://www.indeed.com/viewjob?cmp=Ashland-University---Ashland,-OH&amp;t=Research+Scientist&amp;jk=c143333997a2447b&amp;q=Ashland+University&amp;vjs=3s=3</a></p>
+</section>
+<section id="post-doctoral-researcher" class="level4">
+<h4 class="anchored" data-anchor-id="post-doctoral-researcher">Post-doctoral Researcher</h4>
 <p>The Post-doctoral Researcher will work closely with the Chris and PSA leadership as well as serve as a content expert in at least one of the areas of research represented in JTF’s strategic priorities. They will be responsible for working with and advising the lead researchers of the four selected projects on matters of study design and implementation. This position will give a junior researcher an excellent opportunity to refine their skills in areas of research related to JTF’s strategic priorities as well as the opportunity to take part in several high-profile research projects. A PhD in Psychology or a related field is required.</p>
-<p>https://www.indeed.com/viewjob?cmp=Ashland-University—Ashland,-OH&amp;t=Post+Doctoral+Researcher&amp;jk=5547b4ff5de1e201&amp;q=Ashland+University&amp;vjs=3 (https://www.indeed.com/viewjob?cmp=Ashland-University—Ashland%2C-OH&amp;t=Post%20Doctoral%20Researcher&amp;jk=5547b4ff5de1e201&amp;q=Ashland%20University&amp;vjs=3&amp;fbclid=IwAR3f9jxDlJ9XwkAaeEFsuhbhVmDn3ZN1reDbGxJKXva0D3ZS8Uwpv1vfA3M)</p>
-<p>Research Coordinator</p>
+<p><a href="https://www.indeed.com/viewjob?cmp=Ashland-University---Ashland,-OH&amp;t=Post+Doctoral+Researcher&amp;jk=5547b4ff5de1e201&amp;q=Ashland+University&amp;vjs=3" class="uri">https://www.indeed.com/viewjob?cmp=Ashland-University---Ashland,-OH&amp;t=Post+Doctoral+Researcher&amp;jk=5547b4ff5de1e201&amp;q=Ashland+University&amp;vjs=3</a></p>
+</section>
+<section id="research-coordinator" class="level4">
+<h4 class="anchored" data-anchor-id="research-coordinator">Research Coordinator</h4>
 <p>The Research Coordinator will work closely with Chris and PSA leadership to facilitate and monitor all aspects of the project, including communicating directly with all data collection laboratories, tracking and communicating progress on the 4 studies, and coordinating with all PSA committees to ensure efficient progress throughout the conduct and dissemination of the studies. This position is a Post-Bacc position. The ideal candidate will have excellent organizational, communication, and problem-solving skills to effectively work with a large, complicated, and diverse group of researchers.</p>
-<p>https://www.indeed.com/viewjob?cmp=Ashland-University—Ashland,-OH&amp;t=Research+Coordinator&amp;jk=2b8aa4a2d28de65e&amp;q=Ashland+University&amp;vj (https://www.indeed.com/viewjob?cmp=Ashland-University—Ashland%2C-OH&amp;t=Research%20Coordinator&amp;jk=2b8aa4a2d28de65e&amp;q=Ashland%20University&amp;vjs=3&amp;fbclid=IwAR0lCLNxQ5Ku2kYHO38ZF4x0T7Q6O2txoSpMUaCh2LpUx1nCvKeJqeZD_10)</p>
+<p><a href="https://www.indeed.com/viewjob?cmp=Ashland-University---Ashland,-OH&amp;t=Research+Coordinator&amp;jk=2b8aa4a2d28de65e&amp;q=Ashland+University&amp;vj" class="uri">https://www.indeed.com/viewjob?cmp=Ashland-University---Ashland,-OH&amp;t=Research+Coordinator&amp;jk=2b8aa4a2d28de65e&amp;q=Ashland+University&amp;vj</a></p>
 
 
+</section>
+</section>
+</section>
+</section>
 
 </main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">

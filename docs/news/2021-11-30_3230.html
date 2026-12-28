@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.9.37">
+<meta name="generator" content="quarto-1.10.19">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -14,10 +14,13 @@
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
 */
-code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: min(4vw, 1.5em);}
-div.column{flex: auto; overflow-x: auto;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -42,14 +45,14 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-7f8f88aac4f3542376d5c11b86a4c14d.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-d0ae9245876894da5ac7e18953ecc5cc.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-7f8f88aac4f3542376d5c11b86a4c14d.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-b626d73c4c936ccc3cb08be7d45d1df6.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-0d78c18d2b0283c889940723cd1570df.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-f5f386cda2c2c86e4f14ab36e662a0f0.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-0d78c18d2b0283c889940723cd1570df.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-3a3972a4d0f2da95b1eddbf7cd9742eb.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-4e1acf42bbaa21ce6b9467348d4ed5bd.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-3a3972a4d0f2da95b1eddbf7cd9742eb.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <link href="../site_libs/quarto-contrib/academicons-1.9.2/all.css" rel="stylesheet">
 <link href="../site_libs/quarto-contrib/academicons-1.9.2/size.css" rel="stylesheet">
 <script id="quarto-search-options" type="application/json">{
@@ -84,7 +87,7 @@ ul.task-list li input[type="checkbox"] {
 
 </head>
 
-<body class="nav-fixed fullcontent quarto-light"><script id="quarto-html-before-body" type="application/javascript">
+<body class="nav-fixed quarto-light"><script id="quarto-html-before-body" type="application/javascript">
     const toggleBodyColorMode = (bsSheetEl) => {
       const mode = bsSheetEl.getAttribute("data-mode");
       const bodyEl = window.document.querySelector("body");
@@ -431,7 +434,21 @@ ul.task-list li input[type="checkbox"] {
 <div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
 <!-- sidebar -->
 <!-- margin-sidebar -->
-    
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#quick-read" id="toc-quick-read" class="nav-link active" data-scroll-target="#quick-read">QUICK READ:</a>
+  <ul>
+  <li><a href="#elections" id="toc-elections" class="nav-link" data-scroll-target="#elections">Elections</a></li>
+  <li><a href="#study-updates" id="toc-study-updates" class="nav-link" data-scroll-target="#study-updates">Study updates:</a></li>
+  <li><a href="#psacon" id="toc-psacon" class="nav-link" data-scroll-target="#psacon">PSACON</a></li>
+  <li><a href="#canvas" id="toc-canvas" class="nav-link" data-scroll-target="#canvas">Canvas</a></li>
+  </ul></li>
+  </ul>
+</nav>
+    </div>
 <!-- main -->
 <main class="content" id="quarto-document-content">
 
@@ -440,7 +457,19 @@ ul.task-list li input[type="checkbox"] {
 <div class="quarto-title">
 <h1 class="title">News from the Accelerator- October/November 2021</h1>
   <div class="quarto-categories">
-    <div class="quarto-category">monthly update</div>
+    <div class="quarto-category">Newsletter</div>
+    <div class="quarto-category">Elections</div>
+    <div class="quarto-category">COVID-19</div>
+    <div class="quarto-category">CREP</div>
+    <div class="quarto-category">PSA002 Object Orientation</div>
+    <div class="quarto-category">PSA003 Gendered Prejudice</div>
+    <div class="quarto-category">PSA004 True Belief</div>
+    <div class="quarto-category">PSA005 Stereotype Threat</div>
+    <div class="quarto-category">PSA006 Trolley Problem</div>
+    <div class="quarto-category">PSA007 SPAM-L</div>
+    <div class="quarto-category">PSA-CR 001 Loss Gain</div>
+    <div class="quarto-category">PSA-CR 002 Cognitive Reappraisal</div>
+    <div class="quarto-category">PSA-CR 003 Self Determination</div>
   </div>
   </div>
 
@@ -473,7 +502,7 @@ ul.task-list li input[type="checkbox"] {
 <section id="quick-read" class="level2">
 <h2 class="anchored" data-anchor-id="quick-read">QUICK READ:</h2>
 <ul>
-<li>PSACON2021 Videos are now uploaded on our <strong><a href="https://youtube.com/playlist?list=PLnSnD80jG7I7dDe2fD0TvT36fQBX4hb5Q">YouTube page</a></strong> and will soon be on the website.</li>
+<li>PSACON2021 Videos are now uploaded on our <a href="https://youtube.com/playlist?list=PLnSnD80jG7I7dDe2fD0TvT36fQBX4hb5Q"><strong>YouTube page</strong></a> and will soon be on the website.</li>
 <li>PSA 006 (Trolley Problem) has been accepted with minor revisions!</li>
 </ul>
 <section id="elections" class="level3">
@@ -492,7 +521,7 @@ ul.task-list li input[type="checkbox"] {
 <li><strong>PSA-COVID Rapid Bundle (001/002/003)-</strong>
 <ul>
 <li>PSACR-001 received a R&amp;R at <em>Affective Science</em>. The lead team plans to solicit feedback from the full author group in the coming weeks.</li>
-<li>PSACR-002 is now <strong><a href="https://doi.org/10.1038/s41562-021-01173-x">published in <em>Nature Human Behaviour</em></a>.</strong></li>
+<li>PSACR-002 is now <a href="https://doi.org/10.1038/s41562-021-01173-x"><strong>published in <em>Nature Human Behaviour</em></strong></a><strong>.</strong></li>
 <li>PSACR-003 received another favorable R&amp;R from PNAS. The lead team is working on revisions and will soon update collaborators.</li>
 </ul></li>
 </ul>
@@ -502,14 +531,14 @@ ul.task-list li input[type="checkbox"] {
 <div class="wp-block-image">
 <p><img src="images/opt3-150x150.png?crop=1" class="wp-image-2583 img-fluid"></p>
 </div>
-<p>PSACON was a blast. We had 254 people register to attend from 50 different geographical regions. A big thank you to all who presented, moderated, organized, attended, and sponsored seats to make this year's conference a success. The PSACON videos have now been uploaded to our <a href="https://youtube.com/playlist?list=PLnSnD80jG7I7dDe2fD0TvT36fQBX4hb5Q"><strong>YouTube page</strong></a> and will be posted to the website soon. Please also make sure to fill out this <a href="https://forms.gle/v14iuA5RZ9WUmevZ9"><strong>feedback</strong></a> survey so we can make next year's conference even better.</p>
+<p>PSACON was a blast. We had 254 people register to attend from 50 different geographical regions. A big thank you to all who presented, moderated, organized, attended, and sponsored seats to make this year’s conference a success. The PSACON videos have now been uploaded to our <a href="https://youtube.com/playlist?list=PLnSnD80jG7I7dDe2fD0TvT36fQBX4hb5Q"><strong>YouTube page</strong></a> and will be posted to the website soon. Please also make sure to fill out this <a href="https://forms.gle/v14iuA5RZ9WUmevZ9"><strong>feedback</strong></a> survey so we can make next year’s conference even better.</p>
 </section>
 <section id="canvas" class="level3">
 <h3 class="anchored" data-anchor-id="canvas">Canvas</h3>
 <div class="wp-block-image">
 <p><img src="images/Camvas.png" class="wp-image-2581 img-fluid"></p>
 </div>
-<p>Everyone with a PSA account has now been added to the new membership site on <strong><a href="https://canvas.psysciacc.org/">Canvas</a></strong>. Make sure to log on to update your affiliations and to join projects.</p>
+<p>Everyone with a PSA account has now been added to the new membership site on <a href="https://canvas.psysciacc.org/"><strong>Canvas</strong></a>. Make sure to log on to update your affiliations and to join projects.</p>
 
 
 </section>
