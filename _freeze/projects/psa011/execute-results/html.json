@@ -1,0 +1,15 @@
+{
+  "hash": "95415e9ecc7cba5349d5b5a9738a8d8a",
+  "result": {
+    "engine": "knitr",
+    "markdown": "---\norder: 1011\ntitle: \"PSA011: Emotion Differentiation\"\nparams:\n  image: /images/logo.png\n  status: Not Accepting Collaborators Yet\nabstract: |\n  Emotion differentiation, the ability to identify and label distinct emotions, has been associated with emotion regulation and mental health. However, studies have largely focused on Western populations, overlooking how diverse languages, cultures, and beliefs across countries may shape these emotional processes. Here, we propose to recruit participants from over 20 countries through the Psychological Science Accelerator network. This study will examine associations between emotion differentiation and internalizing symptoms (depression and anxiety), and between emotion differentiation and emotion regulation. In particular, we will test whether such associations differ across countries. We plan to use a multimethod approach, including task-based and self-report measures of emotion differentiation and emotion regulation. Results will advance our understanding of links between emotion differentiation, emotion regulation, and mental health, and how they may vary across countries. These findings will offer insights for developing mental health interventions that are sensitive to regional differences.\npage-layout: full\ninclude-in-header:\n  - text: |\n      <style>\n      .quarto-title {\n        display: none;\n      }\n      .quarto-title-meta-contents {\n        display: none;\n      }\n      .quarto-title-meta-heading {\n        display: none;\n      }\n      .abstract {\n      display: none;\n      }\n      </style>\n---\n\n<h2> {{<meta title>}} <span class = \"status-chip\">{{<meta params.status>}}</span> </h2>\n\n\n::: {.cell}\n\n:::\n\n\n<div class=\"buttonrow proj-meta\"> </div>\n\n### Abstract\n\n{{<meta abstract>}}\n\n",
+    "supporting": [],
+    "filters": [
+      "rmarkdown/pagebreak.lua"
+    ],
+    "includes": {},
+    "engineDependencies": {},
+    "preserve": {},
+    "postProcess": true
+  }
+}

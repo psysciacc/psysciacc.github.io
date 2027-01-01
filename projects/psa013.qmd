@@ -1,0 +1,57 @@
+---
+order: 1013
+title: "PSA013: Global Crises"
+params:
+  status: Accepting Collaborators
+  image: /images/icons/013icon.png
+  resources: https://globalcrisesproject.net/
+abstract: |
+  This study aims to investigate how people perceive global crises, such as climate change, pandemics, wars, and violence (e.g., their severity, urgency, and importance), and examines their motivation to engage in behaviors aimed at mitigating these crises or their effects across cultural contexts. Using Motivational Readiness Theory, we explore the roles of perceived importance (Want) and efficacy beliefs (Expectancy) in fostering action. Data will be collected from over 60 countries, representing ten cultural clusters, with a targeted sample size of 30,000 participants. The study aims to (1) investigate perceptions and motivations across diverse contexts, (2) map perception-reality gaps by comparing subjective crisis perceptions to objective indicators, (3) analyze how cultural dimensions (e.g., individualism-collectivism, media environments) shape these gaps, and (4) test hypotheses about cross-cultural variations in the perception-Want/Expectancy-action relationship. Findings will guide culturally tailored policy strategies, offering open-access data and recommendations to enhance public engagement and address global crises effectively.
+page-layout: full
+include-in-header:
+  - text: |
+      <style>
+      .quarto-title {
+        display: none;
+      }
+      .quarto-title-meta-contents {
+        display: none;
+      }
+      .quarto-title-meta-heading {
+        display: none;
+      }
+      .abstract {
+      display: none;
+      }
+      </style>
+---
+
+<h2> {{<meta title>}} <span class = "status-chip">{{<meta params.status>}}</span> </h2>
+
+```{r echo = FALSE}
+output <- "<div class=\"buttonrow proj-meta\">"
+
+if (!is.null(params$prereg)){
+  output <- paste0(output, " ", "<a href=\"", params$prereg, "\">prereg</a>")
+}
+
+if (!is.null(params$resources)){
+  output <- paste0(output, " ", "<a href=\"", params$resources, "\">resources</a>")
+}
+
+if (!is.null(params$preprint)){
+  output <- paste0(output, " ", "<a href=\"", params$preprint, "\">preprint</a>")
+}
+
+if (!is.null(params$paper)){
+  output <- paste0(output, " ", "<a href=\"", params$paper, "\">paper</a>")
+}
+
+output <- paste0(output, " </div>")
+```
+
+`r output`
+
+### Abstract
+
+{{<meta abstract>}}

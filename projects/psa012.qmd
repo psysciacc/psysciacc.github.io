@@ -1,0 +1,56 @@
+---
+order: 1012
+title: "PSA012: Aesthetic Well-being Evaluation"
+params:
+  status: Not Accepting Collaborators Yet
+  image: /images/icons/012icon.png
+abstract: |
+  A song can turn an ordinary journey into a memorable experience; a film can stay with us long after its story ends. Yet the same song or film may leave someone else largely unmoved. Do people who are more responsive to aesthetic experiences also engage more frequently in artistic and aesthetic activities? Does this relationship vary across cultures? And how are these different aspects of aesthetic engagement associated with psychological well-being? AWE is a large-scale international project conducted through the Psychological Science Accelerator (PSA), aiming to recruit approximately 10,000 adults from at least 50 countries. We will examine aesthetic engagement in terms of what people do (participation in aesthetic activities, including in-person, digital, and creative experiences) and how people respond (their tendency to appreciate and be emotionally moved by aesthetic experiences). Our goal is to map these patterns across diverse countries and examine their associations with socioeconomic circumstances, flourishing, depressive symptoms, and psychological distress. Beyond these primary questions, we also plan additional cross-cultural analyses to explore similarities and differences across cultural contexts. The project’s primary research questions are being prepared as a Registered Report for submission to Psychological Science. We plan to announce the call for collaborators in December 2026. Together, we aim to build a global picture of how people engage with aesthetics in everyday life and how this engagement relates to psychological functioning.
+page-layout: full
+include-in-header:
+  - text: |
+      <style>
+      .quarto-title {
+        display: none;
+      }
+      .quarto-title-meta-contents {
+        display: none;
+      }
+      .quarto-title-meta-heading {
+        display: none;
+      }
+      .abstract {
+      display: none;
+      }
+      </style>
+---
+
+<h2> {{<meta title>}} <span class = "status-chip">{{<meta params.status>}}</span> </h2>
+
+```{r echo = FALSE}
+output <- "<div class=\"buttonrow proj-meta\">"
+
+if (!is.null(params$prereg)){
+  output <- paste0(output, " ", "<a href=\"", params$prereg, "\">prereg</a>")
+}
+
+if (!is.null(params$resources)){
+  output <- paste0(output, " ", "<a href=\"", params$resources, "\">resources</a>")
+}
+
+if (!is.null(params$preprint)){
+  output <- paste0(output, " ", "<a href=\"", params$preprint, "\">preprint</a>")
+}
+
+if (!is.null(params$paper)){
+  output <- paste0(output, " ", "<a href=\"", params$paper, "\">paper</a>")
+}
+
+output <- paste0(output, " </div>")
+```
+
+`r output`
+
+### Abstract
+
+{{<meta abstract>}}

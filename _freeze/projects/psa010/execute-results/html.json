@@ -1,0 +1,17 @@
+{
+  "hash": "15efde0a83fa7d2045558f8641abf776",
+  "result": {
+    "engine": "knitr",
+    "markdown": "---\norder: 1010\ntitle: \"PSA010: Social Evaluation\"\nparams:\n  status: Accepting Collaborators\n  image: /images/icons/010icon.png\n  resources: https://osf.io/8f5s4/overview\nabstract: |\n  A recent adversarial collaboration on social evaluation suggests two main dimensions: Warmth/Communion (the Horizontal dimension) and Competence/Agency (the Vertical dimension). Contrary to this, moral character research suggests that laypeople follow a tri-dimensional model, where morality is a third, equally important dimension of social evaluation, distinct from the Horizontal dimension. This pre-registered multi-site study aims to directly contrast these hypotheses across diverse social targets, including the self, another agent, an in-group, and an out-group target by fitting a number of theoretically determined CFA models to the data and evaluating which best fits the collected data across targets and countries.\npage-layout: full\ninclude-in-header:\n  - text: |\n      <style>\n      .quarto-title {\n        display: none;\n      }\n      .quarto-title-meta-contents {\n        display: none;\n      }\n      .quarto-title-meta-heading {\n        display: none;\n      }\n      .abstract {\n      display: none;\n      }\n      </style>\n---\n\n<h2> {{<meta title>}} <span class = \"status-chip\">{{<meta params.status>}}</span> </h2>\n\n\n::: {.cell}\n\n:::\n\n\n<div class=\"buttonrow proj-meta\"> <a href=\"https://osf.io/8f5s4/overview\">resources</a> </div>\n\n### Abstract\n\n{{<meta abstract>}}\n",
+    "supporting": [
+      "psa010_files"
+    ],
+    "filters": [
+      "rmarkdown/pagebreak.lua"
+    ],
+    "includes": {},
+    "engineDependencies": {},
+    "preserve": {},
+    "postProcess": true
+  }
+}

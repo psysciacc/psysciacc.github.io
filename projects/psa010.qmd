@@ -1,0 +1,57 @@
+---
+order: 1010
+title: "PSA010: Social Evaluation"
+params:
+  status: Accepting Collaborators
+  image: /images/icons/010icon.png
+  resources: https://osf.io/8f5s4/overview
+abstract: |
+  A recent adversarial collaboration on social evaluation suggests two main dimensions: Warmth/Communion (the Horizontal dimension) and Competence/Agency (the Vertical dimension). Contrary to this, moral character research suggests that laypeople follow a tri-dimensional model, where morality is a third, equally important dimension of social evaluation, distinct from the Horizontal dimension. This pre-registered multi-site study aims to directly contrast these hypotheses across diverse social targets, including the self, another agent, an in-group, and an out-group target by fitting a number of theoretically determined CFA models to the data and evaluating which best fits the collected data across targets and countries.
+page-layout: full
+include-in-header:
+  - text: |
+      <style>
+      .quarto-title {
+        display: none;
+      }
+      .quarto-title-meta-contents {
+        display: none;
+      }
+      .quarto-title-meta-heading {
+        display: none;
+      }
+      .abstract {
+      display: none;
+      }
+      </style>
+---
+
+<h2> {{<meta title>}} <span class = "status-chip">{{<meta params.status>}}</span> </h2>
+
+```{r echo = FALSE}
+output <- "<div class=\"buttonrow proj-meta\">"
+
+if (!is.null(params$prereg)){
+  output <- paste0(output, " ", "<a href=\"", params$prereg, "\">prereg</a>")
+}
+
+if (!is.null(params$resources)){
+  output <- paste0(output, " ", "<a href=\"", params$resources, "\">resources</a>")
+}
+
+if (!is.null(params$preprint)){
+  output <- paste0(output, " ", "<a href=\"", params$preprint, "\">preprint</a>")
+}
+
+if (!is.null(params$paper)){
+  output <- paste0(output, " ", "<a href=\"", params$paper, "\">paper</a>")
+}
+
+output <- paste0(output, " </div>")
+```
+
+`r output`
+
+### Abstract
+
+{{<meta abstract>}}

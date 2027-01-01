@@ -1,0 +1,57 @@
+---
+order: 1011
+title: "PSA011: Emotion Differentiation"
+params:
+  image: /images/logo.png
+  status: Not Accepting Collaborators Yet
+abstract: |
+  Emotion differentiation, the ability to identify and label distinct emotions, has been associated with emotion regulation and mental health. However, studies have largely focused on Western populations, overlooking how diverse languages, cultures, and beliefs across countries may shape these emotional processes. Here, we propose to recruit participants from over 20 countries through the Psychological Science Accelerator network. This study will examine associations between emotion differentiation and internalizing symptoms (depression and anxiety), and between emotion differentiation and emotion regulation. In particular, we will test whether such associations differ across countries. We plan to use a multimethod approach, including task-based and self-report measures of emotion differentiation and emotion regulation. Results will advance our understanding of links between emotion differentiation, emotion regulation, and mental health, and how they may vary across countries. These findings will offer insights for developing mental health interventions that are sensitive to regional differences.
+page-layout: full
+include-in-header:
+  - text: |
+      <style>
+      .quarto-title {
+        display: none;
+      }
+      .quarto-title-meta-contents {
+        display: none;
+      }
+      .quarto-title-meta-heading {
+        display: none;
+      }
+      .abstract {
+      display: none;
+      }
+      </style>
+---
+
+<h2> {{<meta title>}} <span class = "status-chip">{{<meta params.status>}}</span> </h2>
+
+```{r echo = FALSE}
+output <- "<div class=\"buttonrow proj-meta\">"
+
+if (!is.null(params$prereg)){
+  output <- paste0(output, " ", "<a href=\"", params$prereg, "\">prereg</a>")
+}
+
+if (!is.null(params$resources)){
+  output <- paste0(output, " ", "<a href=\"", params$resources, "\">resources</a>")
+}
+
+if (!is.null(params$preprint)){
+  output <- paste0(output, " ", "<a href=\"", params$preprint, "\">preprint</a>")
+}
+
+if (!is.null(params$paper)){
+  output <- paste0(output, " ", "<a href=\"", params$paper, "\">paper</a>")
+}
+
+output <- paste0(output, " </div>")
+```
+
+`r output`
+
+### Abstract
+
+{{<meta abstract>}}
+
