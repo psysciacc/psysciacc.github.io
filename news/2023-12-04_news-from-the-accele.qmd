@@ -67,7 +67,7 @@ If you are able to help with any of these languages, please email the lead team 
 The lead team has piloted study implementation and will soon begin ethics and translation processes.
 They are still seeking collaborators who can collect data in Argentina, Colombia, France, Greece, Indonesia, Japan, Kenya, Malaysia, Morocco, Pakistan, or Saudi Arabia; please email the project leads (psajtf1\@gmail.com) for more information about joining the project.
 
-### [PSA-JTF-001: Moral Experiences](https://psysciacc.org/news/2022-04-20_special-call-for-studies-studying-generalizability-with-global-samples.html)
+### [PSA-AF-001: Partner Preferences](https://psysciacc.org/psa-af-001-partner-preferences/)
 
 Data collection for this project is now complete (n \> 20,000 from 40 + countries)!
 The lead team is now working through the analyses and will then turn their attention to the Stage 2 report at the Journal of Personality and Social Psychology!

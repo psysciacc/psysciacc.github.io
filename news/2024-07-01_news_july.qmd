@@ -2,8 +2,23 @@
 title: "Newsletter July 2024"
 author: "Savannah Lewis"
 date: 2024-07-01
+format:
+  html:
+    toc: true
+    toc-depth: 4
+    toc-location: right
 categories:
-  - newsletter
+  - Newsletter
+  - PSA-Affiliated Projects
+  - PSA002 Object Orientation
+  - PSA003 Gendered Prejudice
+  - PSA005 Stereotype Threat
+  - PSA007 SPAM-L
+  - PSA008 Minimal Groups
+  - PSA-JTF1 Moral Experiences
+  - PSA-JTF2 Dignity Honor Face
+  - PSA-JTF3 Error Correction
+  - AF001 Preference Matching
 ---
 
 ## Quick Read
@@ -15,29 +30,29 @@ categories:
 ## PSA Announcements
 
 ### Calling all PSA members for participation in a metascientific study!
-  
+
 - Psychological Science Accelerator (PSA) members are invited to participate in a study examining researcher predictions regarding the generalizability of psychological effects across cultural contexts.
-- The study should take about 15 minutes to complete, and participants may choose to receive a $10 Visa gift card for their participation.
+- The study should take about 15 minutes to complete, and participants may choose to receive a \$10 Visa gift card for their participation.
 
 ### Who can participate?
 
 - The only criteria for participation is being a PSA member.
 
 ### What is involved?
-  
+
 - In the study, you will be asked to read a description of an upcoming research project being run by the PSA. Then, you will predict research outcomes from the project. You will also answer a few questions about your predictions and your beliefs about generalizability. Finally, you will answer some questions about yourself.
 
 ### Interested in participating?
-  
+
 - Please indicate your interest in participation by submitting this [form](https://forms.gle/pZV4driQoDKoMMZw7) . Then, we will send you a study link. If you are a collaborator contributing to the PSA-JTF2: Dignity Honor Face project, please see the project email for instructions for participation.
-- If you have any questions, please email [psajtf2@gmail.com](mailto:psajtf2@gmail.com).
+- If you have any questions, please email [psajtf2\@gmail.com](mailto:psajtf2@gmail.com).
 - Thank you for your consideration!
 
 ### PSA Office Hours
 
 - Erinnah (Erin and Savannah) are hosting weekly office hours on Mondays at 10 am CDT/ 3pm UTC. These are times when members can drop in and chat with the directors about anything. We hope to see you drop in soon! The zoom link and PSA calendar can be found [here](https://calendar.google.com/calendar/u/0?cid=c25sbjM1bDJpNm8xcG4zdXVicmd2M3FkMTBAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ).
 
-## Member Highlights 
+## Member Highlights
 
 - PSA member Patrick Forscher's meta-research team at Busara has now published its edited book on “developmental meta-research”, or a new subdiscipline comprising the intersection between global development and meta-research. The edited book contains 20 essays, including several on the promise and pitfalls of big team science in low and middle income countries. Many of the essays were, in fact, written by current or former members of the PSA, including Dana Basnight-Brown, Adeyemi Adetula, Miguel Silan, Max Primbs, and Flavio Azevedo.
 - The book is available now, either for free as an online PDF or as a hard copy on Amazon, and is accessible via the Busara [website](https://www.busara.global/our-works/a-better-how-notes-on-developmental-meta-research/) .
@@ -60,7 +75,7 @@ categories:
 - [Semantic Priming Study (PSA-007)](https://psysciacc.org/projects/psa007.html)
   - PSA 007 has been finalized and authors are being added to the Nature Human Behavior system for submission!
 - [Minimal Groups Study (PSA-008)](https://psysciacc.org/projects/psa008.html)
-  - Data collection continues as more translations are finalized. For more information about the project, please see the [preprint](https://osf.io/preprints/psyarxiv/5gpr4) or email [psa-008@googlegroups.com](mailto:psa-008@googlegroups.com).
+  - Data collection continues as more translations are finalized. For more information about the project, please see the [preprint](https://osf.io/preprints/psyarxiv/5gpr4) or email [psa-008\@googlegroups.com](mailto:psa-008@googlegroups.com).
 - [PSA-JTF-001: Moral Experiences](https://psysciacc.org/projects/psajtf001.html)
   - Data collection continues and has expanded to more sites and languages. For more information about the project, please see the [preprint](https://osf.io/preprints/psyarxiv/jktnv) or email the project [leads](mailto:psajtf1@gmail.com).
 - [PSA-JTF-002: Dignity Honor Face](https://psysciacc.org/projects/psajtf002.html)
@@ -85,7 +100,7 @@ categories:
 
 - To which world regions does the valence–dominance model of social perception apply? [Nature Human Behaviour](https://www.nature.com/articles/s41562-020-01007-2)
 - Situational factors shape moral judgements in the trolley dilemma in Eastern, Southern and Western countries in a culturally diverse sample. [Nature Human Behaviour](https://www.nature.com/articles/s41562-022-01319-5)
-- A multi-country test of brief reappraisal interventions on emotions during the COVID-19 pandemic.[ Nature Human Behaviour](https://www.nature.com/articles/s41562-021-01173-x)
+- A multi-country test of brief reappraisal interventions on emotions during the COVID-19 pandemic.[Nature Human Behaviour](https://www.nature.com/articles/s41562-021-01173-x)
 - A global experiment on motivating social distancing during the COVID-19 pandemic. [PNAS](https://www.pnas.org/doi/full/10.1073/pnas.2111091119)
 - In COVID-19 health messaging, loss framing increases anxiety with little-to-no concomitant benefits: Experimental evidence from 84 countries. [Affective Science](https://link.springer.com/article/10.1007/s42761-022-00128-3)
 - The Psychological Science Accelerator’s COVID-19 rapid-response dataset. [Nature Scientific Data](https://www.nature.com/articles/s41597-022-01811-7)

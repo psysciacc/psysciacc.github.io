@@ -2,13 +2,28 @@
 title: "Newsletter June 2024"
 author: "Savannah Lewis"
 date: 2024-06-04
+format:
+  html:
+    toc: true
+    toc-depth: 4
+    toc-location: right
 categories:
-  - newsletter
+  - Newsletter
+  - PSA-Affiliated Projects
+  - PSA002 Object Orientation
+  - PSA003 Gendered Prejudice
+  - PSA005 Stereotype Threat
+  - PSA007 SPAM-L
+  - PSA008 Minimal Groups
+  - PSA-JTF1 Moral Experiences
+  - PSA-JTF2 Dignity Honor Face
+  - PSA-JTF3 Error Correction
+  - AF001 Preference Matching
 ---
 
 ## Quick Read
 
-  - We've added a new section to the newsletter! Check out the member highlights to read more about PSA member achievements!
+- We've added a new section to the newsletter! Check out the member highlights to read more about PSA member achievements!
 - Multiple projects are looking for collaborators! For more information on the different projects and how you can contribute, read below!
 - Reminder that co-directors Erin and Savannah are hosting weekly office hours!
 - The Big Team Science Conference is now accepting submissions for the 2024 conference in October.
@@ -18,7 +33,7 @@ categories:
 - Erinnah (Erin and Savannah) are hosting weekly office hours on Mondays at 10 am CDT/ 3pm UTC. These are times when members can drop in and chat with the directors about anything. We hope to see you drop in soon! The zoom link and PSA calendar can be found [here](https://calendar.google.com/calendar/u/0?cid=c25sbjM1bDJpNm8xcG4zdXVicmd2M3FkMTBAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ).
 - The first PSA measurement study has now been published! Click [here](https://econtent.hogrefe.com/doi/10.1027/2698-1866/a000061#_i40) to read the paper!
 
-## Member Highlights 
+## Member Highlights
 
 - PSA member Biljana Gjoneska has recently become an Editorial Board member for the following journals: [Journal of Behavioural Addictions](https://akjournals.com/view/journals/2006/2006-overview.xml), [BMC Psychology](https://bmcpsychology.biomedcentral.com/about), [PloS ONE](https://journals.plos.org/plosone/), and [Discover Psychology](https://link.springer.com/journal/44202). Check out her full post [here](https://psysciacc.org/news/2024-06-03_journal-options.html).
 - PSA member Gerit Pfuhl presented the Keynote talk about "Pro's and Con's of Big Team Science" at the 3rd annual [Norwegian Reproducibility Network Conference](https://norrn.no/)!
@@ -26,8 +41,7 @@ categories:
 ## News in Big Team Science
 
 - A group of PSA members are starting a big team project and are looking for collaborators! [Here](https://sbarbosadelatorre.wixsite.com/2d3dpersonperception) is the projects website, and [here](https://psicologiauniandes.qualtrics.com/jfe/form/SV_0Bw8L6sMURX0yEu?Q_CHL=qr) is where you can express your interest in collaboration.
-- They plan to submit a Phase 1 Registered Report soon, and in the meantime they hope to start building the collaboration network for this project.
-= PSA member Patrick Forscher's team at Busara is hosting this year's annual meeting for the Society for the Improvement of Psychological Science. You can still register for the conference [here](https://www.improvingpsych.org/SIPS2024/)!
+- They plan to submit a Phase 1 Registered Report soon, and in the meantime they hope to start building the collaboration network for this project. = PSA member Patrick Forscher's team at Busara is hosting this year's annual meeting for the Society for the Improvement of Psychological Science. You can still register for the conference [here](https://www.improvingpsych.org/SIPS2024/)!
 - In addition, they will be launching an edited book at the conference focused on a new subdiscipline we are calling "developmental meta-research", or the intersection of global development and meta-research. The book features 20 pieces focused on this topic. Stay tuned if you'd like to learn more!
 - The Big Team Science Conference is accepting submissions for the 2024 conference in October. We have already confirmed several exciting speakers for the [conference!](https://bigteamscienceconference.github.io/). [Please submit by July 31st](https://bigteamscienceconference.github.io/submissions/).
 
@@ -67,7 +81,7 @@ categories:
 
 - To which world regions does the valence–dominance model of social perception apply? [Nature Human Behaviour](https://www.nature.com/articles/s41562-020-01007-2)
 - Situational factors shape moral judgements in the trolley dilemma in Eastern, Southern and Western countries in a culturally diverse sample. [Nature Human Behaviour](https://www.nature.com/articles/s41562-022-01319-5)
-- A multi-country test of brief reappraisal interventions on emotions during the COVID-19 pandemic.[ Nature Human Behaviour](https://www.nature.com/articles/s41562-021-01173-x)
+- A multi-country test of brief reappraisal interventions on emotions during the COVID-19 pandemic.[Nature Human Behaviour](https://www.nature.com/articles/s41562-021-01173-x)
 - A global experiment on motivating social distancing during the COVID-19 pandemic. [PNAS](https://www.pnas.org/doi/full/10.1073/pnas.2111091119)
 - In COVID-19 health messaging, loss framing increases anxiety with little-to-no concomitant benefits: Experimental evidence from 84 countries. [Affective Science](https://link.springer.com/article/10.1007/s42761-022-00128-3)
 - The Psychological Science Accelerator’s COVID-19 rapid-response dataset. [Nature Scientific Data](https://www.nature.com/articles/s41597-022-01811-7)

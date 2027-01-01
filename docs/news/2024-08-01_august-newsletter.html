@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.9.37">
+<meta name="generator" content="quarto-1.10.19">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -14,10 +14,13 @@
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
 */
-code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: min(4vw, 1.5em);}
-div.column{flex: auto; overflow-x: auto;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -42,14 +45,14 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-7f8f88aac4f3542376d5c11b86a4c14d.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-d0ae9245876894da5ac7e18953ecc5cc.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-7f8f88aac4f3542376d5c11b86a4c14d.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-b626d73c4c936ccc3cb08be7d45d1df6.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-0d78c18d2b0283c889940723cd1570df.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-f5f386cda2c2c86e4f14ab36e662a0f0.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-0d78c18d2b0283c889940723cd1570df.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-3a3972a4d0f2da95b1eddbf7cd9742eb.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-4e1acf42bbaa21ce6b9467348d4ed5bd.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-3a3972a4d0f2da95b1eddbf7cd9742eb.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <link href="../site_libs/quarto-contrib/academicons-1.9.2/all.css" rel="stylesheet">
 <link href="../site_libs/quarto-contrib/academicons-1.9.2/size.css" rel="stylesheet">
 <script id="quarto-search-options" type="application/json">{
@@ -84,7 +87,7 @@ ul.task-list li input[type="checkbox"] {
 
 </head>
 
-<body class="nav-fixed fullcontent quarto-light"><script id="quarto-html-before-body" type="application/javascript">
+<body class="nav-fixed quarto-light"><script id="quarto-html-before-body" type="application/javascript">
     const toggleBodyColorMode = (bsSheetEl) => {
       const mode = bsSheetEl.getAttribute("data-mode");
       const bodyEl = window.document.querySelector("body");
@@ -431,7 +434,30 @@ ul.task-list li input[type="checkbox"] {
 <div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
 <!-- sidebar -->
 <!-- margin-sidebar -->
-    
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#quick-read" id="toc-quick-read" class="nav-link active" data-scroll-target="#quick-read">quick read</a></li>
+  <li><a href="#psa-announcements" id="toc-psa-announcements" class="nav-link" data-scroll-target="#psa-announcements">psa announcements</a>
+  <ul>
+  <li><a href="#workshops-for-call-for-studies-every-thursday-3pm-utc-from-aug-1-to-sep-19" id="toc-workshops-for-call-for-studies-every-thursday-3pm-utc-from-aug-1-to-sep-19" class="nav-link" data-scroll-target="#workshops-for-call-for-studies-every-thursday-3pm-utc-from-aug-1-to-sep-19">Workshops for Call for Studies, every Thursday 3pm UTC from Aug 1 to Sep 19</a></li>
+  <li><a href="#final-call-for-a-paid-metascientific-study-on-generalizability-related-to-psa-jtf2" id="toc-final-call-for-a-paid-metascientific-study-on-generalizability-related-to-psa-jtf2" class="nav-link" data-scroll-target="#final-call-for-a-paid-metascientific-study-on-generalizability-related-to-psa-jtf2">Final call for a paid metascientific study on generalizability related to PSA-JTF2!</a></li>
+  <li><a href="#dont-forget-the-erinnah-directors-erin-and-savannah-weekly-office-hours-on-mondays-at-10am-cdt-3pm-utc." id="toc-dont-forget-the-erinnah-directors-erin-and-savannah-weekly-office-hours-on-mondays-at-10am-cdt-3pm-utc." class="nav-link" data-scroll-target="#dont-forget-the-erinnah-directors-erin-and-savannah-weekly-office-hours-on-mondays-at-10am-cdt-3pm-utc.">Don’t forget the Erinnah (Directors Erin and Savannah) weekly office hours on Mondays at 10am CDT/ 3pm UTC.</a></li>
+  </ul></li>
+  <li><a href="#member-highlights" id="toc-member-highlights" class="nav-link" data-scroll-target="#member-highlights">member highlights</a></li>
+  <li><a href="#news-in-big-team-science" id="toc-news-in-big-team-science" class="nav-link" data-scroll-target="#news-in-big-team-science">news in big team science</a>
+  <ul>
+  <li><a href="#submissions-for-the-2024-btscon-are-extended" id="toc-submissions-for-the-2024-btscon-are-extended" class="nav-link" data-scroll-target="#submissions-for-the-2024-btscon-are-extended">Submissions for the 2024 BTSCON are EXTENDED!</a></li>
+  <li><a href="#a-new-international-team-science-project-on-cognition-in-intellectual-disability-is-seeking-collaborators" id="toc-a-new-international-team-science-project-on-cognition-in-intellectual-disability-is-seeking-collaborators" class="nav-link" data-scroll-target="#a-new-international-team-science-project-on-cognition-in-intellectual-disability-is-seeking-collaborators">A new international team science project on cognition in intellectual disability is seeking collaborators!</a></li>
+  </ul></li>
+  <li><a href="#project-updates" id="toc-project-updates" class="nav-link" data-scroll-target="#project-updates">project updates</a></li>
+  <li><a href="#new-big-team-science-articles" id="toc-new-big-team-science-articles" class="nav-link" data-scroll-target="#new-big-team-science-articles">New big team science articles</a></li>
+  <li><a href="#completed-psa-studies" id="toc-completed-psa-studies" class="nav-link" data-scroll-target="#completed-psa-studies">completed PSA studies</a></li>
+  </ul>
+</nav>
+    </div>
 <!-- main -->
 <main class="content" id="quarto-document-content">
 
@@ -440,7 +466,18 @@ ul.task-list li input[type="checkbox"] {
 <div class="quarto-title">
 <h1 class="title">August Newsletter</h1>
   <div class="quarto-categories">
-    <div class="quarto-category">newsletter</div>
+    <div class="quarto-category">Newsletter</div>
+    <div class="quarto-category">Call for Study Submissions</div>
+    <div class="quarto-category">PSA-Affiliated Projects</div>
+    <div class="quarto-category">PSA002 Object Orientation</div>
+    <div class="quarto-category">PSA003 Gendered Prejudice</div>
+    <div class="quarto-category">PSA005 Stereotype Threat</div>
+    <div class="quarto-category">PSA007 SPAM-L</div>
+    <div class="quarto-category">PSA008 Minimal Groups</div>
+    <div class="quarto-category">PSA-JTF1 Moral Experiences</div>
+    <div class="quarto-category">PSA-JTF2 Dignity Honor Face</div>
+    <div class="quarto-category">PSA-JTF3 Error Correction</div>
+    <div class="quarto-category">AF001 Preference Matching</div>
   </div>
   </div>
 
@@ -470,38 +507,110 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<p>quick read</p>
+<section id="quick-read" class="level2">
+<h2 class="anchored" data-anchor-id="quick-read">quick read</h2>
 <ul>
 <li><p>We are welcoming proposals for new PSA studies and hosting a FREE workshop to help with submission!</p></li>
 <li><p>Mark your calendars for attending the Big Team Science conference virtually on Oct 8-10!</p></li>
-<li><p>Several of our JTF projects are looking for collaborators! psa announcements Workshops for Call for Studies, every Thursday 3pm UTC from Aug 1 to Sep 19</p></li>
+<li><p>Several of our JTF projects are looking for collaborators!</p></li>
 </ul>
+</section>
+<section id="psa-announcements" class="level2">
+<h2 class="anchored" data-anchor-id="psa-announcements">psa announcements</h2>
+<section id="workshops-for-call-for-studies-every-thursday-3pm-utc-from-aug-1-to-sep-19" class="level3">
+<h3 class="anchored" data-anchor-id="workshops-for-call-for-studies-every-thursday-3pm-utc-from-aug-1-to-sep-19">Workshops for Call for Studies, every Thursday 3pm UTC from Aug 1 to Sep 19</h3>
 <p>We invite proposals for new PSA studies with submissions due in September and December. Check the official call announcement for details on requirements and the selection process.</p>
-<p>To support submissions, we’re offering a free 8-week workshop covering Big Team Science project components and providing feedback. The workshops are every Thursday at 11am EDT, from August 1 to September 19, on zoom!. Recordings will be available on the PSA YouTube channel. For questions, email psysciac…<span class="citation" data-cites="gmail.com">@gmail.com</span> with the subject “Call for Studies Questions.” Final call for a paid metascientific study on generalizability related to PSA-JTF2! We need 9 more PSA members to participate. The study takes about 15 minutes, and you can receive a $10 Visa gift card for your participation. Fill out this form to get the participation link!</p>
-<p>(Please note that all reserved spots for JTF2 collaborators have been filled.) Don’t forget the Erinnah (Directors Erin and Savannah) weekly office hours on Mondays at 10am CDT/ 3pm UTC. These are times when members can drop in and chat with the directors about anything. We hope to see you drop in soon! The zoom link and PSA calendar can be found here. member highlights</p>
-<p>We want to publicly thank Tia Blackall for their amazing year of service as Research Coordinator with the PSA! They are embarking upon an exciting new career chapter. Tia will join Simon Fraser University’s Psychology Graduate program in the Experimental Law and Forensic Psychology stream. They plan to conduct research on subjectivity within the criminal justice system, such as cognitive bias effects in forensic practitioners. Thank you and good luck, Tia! news in big team science Submissions for the 2024 BTSCON are EXTENDED! The deadline for submissions is now August 9th. BTSCON registration is also open! Make sure to register and spread the word to your networks and colleagues! Register to attend and see our exciting keynote speakers here.</p>
-<p>A new international team science project on cognition in intellectual disability is seeking collaborators! The project will create a global database to enable a comprehensive study of intellectual disability. The core advisory group will set the main research protocol, but participating groups can propose additional exploratory questions for separate publications. We’re currently preparing the protocol and recruiting research teams.</p>
-<p>Fill out the expression of interest form if you might be interested in participating. project updates Object Orientation Study (PSA-002)</p>
-<p>The manuscript is under review at Current Psychology. Gendered Prejudice Study (PSA-003)</p>
-<p>The lead team is working on finalizing the manuscript for submission to PLOS-One. Stereotype Threat (PSA-005)</p>
-<p>Data collection for the project has been completed! The lead team continues working on analysis and writing for final submission.. Semantic Priming Study (PSA-007)</p>
-<p>The lead team has officially submitted the Stage 2 Registered Report at Nature Human Behavior! Minimal Groups Study (PSA-008)</p>
-<p>Data collection continues to expand to more sites as translations become available. For more information about the project, please see the preprint or email psa…<span class="citation" data-cites="googlegroups.com">@googlegroups.com</span>. PSA-JTF-001: Moral Experiences</p>
-<p>Data collection has continued, and most of the translations have been implemented and tested. For more information about the project, please see the preprint or email psa…<span class="citation" data-cites="gmail.com">@gmail.com</span>. PSA-JTF-002: Dignity Honor Face</p>
-<p>Collaborators have now begun applying for ethics, and we will be ready to preregister and begin translation and data collection in English shortly. Interested in learning more and potentially joining? Fill out this survey! PSA-JTF-003: Error Correction</p>
-<p>Over 180 collaborators in more than 60 countries have been on-boarded! The lead team will soon submit the Stage 1 Registered Report. Interested in learning more and potentially joining the project? Fill out this survey! PSA-AF-001: Partner Preferences</p>
-<p>The lead team has submitted the Stage 2 Registered Report to Journal of Personality and Social Psychology! New big team science articles Team scientists should normalize disagreement. Science</p>
-<p>A better how: notes on developmental meta-research. Bursara Center for Behavioral Economics</p>
-<p>Psychology should generalize from — not just to — Africa. Nature Reviews Psychology</p>
-<p>completed PSA studies Structural Validity Evidence for the Oxford Utilitarianism Scale Across 15 Languages Psychological Test Adaption and Development</p>
-<p>To which world regions does the valence–dominance model of social perception apply? Nature Human Behaviour</p>
-<p>Situational factors shape moral judgements in the trolley dilemma in Eastern, Southern and Western countries in a culturally diverse sample. Nature Human Behaviour</p>
-<p>A multi-country test of brief reappraisal interventions on emotions during the COVID-19 pandemic. Nature Human Behaviour</p>
-<p>A global experiment on motivating social distancing during the COVID-19 pandemic. PNAS</p>
-<p>In COVID-19 health messaging, loss framing increases anxiety with little-to-no concomitant benefits: Experimental evidence from 84 countries. Affective Science</p>
-<p>The Psychological Science Accelerator’s COVID-19 rapid-response dataset. Nature Scientific Data</p>
+<p>To support submissions, we’re offering a free 8-week workshop covering Big Team Science project components and providing feedback. The workshops are every Thursday at 11am EDT, from August 1 to September 19, on zoom!. Recordings will be available on the PSA YouTube channel. For questions, email psysciac…@gmail.com with the subject “Call for Studies Questions.”</p>
+</section>
+<section id="final-call-for-a-paid-metascientific-study-on-generalizability-related-to-psa-jtf2" class="level3">
+<h3 class="anchored" data-anchor-id="final-call-for-a-paid-metascientific-study-on-generalizability-related-to-psa-jtf2">Final call for a paid metascientific study on generalizability related to PSA-JTF2!</h3>
+<p>We need 9 more PSA members to participate. The study takes about 15 minutes, and you can receive a $10 Visa gift card for your participation. Fill out this form to get the participation link!</p>
+<p>(Please note that all reserved spots for JTF2 collaborators have been filled.)</p>
+</section>
+<section id="dont-forget-the-erinnah-directors-erin-and-savannah-weekly-office-hours-on-mondays-at-10am-cdt-3pm-utc." class="level3">
+<h3 class="anchored" data-anchor-id="dont-forget-the-erinnah-directors-erin-and-savannah-weekly-office-hours-on-mondays-at-10am-cdt-3pm-utc.">Don’t forget the Erinnah (Directors Erin and Savannah) weekly office hours on Mondays at 10am CDT/ 3pm UTC.</h3>
+<p>These are times when members can drop in and chat with the directors about anything. We hope to see you drop in soon! The zoom link and PSA calendar can be found here.</p>
+</section>
+</section>
+<section id="member-highlights" class="level2">
+<h2 class="anchored" data-anchor-id="member-highlights">member highlights</h2>
+<p>We want to publicly thank Tia Blackall for their amazing year of service as Research Coordinator with the PSA! They are embarking upon an exciting new career chapter. Tia will join Simon Fraser University’s Psychology Graduate program in the Experimental Law and Forensic Psychology stream. They plan to conduct research on subjectivity within the criminal justice system, such as cognitive bias effects in forensic practitioners. Thank you and good luck, Tia!</p>
+</section>
+<section id="news-in-big-team-science" class="level2">
+<h2 class="anchored" data-anchor-id="news-in-big-team-science">news in big team science</h2>
+<section id="submissions-for-the-2024-btscon-are-extended" class="level3">
+<h3 class="anchored" data-anchor-id="submissions-for-the-2024-btscon-are-extended">Submissions for the 2024 BTSCON are EXTENDED!</h3>
+<p>The deadline for submissions is now August 9th. BTSCON registration is also open! Make sure to register and spread the word to your networks and colleagues! Register to attend and see our exciting keynote speakers here.</p>
+</section>
+<section id="a-new-international-team-science-project-on-cognition-in-intellectual-disability-is-seeking-collaborators" class="level3">
+<h3 class="anchored" data-anchor-id="a-new-international-team-science-project-on-cognition-in-intellectual-disability-is-seeking-collaborators">A new international team science project on cognition in intellectual disability is seeking collaborators!</h3>
+<p>The project will create a global database to enable a comprehensive study of intellectual disability. The core advisory group will set the main research protocol, but participating groups can propose additional exploratory questions for separate publications. We’re currently preparing the protocol and recruiting research teams.</p>
+<p>Fill out the expression of interest form if you might be interested in participating.</p>
+</section>
+</section>
+<section id="project-updates" class="level2">
+<h2 class="anchored" data-anchor-id="project-updates">project updates</h2>
+<ul>
+<li>Object Orientation Study (PSA-002)
+<ul>
+<li>The manuscript is under review at Current Psychology.</li>
+</ul></li>
+<li>Gendered Prejudice Study (PSA-003)
+<ul>
+<li>The lead team is working on finalizing the manuscript for submission to PLOS-One.</li>
+</ul></li>
+<li>Stereotype Threat (PSA-005)
+<ul>
+<li>Data collection for the project has been completed! The lead team continues working on analysis and writing for final submission.</li>
+</ul></li>
+<li>Semantic Priming Study (PSA-007)
+<ul>
+<li>The lead team has officially submitted the Stage 2 Registered Report at Nature Human Behavior!</li>
+</ul></li>
+<li>Minimal Groups Study (PSA-008)
+<ul>
+<li>Data collection continues to expand to more sites as translations become available. For more information about the project, please see the preprint or email psa…@googlegroups.com.</li>
+</ul></li>
+<li>PSA-JTF-001: Moral Experiences
+<ul>
+<li>Data collection has continued, and most of the translations have been implemented and tested. For more information about the project, please see the preprint or email psa…@gmail.com.</li>
+</ul></li>
+<li>PSA-JTF-002: Dignity Honor Face
+<ul>
+<li>Collaborators have now begun applying for ethics, and we will be ready to preregister and begin translation and data collection in English shortly. Interested in learning more and potentially joining? Fill out this survey!</li>
+</ul></li>
+<li>PSA-JTF-003: Error Correction
+<ul>
+<li>Over 180 collaborators in more than 60 countries have been on-boarded! The lead team will soon submit the Stage 1 Registered Report. Interested in learning more and potentially joining the project? Fill out this survey!</li>
+</ul></li>
+<li>PSA-AF-001: Partner Preferences
+<ul>
+<li>The lead team has submitted the Stage 2 Registered Report to Journal of Personality and Social Psychology!</li>
+</ul></li>
+</ul>
+</section>
+<section id="new-big-team-science-articles" class="level2">
+<h2 class="anchored" data-anchor-id="new-big-team-science-articles">New big team science articles</h2>
+<ul>
+<li><p>Team scientists should normalize disagreement. Science</p></li>
+<li><p>A better how: notes on developmental meta-research. Bursara Center for Behavioral Economics</p></li>
+<li><p>Psychology should generalize from — not just to — Africa. Nature Reviews Psychology</p></li>
+</ul>
+</section>
+<section id="completed-psa-studies" class="level2">
+<h2 class="anchored" data-anchor-id="completed-psa-studies">completed PSA studies</h2>
+<ul>
+<li><p>Structural Validity Evidence for the Oxford Utilitarianism Scale Across 15 Languages Psychological Test Adaption and Development</p></li>
+<li><p>To which world regions does the valence–dominance model of social perception apply? Nature Human Behaviour</p></li>
+<li><p>Situational factors shape moral judgements in the trolley dilemma in Eastern, Southern and Western countries in a culturally diverse sample. Nature Human Behaviour</p></li>
+<li><p>A multi-country test of brief reappraisal interventions on emotions during the COVID-19 pandemic. Nature Human Behaviour</p></li>
+<li><p>A global experiment on motivating social distancing during the COVID-19 pandemic. PNAS</p></li>
+<li><p>In COVID-19 health messaging, loss framing increases anxiety with little-to-no concomitant benefits: Experimental evidence from 84 countries. Affective Science</p></li>
+<li><p>The Psychological Science Accelerator’s COVID-19 rapid-response dataset. Nature Scientific Data</p></li>
+</ul>
 
 
+</section>
 
 </main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
