@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.9.37">
+<meta name="generator" content="quarto-1.10.19">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -14,10 +14,13 @@
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
 */
-code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: min(4vw, 1.5em);}
-div.column{flex: auto; overflow-x: auto;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -42,14 +45,14 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-7f8f88aac4f3542376d5c11b86a4c14d.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-d0ae9245876894da5ac7e18953ecc5cc.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-7f8f88aac4f3542376d5c11b86a4c14d.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-b626d73c4c936ccc3cb08be7d45d1df6.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-0d78c18d2b0283c889940723cd1570df.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-f5f386cda2c2c86e4f14ab36e662a0f0.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-0d78c18d2b0283c889940723cd1570df.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-3a3972a4d0f2da95b1eddbf7cd9742eb.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-4e1acf42bbaa21ce6b9467348d4ed5bd.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-3a3972a4d0f2da95b1eddbf7cd9742eb.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <link href="../site_libs/quarto-contrib/academicons-1.9.2/all.css" rel="stylesheet">
 <link href="../site_libs/quarto-contrib/academicons-1.9.2/size.css" rel="stylesheet">
 <script id="quarto-search-options" type="application/json">{
@@ -84,7 +87,7 @@ ul.task-list li input[type="checkbox"] {
 
 </head>
 
-<body class="nav-fixed fullcontent quarto-light"><script id="quarto-html-before-body" type="application/javascript">
+<body class="nav-fixed quarto-light"><script id="quarto-html-before-body" type="application/javascript">
     const toggleBodyColorMode = (bsSheetEl) => {
       const mode = bsSheetEl.getAttribute("data-mode");
       const bodyEl = window.document.querySelector("body");
@@ -431,7 +434,24 @@ ul.task-list li input[type="checkbox"] {
 <div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
 <!-- sidebar -->
 <!-- margin-sidebar -->
-    
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#quick-read" id="toc-quick-read" class="nav-link active" data-scroll-target="#quick-read">quick read</a>
+  <ul>
+  <li><a href="#announcing-psa-009" id="toc-announcing-psa-009" class="nav-link" data-scroll-target="#announcing-psa-009">Announcing PSA-009!</a></li>
+  <li><a href="#the-psa-is-currently-looking-to-fill-two-assistant-director-positions-one-on-each-of-the-following-committees-project-monitoring-translation-and-cultural-diversity." id="toc-the-psa-is-currently-looking-to-fill-two-assistant-director-positions-one-on-each-of-the-following-committees-project-monitoring-translation-and-cultural-diversity." class="nav-link" data-scroll-target="#the-psa-is-currently-looking-to-fill-two-assistant-director-positions-one-on-each-of-the-following-committees-project-monitoring-translation-and-cultural-diversity.">The PSA is currently looking to fill two Assistant Director positions, one on each of the following committees: Project Monitoring; Translation and Cultural Diversity.</a></li>
+  <li><a href="#we-will-also-be-holding-elections-for-two-associate-director-positions" id="toc-we-will-also-be-holding-elections-for-two-associate-director-positions" class="nav-link" data-scroll-target="#we-will-also-be-holding-elections-for-two-associate-director-positions">We will also be holding elections for two Associate Director positions!</a></li>
+  <li><a href="#submit-your-proposal-to-the-psa-call-for-studies" id="toc-submit-your-proposal-to-the-psa-call-for-studies" class="nav-link" data-scroll-target="#submit-your-proposal-to-the-psa-call-for-studies">Submit your proposal to the PSA Call for Studies!</a></li>
+  <li><a href="#drop-in-to-the-directors-weekly-office-hours-on-mondays-1pm-utc." id="toc-drop-in-to-the-directors-weekly-office-hours-on-mondays-1pm-utc." class="nav-link" data-scroll-target="#drop-in-to-the-directors-weekly-office-hours-on-mondays-1pm-utc.">Drop in to the directors’ weekly office hours on Mondays 1pm UTC.</a></li>
+  </ul></li>
+  <li><a href="#news-from-big-team-science" id="toc-news-from-big-team-science" class="nav-link" data-scroll-target="#news-from-big-team-science">news from big team science</a></li>
+  <li><a href="#project-updates" id="toc-project-updates" class="nav-link" data-scroll-target="#project-updates">project updates</a></li>
+  </ul>
+</nav>
+    </div>
 <!-- main -->
 <main class="content" id="quarto-document-content">
 
@@ -440,7 +460,19 @@ ul.task-list li input[type="checkbox"] {
 <div class="quarto-title">
 <h1 class="title">September Newsletter</h1>
   <div class="quarto-categories">
-    <div class="quarto-category">newsletter</div>
+    <div class="quarto-category">Newsletter</div>
+    <div class="quarto-category">Elections</div>
+    <div class="quarto-category">Call for Study Submissions</div>
+    <div class="quarto-category">PSA002 Object Orientation</div>
+    <div class="quarto-category">PSA003 Gendered Prejudice</div>
+    <div class="quarto-category">PSA004 True Belief</div>
+    <div class="quarto-category">PSA005 Stereotype Threat</div>
+    <div class="quarto-category">PSA007 SPAM-L</div>
+    <div class="quarto-category">PSA008 Minimal Groups</div>
+    <div class="quarto-category">PSA009 Gendered Leader</div>
+    <div class="quarto-category">PSA-JTF1 Moral Experiences</div>
+    <div class="quarto-category">PSA-JTF2 Dignity Honor Face</div>
+    <div class="quarto-category">PSA-JTF3 Error Correction</div>
   </div>
   </div>
 
@@ -470,49 +502,90 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<p>Dear everyone: we apologize for having to add you to another google group. Our mailing list group is somehow broken, and we cannot send email to it. After trying for several days and going through google support, we decided to make a new group. Remember, there’s a link at the bottom of all our newsletters to unsubscribe if you would like to not receive these updates.</p>
-<p>quick read</p>
+<p>Dear everyone: we apologize for having to add you to another google group. Our mailing list group is somehow broken, and we cannot send email to it.</p>
+<p>After trying for several days and going through google support, we decided to make a new group.</p>
+<p>Remember, there’s a link at the bottom of all our newsletters to unsubscribe if you would like to not receive these updates.</p>
+<section id="quick-read" class="level2">
+<h2 class="anchored" data-anchor-id="quick-read">quick read</h2>
 <ul>
 <li><p>The PSA is looking for Associate Directors and Assistant Directors!</p></li>
 <li><p>Submit your proposals to the PSA Call for Studies. If you missed the workshops, video-recordings are on Youtube.</p></li>
 </ul>
-<p>Announcing PSA-009!</p>
+<section id="announcing-psa-009" class="level3">
+<h3 class="anchored" data-anchor-id="announcing-psa-009">Announcing PSA-009!</h3>
 <p>PSA-009 aims to investigate the impact of women’s political representation on people’s tendency to think of political leaders as male. Despite very little (if any) evidence that men are more effective leaders, beliefs persist around the world that men make better political leaders than women.</p>
 <p>PSA-009 will conduct a multi-country test of gender-fair language intervention for stereotype bias. We expect that the completed project will be published in The Leadership Quarterly, where we have in-principle acceptance.</p>
 <p>Currently, we are looking for labs that can recruit a minimum of 100 local participants in the following languages (and locations): Armenian (Armenia), Chinese (PRC), Czech (Czech Republic), Danish (Denmark), Dutch (Netherlands), English (UK), Filipino (Philippines), Finnish (Finland), French (France), German (Germany), Hungarian (Hungary), Italian (Italy), Japanese (Japan), Korean (South Korea), Norwegian (Norway), Persian (Iran), Polish (Poland), Portuguese (Portugal), Slovak (Slovakia), Spanish (Spain), Swedish (Sweden), Thai (Thailand), Turkish (Turkey), and Vietnamese (Vietnam).</p>
 <p>If you are interested, please complete this survey by 15 September!</p>
-<p>The PSA is currently looking to fill two Assistant Director positions, one on each of the following committees: Project Monitoring; Translation and Cultural Diversity. To apply, please fill out the call for Assistant Directors on Canvas by October 1st. The Director and Associate Directors will select a candidate for each position. If you have any questions about this application process, please reach out to the directors (via email psysciac…<span class="citation" data-cites="gmail.com">@gmail.com</span>, Slack, or by pigeon).</p>
-<p>We will also be holding elections for two Associate Director positions! Any member of the PSA is eligible to run for Associate Director. To nominate yourself or someone else, please fill out the call for Associate Directors on Canvas by September 15th. We’ll reach out to all nominees to confirm whether or not they’d like to run for office. Once accepted, nominees will submit their 1,000 word statement by September 30th, 2024. The PSA Network will have until October 15th to vote.</p>
+</section>
+<section id="the-psa-is-currently-looking-to-fill-two-assistant-director-positions-one-on-each-of-the-following-committees-project-monitoring-translation-and-cultural-diversity." class="level3">
+<h3 class="anchored" data-anchor-id="the-psa-is-currently-looking-to-fill-two-assistant-director-positions-one-on-each-of-the-following-committees-project-monitoring-translation-and-cultural-diversity.">The PSA is currently looking to fill two Assistant Director positions, one on each of the following committees: Project Monitoring; Translation and Cultural Diversity.</h3>
+<p>To apply, please fill out the call for Assistant Directors on Canvas by October 1st. The Director and Associate Directors will select a candidate for each position. If you have any questions about this application process, please reach out to the directors (via email psysciac…@gmail.com, Slack, or by pigeon).</p>
+</section>
+<section id="we-will-also-be-holding-elections-for-two-associate-director-positions" class="level3">
+<h3 class="anchored" data-anchor-id="we-will-also-be-holding-elections-for-two-associate-director-positions">We will also be holding elections for two Associate Director positions!</h3>
+<p>Any member of the PSA is eligible to run for Associate Director. To nominate yourself or someone else, please fill out the call for Associate Directors on Canvas by September 15th. We’ll reach out to all nominees to confirm whether or not they’d like to run for office. Once accepted, nominees will submit their 1,000 word statement by September 30th, 2024. The PSA Network will have until October 15th to vote.</p>
 <p>Reminder you can see the roles and the full call here - ELECTION CALL FOR 2024.</p>
-<p>Submit your proposal to the PSA Call for Studies! The first deadline for full consideration is September 15th. Video-recordings of our workshops are available on Youtube. Please see the official call announcement for details about proposal requirements and the project selection process and timeline. For inquiries, email psysciac…<span class="citation" data-cites="gmail.com">@gmail.com</span> with the subject “Call for Studies Questions”.</p>
-<p>Drop in to the directors’ weekly office hours on Mondays 1pm UTC. Come and chat about anything! Find the Zoom link and PSA calendar here.</p>
-<p>news from big team science</p>
+</section>
+<section id="submit-your-proposal-to-the-psa-call-for-studies" class="level3">
+<h3 class="anchored" data-anchor-id="submit-your-proposal-to-the-psa-call-for-studies">Submit your proposal to the PSA Call for Studies!</h3>
+<p>The first deadline for full consideration is September 15th. Video-recordings of our workshops are available on Youtube. Please see the official call announcement for details about proposal requirements and the project selection process and timeline. For inquiries, email psysciac…@gmail.com with the subject “Call for Studies Questions”.</p>
+</section>
+<section id="drop-in-to-the-directors-weekly-office-hours-on-mondays-1pm-utc." class="level3">
+<h3 class="anchored" data-anchor-id="drop-in-to-the-directors-weekly-office-hours-on-mondays-1pm-utc.">Drop in to the directors’ weekly office hours on Mondays 1pm UTC.</h3>
+<p>Come and chat about anything! Find the Zoom link and PSA calendar here.</p>
+</section>
+</section>
+<section id="news-from-big-team-science" class="level2">
+<h2 class="anchored" data-anchor-id="news-from-big-team-science">news from big team science</h2>
 <p>Registration is open for the first doctoral training course in Open and Credible Science in Norway. The course is part of a PhD programme at Østfold University College, Norway, but is open to anyone and will take place in Fredrikstad (1-3 October) and Halden (5-7 November). A hybrid format is also available for online participation.</p>
 <p>The course will be delivered in English. Participants who complete the assignments and an exam will obtain 5 ECTS credits.</p>
 <p>See this page for more information about the course, or this page to join.</p>
-<p>project updates</p>
-<p>Object Orientation Study (PSA-002)</p>
-<p>The manuscript is under review at Current Psychology.</p>
-<p>Gendered Prejudice Study (PSA-003)</p>
-<p>The lead team is working on uploading author information into PLOS ONE.</p>
-<p>Justified True Belief Study (PSA-004)</p>
-<p>The lead team is still waiting on manuscript proofs from AMPPS.</p>
-<p>Stereotype Threat Study (PSA-005)</p>
-<p>Data collection is complete and we are analyzing the data for the final submission. We are also working on a resubmission of a commentary on the challenges and payoffs of big team science.</p>
-<p>Semantic Priming Study (PSA-007)</p>
-<p>The manuscript is under review at Nature Human Behaviour!</p>
-<p>Minimal Groups Study (PSA-008)</p>
-<p>The project has reached more countries and languages as new sites start and complete their data collection. Please see the preprint or email psa…<span class="citation" data-cites="googlegroups.com">@googlegroups.com</span> for more information.</p>
-<p>PSA-JTF-001: Moral Experiences</p>
-<p>Data collection has started at more sites and in more countries! For more information about the project, please see the preprint or email psa…<span class="citation" data-cites="gmail.com">@gmail.com</span>.</p>
-<p>PSA-JTF-002: Dignity Honor Face</p>
-<p>Data collection in English and the translation process will start soon! Interested in potentially joining us? Email psa…<span class="citation" data-cites="gmail.com">@gmail.com</span>.</p>
-<p>PSA-JTF-003: Error Correction</p>
-<p>The manuscript is under review as a Stage 1 Registered Report at Nature Human Behaviour. We are making preparations to start data collection. The project still welcomes collaborators who can collect data. Interested? Fill out this survey!</p>
-<p>If you need a PSA account or a guide on how to use Canvas,</p>
-<p>please visit https://member.psysciacc.org/.</p>
+</section>
+<section id="project-updates" class="level2">
+<h2 class="anchored" data-anchor-id="project-updates">project updates</h2>
+<ul>
+<li><p>Object Orientation Study (PSA-002)</p>
+<ul>
+<li>The manuscript is under review at Current Psychology.</li>
+</ul></li>
+<li><p>Gendered Prejudice Study (PSA-003)</p>
+<ul>
+<li>The lead team is working on uploading author information into PLOS ONE.</li>
+</ul></li>
+<li><p>Justified True Belief Study (PSA-004)</p>
+<ul>
+<li>The lead team is still waiting on manuscript proofs from AMPPS.</li>
+</ul></li>
+<li><p>Stereotype Threat Study (PSA-005)</p>
+<ul>
+<li>Data collection is complete and we are analyzing the data for the final submission. We are also working on a resubmission of a commentary on the challenges and payoffs of big team science.</li>
+</ul></li>
+<li><p>Semantic Priming Study (PSA-007)</p>
+<ul>
+<li>The manuscript is under review at Nature Human Behaviour!</li>
+</ul></li>
+<li><p>Minimal Groups Study (PSA-008)</p>
+<ul>
+<li>The project has reached more countries and languages as new sites start and complete their data collection. Please see the preprint or email psa…@googlegroups.com for more information.</li>
+</ul></li>
+<li><p>PSA-JTF-001: Moral Experiences</p>
+<ul>
+<li>Data collection has started at more sites and in more countries! For more information about the project, please see the preprint or email psa…@gmail.com.</li>
+</ul></li>
+<li><p>PSA-JTF-002: Dignity Honor Face</p>
+<ul>
+<li>Data collection in English and the translation process will start soon! Interested in potentially joining us? Email psa…@gmail.com.</li>
+</ul></li>
+<li><p>PSA-JTF-003: Error Correction</p>
+<ul>
+<li>The manuscript is under review as a Stage 1 Registered Report at Nature Human Behaviour. We are making preparations to start data collection. The project still welcomes collaborators who can collect data. Interested? Fill out this survey!</li>
+</ul></li>
+</ul>
+<p>If you need a PSA account or a guide on how to use Canvas, please visit https://member.psysciacc.org/.</p>
 
 
+</section>
 
 </main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">

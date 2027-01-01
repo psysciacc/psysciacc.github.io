@@ -8,15 +8,11 @@ format:
     toc-depth: 4
     toc-location: right
 categories:
+  - Accelerators Update
   - Elections
-  - PSA Announcement
 ---
 
-::: callout-note
-Edited: 02 June 2026 by Sara Eftekhari
-:::
-
-Accelerators,
+# Accelerators,
 
 We are excited to share several important updates about PSA leadership roles and recent elections.
 
